@@ -3,16 +3,214 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
+  - name: "🇸🇬SG新加坡丨yoyapai.com"
+    type: "vless"
+    server: "103.25.202.102"
+    port: 443
+    udp: true
+    uuid: "a853e120-3570-462b-aec1-e8f3d4f92d24"
+    tls: true
+    servername: "asia.csmaster.site"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "asia.csmaster.site"
+  - name: "🇸🇬SG新加坡丨yoyapai.com"
+    type: "vless"
+    server: "104.21.28.176"
+    port: 443
+    udp: true
+    uuid: "f5f0babe-aea2-4f07-a1fc-3c9820253f49"
+    tls: true
+    servername: "104.21.28.176"
+    network: "ws"
+    ws-opts:
+      path: "/Singapore1"
+      headers:
+        Host: "sg.lovehk.xyz"
+  - name: "🇸🇬235332 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "vmess"
+    server: "149.88.107.51"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "新加坡2|@ripaojiedian"
+    type: "vless"
+    server: "172.104.48.162"
+    port: 443
+    udp: true
+    uuid: "0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "新加坡3|@ripaojiedian"
+    type: "vless"
+    server: "172.104.48.194"
+    port: 443
+    udp: true
+    uuid: "a28d0884-193d-4591-aa64-8638ba1481ce"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "新加坡|@ripaojiedian"
+    type: "vless"
+    server: "172.104.186.185"
+    port: 443
+    udp: true
+    uuid: "87ff88cc-5c1f-4f46-86b8-c43f55b71dd2"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-9..."
+    type: "vless"
+    server: "162.159.254.201"
+    port: 443
+    udp: true
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHIfp=chrome"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
+    type: "vless"
+    server: "104.16.148.244"
+    port: 443
+    udp: true
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chromesecurity=tls"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG #1"
+    type: "vless"
+    server: "172.64.154.211"
+    port: 443
+    udp: true
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #5"
+    type: "vless"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chromesecurity=tls"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #6"
+    type: "vless"
+    server: "104.16.244.34"
+    port: 2053
+    udp: true
+    uuid: "97514cec-cf70-42b1-9743-3f89122adc8e"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560fp=chromesecurity=tls"
+      headers:
+        Host: "cffq.pages.dev"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-5..."
+    type: "vless"
+    server: "104.18.109.147"
+    port: 2052
+    udp: true
+    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
+    network: "ws"
+    ws-opts:
+      path: "/Telegram-XV2ry2?ed=2048"
+      headers:
+        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
+    type: "vless"
+    server: "172.64.154.113"
+    port: 8443
+    udp: true
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG #3"
+    type: "vless"
+    server: "104.26.13.31"
+    port: 8080
+    udp: true
+    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1..."
+    type: "vless"
+    server: "134.185.81.5"
+    port: 47881
+    udp: true
+    uuid: "59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72"
+    tls: true
+    servername: "www.tesla.com"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
+    type: "vless"
+    server: "5.34.177.164"
+    port: 443
+    udp: true
+    uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
+    tls: true
+    servername: "gateway.icloud.com"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+    type: "vless"
+    server: "139.162.27.96"
+    port: 2096
+    udp: true
+    uuid: "6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2"
+    tls: true
+    servername: "free-server.techsonic.dev"
+    network: "ws"
+    ws-opts:
+      path: "/free-server.techsonic.devfp=chrome"
+      headers:
+        Host: "free-server.techsonic.dev"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-3... #1"
+    type: "vless"
+    server: "104.16.148.244"
+    port: 443
+    udp: true
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome"
+      headers:
+        Host: "freeceshi6.frii.site"
   - name: "🇸🇬[www.v2nodes.com] ss-SG-1615..."
     type: "ss"
     server: "149.88.106.74"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬[www.v2nodes.com] ss-SG-1615... #2"
-    type: "ss"
-    server: "149.88.107.47"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -37,101 +235,6 @@ proxies:
       path: "/wsflow="
       headers:
         Host: "itunes.apple.com"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-8..."
-    type: "vless"
-    server: "104.16.148.244"
-    port: 443
-    udp: true
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG"
-    type: "vless"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    tls: true
-    servername: "freeceshi6.frii.site"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2..."
-    type: "vless"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chromesecurity=tls"
-      headers:
-        Host: "freeceshi6.frii.site"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
-    type: "vless"
-    server: "134.185.81.5"
-    port: 47881
-    udp: true
-    uuid: "59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72"
-    tls: true
-    servername: "www.tesla.com"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #3"
-    type: "vless"
-    server: "139.162.27.96"
-    port: 2096
-    udp: true
-    uuid: "6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2"
-    tls: true
-    servername: "free-server.techsonic.dev"
-    network: "ws"
-    ws-opts:
-      path: "/free-server.techsonic.devfp=chrome"
-      headers:
-        Host: "free-server.techsonic.dev"
-  - name: "新加坡|@ripaojiedian"
-    type: "vless"
-    server: "172.104.186.185"
-    port: 443
-    udp: true
-    uuid: "87ff88cc-5c1f-4f46-86b8-c43f55b71dd2"
-    tls: true
-    servername: "itunes.apple.com"
-    network: "ws"
-    ws-opts:
-      path: "/wsflow="
-      headers:
-        Host: "itunes.apple.com"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1..."
-    type: "vless"
-    server: "104.16.244.34"
-    port: 2053
-    udp: true
-    uuid: "97514cec-cf70-42b1-9743-3f89122adc8e"
-    tls: true
-    servername: "cffq.pages.dev"
-    network: "ws"
-    ws-opts:
-      path: "/?ed=2560fp=chrome"
-      headers:
-        Host: "cffq.pages.dev"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-9..."
-    type: "vless"
-    server: "104.16.244.34"
-    port: 2053
-    udp: true
-    uuid: "97514cec-cf70-42b1-9743-3f89122adc8e"
-    network: "ws"
-    ws-opts:
-      path: "/?ed=2560fp=chromesecurity=tls"
-      headers:
-        Host: "cffq.pages.dev"
   - name: "新加坡3|@ripaojiedian"
     type: "vless"
     server: "172.104.48.194"
@@ -145,110 +248,114 @@ proxies:
       path: "/wsflow="
       headers:
         Host: "itunes.apple.com"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
+  - name: "新加坡|@ripaojiedian"
     type: "vless"
-    server: "104.18.109.147"
-    port: 2052
-    udp: true
-    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
-    network: "ws"
-    ws-opts:
-      path: "/Telegram-XV2ry2?ed=2048"
-      headers:
-        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
-    type: "vless"
-    server: "5.34.177.164"
+    server: "172.104.186.185"
     port: 443
     udp: true
-    uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
+    uuid: "87ff88cc-5c1f-4f46-86b8-c43f55b71dd2"
     tls: true
-    servername: "gateway.icloud.com"
+    servername: "itunes.apple.com"
+    network: "ws"
+    ws-opts:
+      path: "/wsflow="
+      headers:
+        Host: "itunes.apple.com"
   - name: "🇸🇬 新加坡 | SGP #1"
     type: "vless"
-    server: "119.161.102.60"
-    port: 12965
+    server: "104.18.38.186"
+    port: 443
     udp: true
-    uuid: "e47553d4-384b-426c-8294-0e658ad388eb"
+    uuid: "73bcd72f-9545-4cb8-8daf-7d004501880d"
     tls: true
-    servername: "www.microsoft.com"
-  - name: "🇸🇬 新加坡 | SGP #2"
+    servername: "aaangw.ccwu.cc"
+    network: "ws"
+    ws-opts:
+      path: "/proxyip=proxy.mia.xx.kg?ed=2560fp=chrome"
+      headers:
+        Host: "aaangw.ccwu.cc"
+  - name: "🇸🇬 新加坡 | SGP #3"
     type: "vless"
-    server: "119.161.102.60"
-    port: 12967
+    server: "172.64.148.99"
+    port: 443
     udp: true
-    uuid: "e47553d4-384b-426c-8294-0e658ad388eb"
+    uuid: "73bcd72f-9545-4cb8-8daf-7d004501880d"
     tls: true
-    servername: "www.microsoft.com"
-  - name: "新加坡2|@ripaojiedian"
-    type: "vless"
-    server: "172.104.48.162"
-    port: 443
-    udp: true
-    uuid: "0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85"
+    servername: "aaangw.ccwu.cc"
     network: "ws"
     ws-opts:
-      path: "/ws"
+      path: "/proxyip=proxy.mia.xx.kg?ed=2560fp=chrome"
       headers:
-        Host: "itunes.apple.com"
-  - name: "新加坡3|@ripaojiedian"
+        Host: "aaangw.ccwu.cc"
+  - name: "🇸🇬 新加坡 | SGP #4"
     type: "vless"
-    server: "172.104.48.194"
+    server: "104.18.42.163"
     port: 443
     udp: true
-    uuid: "a28d0884-193d-4591-aa64-8638ba1481ce"
+    uuid: "73bcd72f-9545-4cb8-8daf-7d004501880d"
+    tls: true
+    servername: "aaangw.ccwu.cc"
     network: "ws"
     ws-opts:
-      path: "/ws"
+      path: "/proxyip=proxy.mia.xx.kg?ed=2560fp=chrome"
       headers:
-        Host: "itunes.apple.com"
-  - name: "新加坡|@ripaojiedian"
+        Host: "aaangw.ccwu.cc"
+  - name: "🇸🇬 新加坡 | SGP #5"
+    type: "ss"
+    server: "89.125.70.116"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "rpSIZJOtJgx0qEQa"
+    udp: true
+  - name: "🇸🇬 新加坡 | SGP #6"
     type: "vless"
-    server: "172.104.186.185"
+    server: "172.64.148.161"
     port: 443
     udp: true
-    uuid: "87ff88cc-5c1f-4f46-86b8-c43f55b71dd2"
+    uuid: "73bcd72f-9545-4cb8-8daf-7d004501880d"
+    tls: true
+    servername: "aaangw.ccwu.cc"
     network: "ws"
     ws-opts:
-      path: "/ws"
+      path: "/proxyip=proxy.mia.xx.kg?ed=2560fp=chrome"
       headers:
-        Host: "itunes.apple.com"
-  - name: "🇸🇬SG-149.88.107.74-0136"
+        Host: "aaangw.ccwu.cc"
+  - name: "🇸🇬SG-149.88.107.74-0184"
     type: "ss"
     server: "149.88.107.74"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬SG-149.88.107.47-0143"
-    type: "ss"
-    server: "149.88.107.47"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬SG-149.88.106.73-0141"
+  - name: "🇸🇬SG-149.88.106.73-0202"
     type: "ss"
     server: "149.88.106.73"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬SG-68.183.227.4-0168"
-    type: "ss"
-    server: "68.183.227.4"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "🇸🇬SG-149.88.106.74-0142"
+  - name: "🇸🇬SG-149.88.106.74-0208"
     type: "ss"
     server: "149.88.106.74"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬SG-15.235.147.186-0057"
+  - name: "🇸🇬SG-149.88.107.47-0190"
+    type: "ss"
+    server: "149.88.107.47"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬SG-68.183.227.4-0211"
+    type: "ss"
+    server: "68.183.227.4"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇸🇬SG-15.235.147.186-0080"
     type: "vmess"
     server: "15.235.147.186"
     port: 80
@@ -261,7 +368,7 @@ proxies:
       path: "/sshkit/Ertusg86/635014638c264/"
       headers:
         Host: "15.235.147.186"
-  - name: "🇸🇬SG-15.235.147.186-0034"
+  - name: "🇸🇬SG-15.235.147.186-0078"
     type: "vmess"
     server: "15.235.147.186"
     port: 80
@@ -273,7 +380,7 @@ proxies:
     ws-opts:
       path: "/sshkit/Ertusg86/635014638c264/"
       headers:
-  - name: "🇸🇬SG-15.235.147.186-0233"
+  - name: "🇸🇬SG-15.235.147.186-0280"
     type: "vmess"
     server: "15.235.147.186"
     port: 80
@@ -286,7 +393,19 @@ proxies:
       path: "/"
       headers:
         Host: "15.235.147.186"
-  - name: "🇸🇬SG-103.25.202.114-0740"
+  - name: "🇸🇬SG-15.235.147.186-0300"
+    type: "vmess"
+    server: "15.235.147.186"
+    port: 80
+    uuid: "6fea1649-425b-4092-bf53-29792152c925"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+  - name: "🇸🇬SG-103.25.202.114-0788"
     type: "trojan"
     server: "103.25.202.114"
     port: 443
@@ -298,7 +417,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-188.253.12.92-0743"
+  - name: "🇸🇬SG-188.253.12.92-0791"
     type: "trojan"
     server: "188.253.12.92"
     port: 41943
@@ -306,7 +425,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "az.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.90-0744"
+  - name: "🇸🇬SG-188.253.12.90-0792"
     type: "trojan"
     server: "188.253.12.90"
     port: 41943
@@ -314,7 +433,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "az.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.93-0746"
+  - name: "🇸🇬SG-188.253.12.93-0794"
     type: "trojan"
     server: "188.253.12.93"
     port: 48697
@@ -322,7 +441,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "gh.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.94-0747"
+  - name: "🇸🇬SG-188.253.12.94-0795"
     type: "trojan"
     server: "188.253.12.94"
     port: 48697
@@ -330,7 +449,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "gh.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.90-0750"
+  - name: "🇸🇬SG-188.253.12.90-0798"
     type: "trojan"
     server: "188.253.12.90"
     port: 48697
@@ -338,7 +457,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "gh.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.91-0752"
+  - name: "🇸🇬SG-188.253.12.91-0800"
     type: "trojan"
     server: "188.253.12.91"
     port: 47909
@@ -346,7 +465,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "is.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.93-0755"
+  - name: "🇸🇬SG-188.253.12.93-0803"
     type: "trojan"
     server: "188.253.12.93"
     port: 41943
@@ -354,7 +473,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "az.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.90-0756"
+  - name: "🇸🇬SG-188.253.12.90-0804"
     type: "trojan"
     server: "188.253.12.90"
     port: 45619
@@ -362,7 +481,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "fr.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.94-0757"
+  - name: "🇸🇬SG-188.253.12.94-0805"
     type: "trojan"
     server: "188.253.12.94"
     port: 45619
@@ -370,7 +489,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "fr.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.90-0759"
+  - name: "🇸🇬SG-188.253.12.90-0807"
     type: "trojan"
     server: "188.253.12.90"
     port: 45553
@@ -378,7 +497,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "ch.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.91-0760"
+  - name: "🇸🇬SG-188.253.12.91-0808"
     type: "trojan"
     server: "188.253.12.91"
     port: 45619
@@ -386,7 +505,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "fr.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.90-0762"
+  - name: "🇸🇬SG-188.253.12.90-0810"
     type: "trojan"
     server: "188.253.12.90"
     port: 47909
@@ -394,7 +513,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "is.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.94-0763"
+  - name: "🇸🇬SG-188.253.12.94-0811"
     type: "trojan"
     server: "188.253.12.94"
     port: 45553
@@ -402,7 +521,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "ch.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.94-0767"
+  - name: "🇸🇬SG-188.253.12.94-0815"
     type: "trojan"
     server: "188.253.12.94"
     port: 47909
@@ -410,7 +529,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "is.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.92-0768"
+  - name: "🇸🇬SG-188.253.12.92-0816"
     type: "trojan"
     server: "188.253.12.92"
     port: 45619
@@ -418,7 +537,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "fr.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.93-0769"
+  - name: "🇸🇬SG-188.253.12.93-0817"
     type: "trojan"
     server: "188.253.12.93"
     port: 45619
@@ -426,7 +545,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "fr.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.94-0770"
+  - name: "🇸🇬SG-188.253.12.94-0818"
     type: "trojan"
     server: "188.253.12.94"
     port: 41943
@@ -434,7 +553,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "az.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.15-0771"
+  - name: "🇸🇬SG-188.253.12.15-0819"
     type: "trojan"
     server: "188.253.12.15"
     port: 48697
@@ -442,7 +561,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "gh.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.15-0772"
+  - name: "🇸🇬SG-188.253.12.15-0820"
     type: "trojan"
     server: "188.253.12.15"
     port: 45553
@@ -450,7 +569,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "ch.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.15-0773"
+  - name: "🇸🇬SG-188.253.12.15-0821"
     type: "trojan"
     server: "188.253.12.15"
     port: 45619
@@ -458,7 +577,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "fr.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.15-0775"
+  - name: "🇸🇬SG-188.253.12.15-0823"
     type: "trojan"
     server: "188.253.12.15"
     port: 41943
@@ -466,7 +585,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "az.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.93-0776"
+  - name: "🇸🇬SG-188.253.12.93-0824"
     type: "trojan"
     server: "188.253.12.93"
     port: 45553
@@ -474,7 +593,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "ch.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.91-0780"
+  - name: "🇸🇬SG-188.253.12.91-0828"
     type: "trojan"
     server: "188.253.12.91"
     port: 41943
@@ -482,7 +601,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "az.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.90-0781"
+  - name: "🇸🇬SG-188.253.12.90-0829"
     type: "trojan"
     server: "188.253.12.90"
     port: 46424
@@ -490,7 +609,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "de.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-43.169.19.179-0817"
+  - name: "🇸🇬SG-43.169.19.179-0865"
     type: "trojan"
     server: "43.169.19.179"
     port: 443
@@ -502,7 +621,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-43.170.8.95-0847"
+  - name: "🇸🇬SG-43.170.8.95-0895"
     type: "trojan"
     server: "43.170.8.95"
     port: 443
@@ -514,7 +633,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-168.144.109.68-0935"
+  - name: "🇸🇬SG-168.144.109.68-0983"
     type: "trojan"
     server: "168.144.109.68"
     port: 443
@@ -526,7 +645,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-161.118.213.45-0944"
+  - name: "🇸🇬SG-161.118.213.45-0992"
     type: "trojan"
     server: "161.118.213.45"
     port: 443
@@ -538,7 +657,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-139.162.62.195-0946"
+  - name: "🇸🇬SG-139.162.62.195-0994"
     type: "trojan"
     server: "139.162.62.195"
     port: 443
@@ -550,7 +669,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-168.144.96.147-0958"
+  - name: "🇸🇬SG-168.144.96.147-1006"
     type: "trojan"
     server: "168.144.96.147"
     port: 443
@@ -562,7 +681,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-159.223.41.212-0974"
+  - name: "🇸🇬SG-159.223.41.212-1022"
     type: "trojan"
     server: "159.223.41.212"
     port: 443
@@ -574,7 +693,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-188.253.12.91-0980"
+  - name: "🇸🇬SG-188.253.12.91-1028"
     type: "trojan"
     server: "188.253.12.91"
     port: 46424
@@ -582,7 +701,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "de.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.92-0982"
+  - name: "🇸🇬SG-188.253.12.92-1030"
     type: "trojan"
     server: "188.253.12.92"
     port: 46424
@@ -590,7 +709,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "de.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.15-0983"
+  - name: "🇸🇬SG-188.253.12.15-1031"
     type: "trojan"
     server: "188.253.12.15"
     port: 47909
@@ -598,7 +717,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "is.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.94-0988"
+  - name: "🇸🇬SG-188.253.12.94-1036"
     type: "trojan"
     server: "188.253.12.94"
     port: 46424
@@ -606,7 +725,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "de.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.15-0990"
+  - name: "🇸🇬SG-188.253.12.15-1038"
     type: "trojan"
     server: "188.253.12.15"
     port: 46424
@@ -614,7 +733,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "de.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-188.253.12.93-0998"
+  - name: "🇸🇬SG-188.253.12.93-1046"
     type: "trojan"
     server: "188.253.12.93"
     port: 47909
@@ -622,7 +741,7 @@ proxies:
     password: "4f4d1167-ef14-4304-9bce-0740472503ef"
     tls: true
     servername: "is.01.naiun.bilibili.com"
-  - name: "🇸🇬SG-139.99.61.154-1467"
+  - name: "🇸🇬SG-139.99.61.154-1541"
     type: "vmess"
     server: "139.99.61.154"
     port: 80
@@ -635,7 +754,7 @@ proxies:
       path: "/vmess"
       headers:
         Host: "139.99.61.154"
-  - name: "🇸🇬SG-143.198.219.182-2193"
+  - name: "🇸🇬SG-143.198.219.182-2251"
     type: "vmess"
     server: "143.198.219.182"
     port: 80
@@ -647,7 +766,7 @@ proxies:
     ws-opts:
       path: "/v2ray"
       headers:
-  - name: "🇸🇬SG-146.190.82.241-2643"
+  - name: "🇸🇬SG-146.190.82.241-2701"
     type: "vmess"
     server: "146.190.82.241"
     port: 443
@@ -661,7 +780,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-15.235.184.36-2993"
+  - name: "🇸🇬SG-15.235.184.36-3044"
     type: "vmess"
     server: "15.235.184.36"
     port: 80
@@ -673,7 +792,7 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇸🇬SG-139.99.61.154-2998"
+  - name: "🇸🇬SG-139.99.61.154-3049"
     type: "vmess"
     server: "139.99.61.154"
     port: 80
@@ -685,7 +804,7 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇸🇬SG-109.123.237.41-3025"
+  - name: "🇸🇬SG-109.123.237.41-3076"
     type: "vmess"
     server: "109.123.237.41"
     port: 80
@@ -697,7 +816,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-109.123.237.41-3187"
+  - name: "🇸🇬SG-109.123.237.41-3238"
     type: "vmess"
     server: "109.123.237.41"
     port: 80
@@ -709,7 +828,7 @@ proxies:
     ws-opts:
       path: "/fastssh"
       headers:
-  - name: "🇸🇬SG-15.235.192.196-3279"
+  - name: "🇸🇬SG-15.235.192.196-3330"
     type: "vmess"
     server: "15.235.192.196"
     port: 80
@@ -721,7 +840,7 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇸🇬SG-157.230.36.235-3280"
+  - name: "🇸🇬SG-157.230.36.235-3331"
     type: "vmess"
     server: "157.230.36.235"
     port: 80
@@ -733,14 +852,14 @@ proxies:
     ws-opts:
       path: "/graphql"
       headers:
-  - name: "🇸🇬SG-3.0.148.195-3374"
+  - name: "🇸🇬SG-3.0.148.195-3425"
     type: "ss"
     server: "3.0.148.195"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "🇸🇬SG-159.223.94.156-5562"
+  - name: "🇸🇬SG-159.223.94.156-5613"
     type: "vmess"
     server: "159.223.94.156"
     port: 80
@@ -752,7 +871,7 @@ proxies:
     ws-opts:
       path: "/anti13.zingfast.vn"
       headers:
-  - name: "🇸🇬SG-43.160.197.160-5572"
+  - name: "🇸🇬SG-43.160.197.160-5623"
     type: "trojan"
     server: "43.160.197.160"
     port: 443
@@ -760,7 +879,15 @@ proxies:
     password: "38f169d6-d202-4b1b-8db8-e6eb1648f5cf"
     tls: true
     servername: "43.160.197.160"
-  - name: "🇸🇬SG-8.219.123.35-7688"
+  - name: "🇸🇬SG-18.140.67.76-6185"
+    type: "trojan"
+    server: "18.140.67.76"
+    port: 443
+    udp: true
+    password: "iyinglong"
+    tls: true
+    servername: "18.140.67.76"
+  - name: "🇸🇬SG-8.219.123.35-7780"
     type: "vmess"
     server: "8.219.123.35"
     port: 80
@@ -772,21 +899,21 @@ proxies:
     ws-opts:
       path: "/2TokGE9A/"
       headers:
-  - name: "🇸🇬SG-54.254.129.246-7711"
+  - name: "🇸🇬SG-54.254.129.246-7803"
     type: "ss"
     server: "54.254.129.246"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "🇸🇬SG-51.79.161.232-7727"
+  - name: "🇸🇬SG-51.79.161.232-7819"
     type: "ss"
     server: "51.79.161.232"
     port: 443
     cipher: "chacha20-ietf-poly1305"
     password: "4Hub2f9JyhECyAq2Opm0NS"
     udp: true
-  - name: "🇸🇬SG-15.235.197.4-8320"
+  - name: "🇸🇬SG-15.235.197.4-8412"
     type: "trojan"
     server: "15.235.197.4"
     port: 80
@@ -794,7 +921,7 @@ proxies:
     password: "16bcc187-a1a0-4b8a-8b69-627f38b7cc0d"
     tls: true
     servername: "15.235.197.4"
-  - name: "🇸🇬SG-15.235.197.4-8322"
+  - name: "🇸🇬SG-15.235.197.4-8414"
     type: "trojan"
     server: "15.235.197.4"
     port: 80
@@ -802,30 +929,19 @@ proxies:
     password: "16bcc187-a1a0-4b8a-8b69-627f38b7cc0d"
     tls: true
     servername: "getandroid.com"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #2"
-    type: "vless"
-    server: "172.64.154.113"
-    port: 8443
-    udp: true
-    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    network: "ws"
-    ws-opts:
-      path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chromesecurity=tls"
-      headers:
-        Host: "freeceshi6.frii.site"
   - name: "🇸🇬 新加坡 | SGP"
     type: "vless"
-    server: "119.161.102.60"
-    port: 12965
+    server: "122.9.123.248"
+    port: 44306
     udp: true
-    uuid: "e47553d4-384b-426c-8294-0e658ad388eb"
+    uuid: "9195e0f1-f466-4e69-838f-a95519b5d45e"
     network: "tcp"
   - name: "🇸🇬 新加坡 | SGP"
     type: "vless"
-    server: "119.161.102.60"
-    port: 12967
+    server: "103.106.229.177"
+    port: 21001
     udp: true
-    uuid: "e47553d4-384b-426c-8294-0e658ad388eb"
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
     network: "tcp"
   - name: "🇸🇬[openproxylist.com] vless-SG"
     type: "vless"
@@ -847,21 +963,123 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SG 🇸🇬 | @Raydikalx | 9DDCC3"
+  - name: "SG 🇸🇬 | @Raydikalx | 5DA107"
     type: "vmess"
-    server: "8.219.97.17"
-    port: 443
-    uuid: "a9f4de8b-68f1-44b6-b6a2-1db60940503a"
+    server: "149.88.23.207"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "SG 🇸🇬 | @Raydikalx | 32C65E"
+    type: "vmess"
+    server: "149.88.23.202"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "SG 🇸🇬 | @Raydikalx | CE47F7"
+    type: "vmess"
+    server: "149.88.23.207"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "SG 🇸🇬 | @Raydikalx | 738D4E"
+    type: "vmess"
+    server: "149.88.107.51"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "wjofhsqteueywxeq.v.3dns.vip"
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 3C463B"
+    type: "vmess"
+    server: "8.222.172.146"
+    port: 54327
+    uuid: "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
     network: "ws"
     ws-opts:
-      path: "/ws-vmess"
+      path: "/pages"
       headers:
-        Host: "wjofhsqteueywxeq.v.3dns.vip"
+        Host: "8.222.172.146"
+  - name: "SG 🇸🇬 | @Raydikalx | F0FF0E"
+    type: "vmess"
+    server: "206.238.238.222"
+    port: 8443
+    uuid: "f5f0babe-aea2-4f07-a1fc-3c9820253f49"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "uk.frnhk.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/London31"
+      headers:
+        Host: "uk.frnhk.xyz"
+  - name: "SG 🇸🇬 | @Raydikalx | 102918"
+    type: "vmess"
+    server: "149.88.107.51"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 8B6F73"
+    type: "vmess"
+    server: "149.88.23.202"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "SG 🇸🇬 | @Raydikalx | C62756"
+    type: "vmess"
+    server: "206.238.239.109"
+    port: 8443
+    uuid: "f5f0babe-aea2-4f07-a1fc-3c9820253f49"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "uk.frnhk.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/London31"
+      headers:
+        Host: "uk.frnhk.xyz"
+  - name: "SG 🇸🇬 | @Raydikalx | AD5D64"
+    type: "vmess"
+    server: "149.88.107.51"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "149.88.107.51"
+  - name: "SG 🇸🇬 | @Raydikalx | 7E884C"
+    type: "vmess"
+    server: "159.223.94.156"
+    port: 80
+    uuid: "533724ad-58ef-4147-88dc-9da523c15fc4"
+    alterId: 64
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/anti13.zingfast.vn"
+      headers:
   - name: "SG 🇸🇬 | @Raydikalx | F63413"
     type: "vmess"
     server: "8.222.172.146"
@@ -889,79 +1107,6 @@ proxies:
       path: "/vmess"
       headers:
         Host: "d7pu5mzr9c4b0.cloudfront.net"
-  - name: "SG 🇸🇬 | @Raydikalx | 7E884C"
-    type: "vmess"
-    server: "159.223.94.156"
-    port: 80
-    uuid: "533724ad-58ef-4147-88dc-9da523c15fc4"
-    alterId: 64
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/anti13.zingfast.vn"
-      headers:
-  - name: "SG 🇸🇬 | @Raydikalx | 5DA107"
-    type: "vmess"
-    server: "149.88.23.207"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "SG 🇸🇬 | @Raydikalx | 6358C7"
-    type: "vmess"
-    server: "45.32.120.173"
-    port: 443
-    uuid: "XEXEVIL"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "SG 🇸🇬 | @Raydikalx | 8DCEC7"
-    type: "vmess"
-    server: "47.237.85.7"
-    port: 443
-    uuid: "284c8008-5a85-4451-a8d1-b79c62f74d32"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "gathered-fat-gsm-weekend.trycloudflare.com"
-    network: "ws"
-    ws-opts:
-      path: "/vmess-argo"
-      headers:
-        Host: "gathered-fat-gsm-weekend.trycloudflare.com"
-  - name: "SG 🇸🇬 | @Raydikalx | C62756"
-    type: "vmess"
-    server: "206.238.239.109"
-    port: 8443
-    uuid: "f5f0babe-aea2-4f07-a1fc-3c9820253f49"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "uk.frnhk.xyz"
-    network: "ws"
-    ws-opts:
-      path: "/London31"
-      headers:
-        Host: "uk.frnhk.xyz"
-  - name: "SG 🇸🇬 | @Raydikalx | F0FF0E"
-    type: "vmess"
-    server: "206.238.238.222"
-    port: 8443
-    uuid: "f5f0babe-aea2-4f07-a1fc-3c9820253f49"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "uk.frnhk.xyz"
-    network: "ws"
-    ws-opts:
-      path: "/London31"
-      headers:
-        Host: "uk.frnhk.xyz"
   - name: "🇸🇬"
     type: "vless"
     server: "45.40.149.50"
@@ -1162,103 +1307,116 @@ proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
+      - "🇸🇬SG新加坡丨yoyapai.com"
+      - "🇸🇬SG新加坡丨yoyapai.com"
+      - "🇸🇬235332 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "新加坡2|@ripaojiedian"
+      - "新加坡3|@ripaojiedian"
+      - "新加坡|@ripaojiedian"
+      - "🇸🇬[www.v2nodes.com] vless-SG-9..."
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
+      - "🇸🇬[www.v2nodes.com] vless-SG #1"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #5"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #6"
+      - "🇸🇬[www.v2nodes.com] vless-SG-5..."
+      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
+      - "🇸🇬[www.v2nodes.com] vless-SG #3"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1..."
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+      - "🇸🇬[www.v2nodes.com] vless-SG-3... #1"
       - "🇸🇬[www.v2nodes.com] ss-SG-1615..."
-      - "🇸🇬[www.v2nodes.com] ss-SG-1615... #2"
       - "🇸🇬[www.v2nodes.com] ss-SG-1615... #1"
       - "新加坡2|@ripaojiedian"
-      - "🇸🇬[www.v2nodes.com] vless-SG-8..."
-      - "🇸🇬[www.v2nodes.com] vless-SG"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2..."
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #3"
-      - "新加坡|@ripaojiedian"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1..."
-      - "🇸🇬[www.v2nodes.com] vless-SG-9..."
       - "新加坡3|@ripaojiedian"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+      - "新加坡|@ripaojiedian"
       - "🇸🇬 新加坡 | SGP #1"
-      - "🇸🇬 新加坡 | SGP #2"
-      - "新加坡2|@ripaojiedian"
-      - "新加坡3|@ripaojiedian"
-      - "新加坡|@ripaojiedian"
-      - "🇸🇬SG-149.88.107.74-0136"
-      - "🇸🇬SG-149.88.107.47-0143"
-      - "🇸🇬SG-149.88.106.73-0141"
-      - "🇸🇬SG-68.183.227.4-0168"
-      - "🇸🇬SG-149.88.106.74-0142"
-      - "🇸🇬SG-15.235.147.186-0057"
-      - "🇸🇬SG-15.235.147.186-0034"
-      - "🇸🇬SG-15.235.147.186-0233"
-      - "🇸🇬SG-103.25.202.114-0740"
-      - "🇸🇬SG-188.253.12.92-0743"
-      - "🇸🇬SG-188.253.12.90-0744"
-      - "🇸🇬SG-188.253.12.93-0746"
-      - "🇸🇬SG-188.253.12.94-0747"
-      - "🇸🇬SG-188.253.12.90-0750"
-      - "🇸🇬SG-188.253.12.91-0752"
-      - "🇸🇬SG-188.253.12.93-0755"
-      - "🇸🇬SG-188.253.12.90-0756"
-      - "🇸🇬SG-188.253.12.94-0757"
-      - "🇸🇬SG-188.253.12.90-0759"
-      - "🇸🇬SG-188.253.12.91-0760"
-      - "🇸🇬SG-188.253.12.90-0762"
-      - "🇸🇬SG-188.253.12.94-0763"
-      - "🇸🇬SG-188.253.12.94-0767"
-      - "🇸🇬SG-188.253.12.92-0768"
-      - "🇸🇬SG-188.253.12.93-0769"
-      - "🇸🇬SG-188.253.12.94-0770"
-      - "🇸🇬SG-188.253.12.15-0771"
-      - "🇸🇬SG-188.253.12.15-0772"
-      - "🇸🇬SG-188.253.12.15-0773"
-      - "🇸🇬SG-188.253.12.15-0775"
-      - "🇸🇬SG-188.253.12.93-0776"
-      - "🇸🇬SG-188.253.12.91-0780"
-      - "🇸🇬SG-188.253.12.90-0781"
-      - "🇸🇬SG-43.169.19.179-0817"
-      - "🇸🇬SG-43.170.8.95-0847"
-      - "🇸🇬SG-168.144.109.68-0935"
-      - "🇸🇬SG-161.118.213.45-0944"
-      - "🇸🇬SG-139.162.62.195-0946"
-      - "🇸🇬SG-168.144.96.147-0958"
-      - "🇸🇬SG-159.223.41.212-0974"
-      - "🇸🇬SG-188.253.12.91-0980"
-      - "🇸🇬SG-188.253.12.92-0982"
-      - "🇸🇬SG-188.253.12.15-0983"
-      - "🇸🇬SG-188.253.12.94-0988"
-      - "🇸🇬SG-188.253.12.15-0990"
-      - "🇸🇬SG-188.253.12.93-0998"
-      - "🇸🇬SG-139.99.61.154-1467"
-      - "🇸🇬SG-143.198.219.182-2193"
-      - "🇸🇬SG-146.190.82.241-2643"
-      - "🇸🇬SG-15.235.184.36-2993"
-      - "🇸🇬SG-139.99.61.154-2998"
-      - "🇸🇬SG-109.123.237.41-3025"
-      - "🇸🇬SG-109.123.237.41-3187"
-      - "🇸🇬SG-15.235.192.196-3279"
-      - "🇸🇬SG-157.230.36.235-3280"
-      - "🇸🇬SG-3.0.148.195-3374"
-      - "🇸🇬SG-159.223.94.156-5562"
-      - "🇸🇬SG-43.160.197.160-5572"
-      - "🇸🇬SG-8.219.123.35-7688"
-      - "🇸🇬SG-54.254.129.246-7711"
-      - "🇸🇬SG-51.79.161.232-7727"
-      - "🇸🇬SG-15.235.197.4-8320"
-      - "🇸🇬SG-15.235.197.4-8322"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #2"
+      - "🇸🇬 新加坡 | SGP #3"
+      - "🇸🇬 新加坡 | SGP #4"
+      - "🇸🇬 新加坡 | SGP #5"
+      - "🇸🇬 新加坡 | SGP #6"
+      - "🇸🇬SG-149.88.107.74-0184"
+      - "🇸🇬SG-149.88.106.73-0202"
+      - "🇸🇬SG-149.88.106.74-0208"
+      - "🇸🇬SG-149.88.107.47-0190"
+      - "🇸🇬SG-68.183.227.4-0211"
+      - "🇸🇬SG-15.235.147.186-0080"
+      - "🇸🇬SG-15.235.147.186-0078"
+      - "🇸🇬SG-15.235.147.186-0280"
+      - "🇸🇬SG-15.235.147.186-0300"
+      - "🇸🇬SG-103.25.202.114-0788"
+      - "🇸🇬SG-188.253.12.92-0791"
+      - "🇸🇬SG-188.253.12.90-0792"
+      - "🇸🇬SG-188.253.12.93-0794"
+      - "🇸🇬SG-188.253.12.94-0795"
+      - "🇸🇬SG-188.253.12.90-0798"
+      - "🇸🇬SG-188.253.12.91-0800"
+      - "🇸🇬SG-188.253.12.93-0803"
+      - "🇸🇬SG-188.253.12.90-0804"
+      - "🇸🇬SG-188.253.12.94-0805"
+      - "🇸🇬SG-188.253.12.90-0807"
+      - "🇸🇬SG-188.253.12.91-0808"
+      - "🇸🇬SG-188.253.12.90-0810"
+      - "🇸🇬SG-188.253.12.94-0811"
+      - "🇸🇬SG-188.253.12.94-0815"
+      - "🇸🇬SG-188.253.12.92-0816"
+      - "🇸🇬SG-188.253.12.93-0817"
+      - "🇸🇬SG-188.253.12.94-0818"
+      - "🇸🇬SG-188.253.12.15-0819"
+      - "🇸🇬SG-188.253.12.15-0820"
+      - "🇸🇬SG-188.253.12.15-0821"
+      - "🇸🇬SG-188.253.12.15-0823"
+      - "🇸🇬SG-188.253.12.93-0824"
+      - "🇸🇬SG-188.253.12.91-0828"
+      - "🇸🇬SG-188.253.12.90-0829"
+      - "🇸🇬SG-43.169.19.179-0865"
+      - "🇸🇬SG-43.170.8.95-0895"
+      - "🇸🇬SG-168.144.109.68-0983"
+      - "🇸🇬SG-161.118.213.45-0992"
+      - "🇸🇬SG-139.162.62.195-0994"
+      - "🇸🇬SG-168.144.96.147-1006"
+      - "🇸🇬SG-159.223.41.212-1022"
+      - "🇸🇬SG-188.253.12.91-1028"
+      - "🇸🇬SG-188.253.12.92-1030"
+      - "🇸🇬SG-188.253.12.15-1031"
+      - "🇸🇬SG-188.253.12.94-1036"
+      - "🇸🇬SG-188.253.12.15-1038"
+      - "🇸🇬SG-188.253.12.93-1046"
+      - "🇸🇬SG-139.99.61.154-1541"
+      - "🇸🇬SG-143.198.219.182-2251"
+      - "🇸🇬SG-146.190.82.241-2701"
+      - "🇸🇬SG-15.235.184.36-3044"
+      - "🇸🇬SG-139.99.61.154-3049"
+      - "🇸🇬SG-109.123.237.41-3076"
+      - "🇸🇬SG-109.123.237.41-3238"
+      - "🇸🇬SG-15.235.192.196-3330"
+      - "🇸🇬SG-157.230.36.235-3331"
+      - "🇸🇬SG-3.0.148.195-3425"
+      - "🇸🇬SG-159.223.94.156-5613"
+      - "🇸🇬SG-43.160.197.160-5623"
+      - "🇸🇬SG-18.140.67.76-6185"
+      - "🇸🇬SG-8.219.123.35-7780"
+      - "🇸🇬SG-54.254.129.246-7803"
+      - "🇸🇬SG-51.79.161.232-7819"
+      - "🇸🇬SG-15.235.197.4-8412"
+      - "🇸🇬SG-15.235.197.4-8414"
       - "🇸🇬 新加坡 | SGP"
       - "🇸🇬 新加坡 | SGP"
       - "🇸🇬[openproxylist.com] vless-SG"
       - "🇸🇬[openproxylist.com] ss-SG"
-      - "SG 🇸🇬 | @Raydikalx | 9DDCC3"
+      - "SG 🇸🇬 | @Raydikalx | 5DA107"
+      - "SG 🇸🇬 | @Raydikalx | 32C65E"
+      - "SG 🇸🇬 | @Raydikalx | CE47F7"
+      - "SG 🇸🇬 | @Raydikalx | 738D4E"
+      - "SG 🇸🇬 | @Raydikalx | 3C463B"
+      - "SG 🇸🇬 | @Raydikalx | F0FF0E"
+      - "SG 🇸🇬 | @Raydikalx | 102918"
+      - "SG 🇸🇬 | @Raydikalx | 8B6F73"
+      - "SG 🇸🇬 | @Raydikalx | C62756"
+      - "SG 🇸🇬 | @Raydikalx | AD5D64"
+      - "SG 🇸🇬 | @Raydikalx | 7E884C"
       - "SG 🇸🇬 | @Raydikalx | F63413"
       - "SG 🇸🇬 | @Raydikalx | 083E88"
-      - "SG 🇸🇬 | @Raydikalx | 7E884C"
-      - "SG 🇸🇬 | @Raydikalx | 5DA107"
-      - "SG 🇸🇬 | @Raydikalx | 6358C7"
-      - "SG 🇸🇬 | @Raydikalx | 8DCEC7"
-      - "SG 🇸🇬 | @Raydikalx | C62756"
-      - "SG 🇸🇬 | @Raydikalx | F0FF0E"
       - "🇸🇬"
       - "🇸🇬"
       - "🇸🇬"
