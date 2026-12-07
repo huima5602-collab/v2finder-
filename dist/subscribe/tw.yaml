@@ -3,18 +3,7 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇹🇼238257 | ⚡️Telegram = t.me/SOSkeyNET"
-    type: "trojan"
-    server: "85.237.207.141"
-    port: 443
-    udp: true
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    network: "ws"
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "44-ml-2.ccc4vortex.top"
-  - name: "🇹🇼TW-85.237.207.141-2481"
+  - name: "🇹🇼TW-85.237.207.141-0526"
     type: "trojan"
     server: "85.237.207.141"
     port: 443
@@ -22,18 +11,14 @@ proxies:
     password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
     tls: true
     servername: "44-ml-2.ccc4vortex.top"
-  - name: "🇹🇼 🇨🇳 台湾 | TWN"
-    type: "trojan"
-    server: "85.237.207.141"
-    port: 443
-    udp: true
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    ws-opts:
+      path: "/images"
+      headers:
 proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇹🇼238257 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇹🇼TW-85.237.207.141-2481"
-      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "🇹🇼TW-85.237.207.141-0526"
 rules:
   - "MATCH,Proxy Select"

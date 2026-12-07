@@ -3,26 +3,81 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇯🇵JP日本丨yoyapai.com"
-    type: "vless"
-    server: "38.47.96.220"
-    port: 11424
+  - name: "🇯🇵238997 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "ss"
+    server: "jpa.123069.xyz"
+    port: 53758
+    cipher: "aes-128-gcm"
+    password: "Bwlqh7GcFB"
     udp: true
-    uuid: "1d16c6e0-1bbe-435b-b661-90043fee999c"
-    tls: true
-    servername: "notls.lukongtou.eu.org"
+  - name: "🇯🇵238968 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "ss"
+    server: "47.91.16.50"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵239053 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "ss"
+    server: "8.209.236.2"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵238917 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "ss"
+    server: "8.216.15.55"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵238918 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "ss"
+    server: "8.216.18.139"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵@vpn_ioss ♻️ سرورهای بیشتر عضو شو"
+    type: "vless"
+    server: "72.57.78.170"
+    port: 443
+    udp: true
+    uuid: "30371d35-af2a-4ed4-a7c7-d45a03a37a4d"
+    network: "xhttp"
+  - name: "🇯🇵238984 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "vless"
+    server: "31.76.91.98"
+    port: 443
+    udp: true
+    uuid: "7072eeba-94fd-4fb3-92f2-a4506dd84cd8"
+    network: "tcp"
+  - name: "[184480] - 🇯🇵 Japan | @freenettir"
+    type: "vmess"
+    server: "168.138.43.75"
+    port: 80
+    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
     network: "ws"
     ws-opts:
-      path: "Telegram-WangCai2🇨🇳"
+      path: "/cctv13.m3u8"
       headers:
-        Host: "notls.lukongtou.eu.org"
-  - name: "🇯🇵238358 | ⚡️Telegram = t.me/SOSkeyNET"
-    type: "ss"
-    server: "84.247.155.196"
+        Host: "168.138.43.75"
+  - name: "🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵"
+    type: "vmess"
+    server: "168.138.43.75"
     port: 80
-    cipher: "aes-256-gcm"
-    password: "3eOFeNssde7PYYMv"
+    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
+    alterId: 0
+    cipher: "auto"
     udp: true
+    network: "ws"
+    ws-opts:
+      path: "/cctv13.m3u8"
+      headers:
+        Host: "None"
   - name: "日本3|@ripaojiedian"
     type: "vless"
     server: "139.162.91.182"
@@ -122,52 +177,28 @@ proxies:
       path: "/wsflow="
       headers:
         Host: "itunes.apple.com"
-  - name: "🇯🇵JP-172.111.146.64-5329"
-    type: "vmess"
-    server: "172.111.146.64"
-    port: 80
-    uuid: "05b8c783-7f59-47f9-9923-06a465679f6a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/vmess/"
-      headers:
-  - name: "🇯🇵JP-168.138.205.100-0275"
+  - name: "🇯🇵JP-168.138.205.100-0249"
     type: "ss"
     server: "168.138.205.100"
     port: 53758
     cipher: "aes-128-gcm"
     password: "Bwlqh7GcFB"
     udp: true
-  - name: "🇯🇵JP-168.110.63.247-5371"
-    type: "vmess"
-    server: "168.110.63.247"
-    port: 8081
-    uuid: "c3bde296-8e44-4b8c-a325-577d5b3cc7c8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-  - name: "🇯🇵JP-84.247.155.196-0289"
-    type: "ss"
-    server: "84.247.155.196"
-    port: 443
-    cipher: "aes-256-gcm"
-    password: "3eOFeNssde7PYYMv"
-    udp: true
-  - name: "🇯🇵JP-84.247.155.196-0286"
+  - name: "🇯🇵JP-84.247.155.196-0257"
     type: "ss"
     server: "84.247.155.196"
     port: 80
     cipher: "aes-256-gcm"
     password: "3eOFeNssde7PYYMv"
     udp: true
-  - name: "🇯🇵JP-168.110.63.247-0308"
+  - name: "🇯🇵JP-84.247.155.196-0258"
+    type: "ss"
+    server: "84.247.155.196"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+    udp: true
+  - name: "🇯🇵JP-168.110.63.247-0221"
     type: "vmess"
     server: "168.110.63.247"
     port: 8081
@@ -179,7 +210,19 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-172.104.120.92-0856"
+  - name: "🇯🇵JP-172.111.146.64-0301"
+    type: "vmess"
+    server: "172.111.146.64"
+    port: 80
+    uuid: "05b8c783-7f59-47f9-9923-06a465679f6a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+  - name: "🇯🇵JP-172.104.120.92-0835"
     type: "trojan"
     server: "172.104.120.92"
     port: 443
@@ -191,7 +234,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-172.104.86.229-0857"
+  - name: "🇯🇵JP-172.104.86.229-0836"
     type: "trojan"
     server: "172.104.86.229"
     port: 443
@@ -203,7 +246,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-156.246.91.9-0858"
+  - name: "🇯🇵JP-156.246.91.9-0837"
     type: "trojan"
     server: "156.246.91.9"
     port: 443
@@ -215,7 +258,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-172.104.80.248-0924"
+  - name: "🇯🇵JP-172.104.80.248-0903"
     type: "trojan"
     server: "172.104.80.248"
     port: 443
@@ -227,7 +270,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-108.160.132.178-0925"
+  - name: "🇯🇵JP-108.160.132.178-0904"
     type: "trojan"
     server: "108.160.132.178"
     port: 443
@@ -239,7 +282,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-150.230.212.247-0926"
+  - name: "🇯🇵JP-150.230.212.247-0905"
     type: "trojan"
     server: "150.230.212.247"
     port: 443
@@ -251,7 +294,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-124.156.208.160-0927"
+  - name: "🇯🇵JP-124.156.208.160-0906"
     type: "trojan"
     server: "124.156.208.160"
     port: 443
@@ -263,7 +306,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-172.237.13.221-0928"
+  - name: "🇯🇵JP-172.237.13.221-0907"
     type: "trojan"
     server: "172.237.13.221"
     port: 443
@@ -275,7 +318,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-133.18.140.38-0931"
+  - name: "🇯🇵JP-133.18.140.38-0910"
     type: "trojan"
     server: "133.18.140.38"
     port: 443
@@ -287,7 +330,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-149.28.21.106-0968"
+  - name: "🇯🇵JP-149.28.21.106-0947"
     type: "trojan"
     server: "149.28.21.106"
     port: 443
@@ -299,7 +342,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-96.126.130.217-0991"
+  - name: "🇯🇵JP-96.126.130.217-0970"
     type: "trojan"
     server: "96.126.130.217"
     port: 443
@@ -311,7 +354,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-168.138.212.80-1076"
+  - name: "🇯🇵JP-168.138.212.80-1054"
     type: "trojan"
     server: "168.138.212.80"
     port: 443
@@ -323,45 +366,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇯🇵JP-172.104.78.98-2180"
-    type: "vmess"
-    server: "172.104.78.98"
-    port: 443
-    uuid: "927094d3-d678-4763-8591-e240d0bcae87"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "172.104.78.98"
-    network: "ws"
-    ws-opts:
-      path: "/chat"
-      headers:
-  - name: "🇯🇵JP-23.147.232.7-2474"
-    type: "trojan"
-    server: "23.147.232.7"
-    port: 2096
-    udp: true
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    tls: true
-    servername: "hkk-2-8hhh.ccc3cosmo.top"
-  - name: "🇯🇵JP-45.192.200.133-2493"
-    type: "trojan"
-    server: "45.192.200.133"
-    port: 443
-    udp: true
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇯🇵JP-35.78.169.69-2494"
-    type: "trojan"
-    server: "35.78.169.69"
-    port: 443
-    udp: true
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇯🇵JP-172.105.223.136-4843"
+  - name: "🇯🇵JP-172.105.223.136-1663"
     type: "vmess"
     server: "172.105.223.136"
     port: 443
@@ -376,7 +381,36 @@ proxies:
       path: "/"
       headers:
         Host: "www.microsoft.com"
-  - name: "🇯🇵JP-18.179.31.199-5394"
+  - name: "🇯🇵JP-147.78.244.7-1688"
+    type: "vmess"
+    server: "147.78.244.7"
+    port: 443
+    uuid: "c2907a9a-5024-41fd-be3c-30885585e3ef"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "virmach.qweasdzxc.gq"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "virmach.qweasdzxc.gq"
+  - name: "🇯🇵JP-172.104.78.98-2592"
+    type: "vmess"
+    server: "172.104.78.98"
+    port: 443
+    uuid: "927094d3-d678-4763-8591-e240d0bcae87"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "172.104.78.98"
+    network: "ws"
+    ws-opts:
+      path: "/chat"
+      headers:
+  - name: "🇯🇵JP-18.179.31.199-5664"
     type: "trojan"
     server: "18.179.31.199"
     port: 443
@@ -384,19 +418,44 @@ proxies:
     password: "ND91608427"
     tls: true
     servername: "18.179.31.199"
-  - name: "🇯🇵[www.v2nodes.com] vless-JP-1... #1"
-    type: "vless"
-    server: "193.111.30.37"
-    port: 443
+  - name: "🇯🇵JP-168.110.63.247-5764"
+    type: "vmess"
+    server: "168.110.63.247"
+    port: 8081
+    uuid: "c3bde296-8e44-4b8c-a325-577d5b3cc7c8"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    tls: true
-    servername: "jp3.yohototo.top"
     network: "ws"
     ws-opts:
-      path: "/tyxywsfp=unsafe"
+      path: "/vless"
       headers:
-        Host: "jp3.yohototo.top"
+  - name: "🇯🇵JP_1|4.0MB/s"
+    type: "vless"
+    server: "104.18.32.1"
+    port: 443
+    udp: true
+    uuid: "80594c83-d684-48e5-a5fc-ee08fcba622c"
+    tls: true
+    servername: "vless.kingdudu.top"
+    network: "ws"
+    ws-opts:
+      path: "/vless-cf-wsfp=chrome"
+      headers:
+        Host: "vless.kingdudu.top"
+  - name: "🇯🇵 日本 | JPN"
+    type: "vless"
+    server: "104.17.68.64"
+    port: 443
+    udp: true
+    uuid: "e73d0c47-947f-49a4-aef2-967aaa7b9e6f"
+    tls: true
+    servername: "cf.paisp.online"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "cf.paisp.online"
   - name: "JP 🇯🇵 | @Raydikalx | 9B5C33"
     type: "vmess"
     server: "168.110.63.247"
@@ -409,46 +468,18 @@ proxies:
     ws-opts:
       path: "/vless"
       headers:
-  - name: "JP 🇯🇵 | @Raydikalx | 74A719"
+  - name: "JP 🇯🇵 | @Raydikalx | E4E31B"
     type: "vmess"
-    server: "168.138.43.75"
-    port: 80
-    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
+    server: "161.33.20.255"
+    port: 8880
+    uuid: "e0856508-d693-450a-a099-455091dc4f25"
     alterId: 0
     cipher: "auto"
     udp: true
     network: "ws"
     ws-opts:
-      path: "/cctv13.m3u8"
+      path: "/e0856508-d693-450a-a099-455091dc4f25-vm"
       headers:
-  - name: "JP 🇯🇵 | @Raydikalx | 071DE1"
-    type: "vmess"
-    server: "212.135.211.242"
-    port: 443
-    uuid: "235e318a-8bcb-4480-b256-7b65cc5d0b0a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "aus.lovehk.xyz"
-    network: "ws"
-    ws-opts:
-      path: "/Sydney3"
-      headers:
-        Host: "aus.lovehk.xyz"
-  - name: "JP 🇯🇵 | @Raydikalx | 50EB39"
-    type: "vmess"
-    server: "172.111.146.64"
-    port: 80
-    uuid: "05b8c783-7f59-47f9-9923-06a465679f6a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/vmess/"
-      headers:
-        Host: "zoom.us"
   - name: "JP 🇯🇵 | @Raydikalx | 4F9D7D"
     type: "vmess"
     server: "140.83.57.20"
@@ -464,22 +495,15 @@ proxies:
       path: "/"
       headers:
         Host: "sg.11160321.de5.net"
-  - name: "JP 🇯🇵 | @Raydikalx | 102B75"
+  - name: "JP 🇯🇵 | @Raydikalx | 174D18"
     type: "vmess"
-    server: "140.83.57.20"
-    port: 13118
-    uuid: "1f01e389-fbcb-494c-e46a-210ec36329c2"
+    server: "116.206.92.180"
+    port: 443
+    uuid: "a7e26545-0fb8-4d50-94bc-3740d57a33e8"
     alterId: 0
     cipher: "auto"
     udp: true
-    tls: true
-    servername: "sg.11160321.de5.net"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "sg.11160321.de5.net"
-  - name: "JP 🇯🇵 | @Raydikalx | F2683E"
+  - name: "JP 🇯🇵 | @Raydikalx | 98A489"
     type: "vmess"
     server: "161.33.20.255"
     port: 8880
@@ -491,7 +515,18 @@ proxies:
     ws-opts:
       path: "e0856508-d693-450a-a099-455091dc4f25-vm"
       headers:
-        Host: "161.33.20.255"
+  - name: "JP 🇯🇵 | @Raydikalx | 74A719"
+    type: "vmess"
+    server: "168.138.43.75"
+    port: 80
+    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/cctv13.m3u8"
+      headers:
   - name: "🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵"
     type: "vmess"
     server: "172.111.146.64"
@@ -528,8 +563,15 @@ proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇯🇵JP日本丨yoyapai.com"
-      - "🇯🇵238358 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇯🇵238997 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇯🇵238968 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇯🇵239053 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇯🇵238917 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇯🇵238918 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇯🇵@vpn_ioss ♻️ سرورهای بیشتر عضو شو"
+      - "🇯🇵238984 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "[184480] - 🇯🇵 Japan | @freenettir"
+      - "🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵"
       - "日本3|@ripaojiedian"
       - "日本4|@ripaojiedian"
       - "日本2|@ripaojiedian"
@@ -539,38 +581,36 @@ proxy-groups:
       - "日本3|@ripaojiedian"
       - "日本4|@ripaojiedian"
       - "日本2|@ripaojiedian"
-      - "🇯🇵JP-172.111.146.64-5329"
-      - "🇯🇵JP-168.138.205.100-0275"
-      - "🇯🇵JP-168.110.63.247-5371"
-      - "🇯🇵JP-84.247.155.196-0289"
-      - "🇯🇵JP-84.247.155.196-0286"
-      - "🇯🇵JP-168.110.63.247-0308"
-      - "🇯🇵JP-172.104.120.92-0856"
-      - "🇯🇵JP-172.104.86.229-0857"
-      - "🇯🇵JP-156.246.91.9-0858"
-      - "🇯🇵JP-172.104.80.248-0924"
-      - "🇯🇵JP-108.160.132.178-0925"
-      - "🇯🇵JP-150.230.212.247-0926"
-      - "🇯🇵JP-124.156.208.160-0927"
-      - "🇯🇵JP-172.237.13.221-0928"
-      - "🇯🇵JP-133.18.140.38-0931"
-      - "🇯🇵JP-149.28.21.106-0968"
-      - "🇯🇵JP-96.126.130.217-0991"
-      - "🇯🇵JP-168.138.212.80-1076"
-      - "🇯🇵JP-172.104.78.98-2180"
-      - "🇯🇵JP-23.147.232.7-2474"
-      - "🇯🇵JP-45.192.200.133-2493"
-      - "🇯🇵JP-35.78.169.69-2494"
-      - "🇯🇵JP-172.105.223.136-4843"
-      - "🇯🇵JP-18.179.31.199-5394"
-      - "🇯🇵[www.v2nodes.com] vless-JP-1... #1"
+      - "🇯🇵JP-168.138.205.100-0249"
+      - "🇯🇵JP-84.247.155.196-0257"
+      - "🇯🇵JP-84.247.155.196-0258"
+      - "🇯🇵JP-168.110.63.247-0221"
+      - "🇯🇵JP-172.111.146.64-0301"
+      - "🇯🇵JP-172.104.120.92-0835"
+      - "🇯🇵JP-172.104.86.229-0836"
+      - "🇯🇵JP-156.246.91.9-0837"
+      - "🇯🇵JP-172.104.80.248-0903"
+      - "🇯🇵JP-108.160.132.178-0904"
+      - "🇯🇵JP-150.230.212.247-0905"
+      - "🇯🇵JP-124.156.208.160-0906"
+      - "🇯🇵JP-172.237.13.221-0907"
+      - "🇯🇵JP-133.18.140.38-0910"
+      - "🇯🇵JP-149.28.21.106-0947"
+      - "🇯🇵JP-96.126.130.217-0970"
+      - "🇯🇵JP-168.138.212.80-1054"
+      - "🇯🇵JP-172.105.223.136-1663"
+      - "🇯🇵JP-147.78.244.7-1688"
+      - "🇯🇵JP-172.104.78.98-2592"
+      - "🇯🇵JP-18.179.31.199-5664"
+      - "🇯🇵JP-168.110.63.247-5764"
+      - "🇯🇵JP_1|4.0MB/s"
+      - "🇯🇵 日本 | JPN"
       - "JP 🇯🇵 | @Raydikalx | 9B5C33"
-      - "JP 🇯🇵 | @Raydikalx | 74A719"
-      - "JP 🇯🇵 | @Raydikalx | 071DE1"
-      - "JP 🇯🇵 | @Raydikalx | 50EB39"
+      - "JP 🇯🇵 | @Raydikalx | E4E31B"
       - "JP 🇯🇵 | @Raydikalx | 4F9D7D"
-      - "JP 🇯🇵 | @Raydikalx | 102B75"
-      - "JP 🇯🇵 | @Raydikalx | F2683E"
+      - "JP 🇯🇵 | @Raydikalx | 174D18"
+      - "JP 🇯🇵 | @Raydikalx | 98A489"
+      - "JP 🇯🇵 | @Raydikalx | 74A719"
       - "🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵"
       - "🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵"
       - ">>@V2rayNG3::JP"
