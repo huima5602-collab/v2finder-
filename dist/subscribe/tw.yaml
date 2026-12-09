@@ -3,20 +3,7 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇹🇼 🇨🇳 台湾 | TWN #1"
-    type: "vless"
-    server: "151.242.188.249"
-    port: 443
-    udp: true
-    uuid: "9e6de9ae-8c01-403b-a4eb-0ce846d3734c"
-    tls: true
-    servername: "6t.us.ci"
-    network: "ws"
-    ws-opts:
-      path: "/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome"
-      headers:
-        Host: "6t.us.ci"
-  - name: "🇹🇼TW-85.237.207.141-0530"
+  - name: "🇹🇼TW-85.237.207.141-0528"
     type: "trojan"
     server: "85.237.207.141"
     port: 443
@@ -32,7 +19,6 @@ proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇹🇼 🇨🇳 台湾 | TWN #1"
-      - "🇹🇼TW-85.237.207.141-0530"
+      - "🇹🇼TW-85.237.207.141-0528"
 rules:
   - "MATCH,Proxy Select"
