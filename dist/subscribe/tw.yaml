@@ -3,7 +3,7 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇹🇼TW-85.237.207.141-0525"
+  - name: "🇹🇼TW-85.237.207.141-0515"
     type: "trojan"
     server: "85.237.207.141"
     port: 443
@@ -19,6 +19,6 @@ proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇹🇼TW-85.237.207.141-0525"
+      - "🇹🇼TW-85.237.207.141-0515"
 rules:
   - "MATCH,Proxy Select"
