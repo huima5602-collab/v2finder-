@@ -1,0 +1,89 @@
+mixed-port: 7890
+allow-lan: false
+mode: "rule"
+log-level: "info"
+proxies:
+  - name: "🇹🇼[www.v2nodes.com] vless-TW-3..."
+    type: "vless"
+    server: "140.115.53.51"
+    port: 443
+    udp: true
+    uuid: "43da38b6-16fa-47ee-a872-c225f6d7121c"
+    tls: true
+    servername: "senflarelink-node-p46avr.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "senflarelink-node-p46avr.pages.dev"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN #1"
+    type: "ss"
+    server: "136.176.200.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇹🇼 🇨🇳 台湾 | TWN #3"
+    type: "vless"
+    server: "140.115.53.51"
+    port: 443
+    udp: true
+    uuid: "43da38b6-16fa-47ee-a872-c225f6d7121c"
+    tls: true
+    servername: "senflarelink-node-p46avr.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "senflarelink-node-p46avr.pages.dev"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN #2"
+    type: "vless"
+    server: "35.221.213.37"
+    port: 8444
+    udp: true
+    uuid: "43da38b6-16fa-47ee-a872-c225f6d7121c"
+    tls: true
+    servername: "senflarelink-node-8efn5y.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "senflarelink-node-8efn5y.pages.dev"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
+    type: "vless"
+    server: "35.201.237.248"
+    port: 443
+    udp: true
+    uuid: "a4e9d95f-1b2a-4495-aea7-23b35b750643"
+    tls: true
+    servername: "senflarelink-node-z0ipb4.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "senflarelink-node-z0ipb4.pages.dev"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
+    type: "vless"
+    server: "203.69.23.30"
+    port: 443
+    udp: true
+    uuid: "a4e9d95f-1b2a-4495-aea7-23b35b750643"
+    tls: true
+    servername: "senflarelink-node-6w75nm.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "senflarelink-node-6w75nm.pages.dev"
+proxy-groups:
+  - name: "Proxy Select"
+    type: "select"
+    proxies:
+      - "🇹🇼[www.v2nodes.com] vless-TW-3..."
+      - "🇹🇼 🇨🇳 台湾 | TWN #1"
+      - "🇹🇼 🇨🇳 台湾 | TWN #3"
+      - "🇹🇼 🇨🇳 台湾 | TWN #2"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+rules:
+  - "MATCH,Proxy Select"
