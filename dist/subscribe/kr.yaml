@@ -21,41 +21,6 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷 韩国 | KOR #1"
-    type: "vless"
-    server: "141.164.34.105"
-    port: 8443
-    udp: true
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "adfstat.yandex.ru"
-  - name: "🇰🇷 韩国 | KOR 2"
-    type: "vmess"
-    server: "141.164.34.105"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇰🇷 韩国 | KOR #3"
-    type: "ss"
-    server: "141.164.34.105"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇰🇷 韩国 | KOR #2"
-    type: "vmess"
-    server: "141.164.34.105"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "141.164.34.105"
   - name: "🇰🇷KR-118.218.10.159-0981"
     type: "trojan"
     server: "118.218.10.159"
@@ -211,6 +176,14 @@ proxies:
     password: "7118b5f4-0ea4-4c11-be7f-11471cb91e4a"
     tls: true
     servername: "144.24.72.126"
+  - name: "🇰🇷KR-3.34.6.217-4759"
+    type: "trojan"
+    server: "3.34.6.217"
+    port: 443
+    udp: true
+    password: "xxoo"
+    tls: true
+    servername: "3.34.6.217"
   - name: "🇰🇷KR-158.247.253.243-5708"
     type: "trojan"
     server: "158.247.253.243"
@@ -219,6 +192,94 @@ proxies:
     password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
     tls: true
     servername: "158.247.253.243"
+  - name: "🇰🇷[www.v2nodes.com] ss-KR-1126..."
+    type: "ss"
+    server: "115.161.136.145"
+    port: 10099
+    cipher: "chacha20-ietf-poly1305"
+    password: "12242"
+    udp: true
+  - name: "🇰🇷 韩国 | KOR #1"
+    type: "vless"
+    server: "141.164.34.105"
+    port: 8443
+    udp: true
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    servername: "adfstat.yandex.ru"
+  - name: "🇰🇷 韩国 | KOR 2"
+    type: "vmess"
+    server: "141.164.34.105"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇰🇷 韩国 | KOR #3"
+    type: "ss"
+    server: "141.164.34.105"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇰🇷 韩国 | KOR #2"
+    type: "vmess"
+    server: "141.164.34.105"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "141.164.34.105"
+  - name: "KR 🇰🇷 | @Raydikalx | 6C9E0A"
+    type: "vmess"
+    server: "141.164.34.105"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "KR 🇰🇷 | @Raydikalx | ED5343"
+    type: "vmess"
+    server: "146.56.112.110"
+    port: 8888
+    uuid: "e7c302f3-90d6-42dd-9d7d-94a3683a3707"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "KR 🇰🇷 | @Raydikalx | 30C2DD"
+    type: "vmess"
+    server: "129.154.61.196"
+    port: 800
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "KR 🇰🇷 | @Raydikalx | 7E8798"
+    type: "vmess"
+    server: "129.154.61.196"
+    port: 800
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "KR 🇰🇷 | @Raydikalx | D518F1"
+    type: "vmess"
+    server: "132.145.80.230"
+    port: 80
+    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/cctv13.m3u8"
+      headers:
   - name: "KR 🇰🇷 | @Raydikalx | A6AC1E"
     type: "vmess"
     server: "104.37.215.67"
@@ -233,36 +294,38 @@ proxies:
     ws-opts:
       path: "/path/191019072927"
       headers:
-  - name: "KR 🇰🇷 | @Raydikalx | 7E8798"
+  - name: "KR 🇰🇷 | @Raydikalx | 9F3BE6"
     type: "vmess"
-    server: "129.154.61.196"
-    port: 800
-    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    server: "132.145.80.230"
+    port: 80
+    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇰🇷KR-104.37.215.83-1464"
-    type: "vmess"
-    server: "104.37.215.83"
-    port: 30000
-    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
-    alterId: 64
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "www.19289243.xyz"
     network: "ws"
     ws-opts:
-      path: "/path/191019072927"
+      path: "/cctv13.m3u8"
       headers:
-        Host: "www.19289243.xyz"
-  - name: "KR 🇰🇷 | @Raydikalx | ED5343"
-    type: "vmess"
-    server: "146.56.112.110"
-    port: 8888
-    uuid: "e7c302f3-90d6-42dd-9d7d-94a3683a3707"
-    alterId: 0
-    cipher: "auto"
+        Host: "132.145.80.230"
+  - name: "🇰🇷"
+    type: "vless"
+    server: "47.80.60.254"
+    port: 443
+    udp: true
+    uuid: "eeb6823c-b926-4ea2-866a-5542edd26e59"
+    tls: true
+    servername: "t1s1.rittbo.kdns.fr"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "t1s1.rittbo.kdns.fr"
+  - name: "🇰🇷"
+    type: "ss"
+    server: "47.80.60.254"
+    port: 443
+    cipher: "y���m���v��\u001eko�릾�6y�v��"
+    password: "y���m���v��\u001eko�릾�6y�v��}"
     udp: true
 proxy-groups:
   - name: "Proxy Select"
@@ -270,10 +333,6 @@ proxy-groups:
     proxies:
       - "🇰🇷[www.v2nodes.com] vless-KR-1..."
       - "🇰🇷[www.v2nodes.com] vless-KR-1... #1"
-      - "🇰🇷 韩国 | KOR #1"
-      - "🇰🇷 韩国 | KOR 2"
-      - "🇰🇷 韩国 | KOR #3"
-      - "🇰🇷 韩国 | KOR #2"
       - "🇰🇷KR-118.218.10.159-0981"
       - "🇰🇷KR-150.230.249.88-0991"
       - "🇰🇷KR-158.180.71.69-0998"
@@ -287,10 +346,21 @@ proxy-groups:
       - "🇰🇷KR-104.37.215.83-1480"
       - "🇰🇷KR-138.2.115.240-3484"
       - "🇰🇷KR-144.24.72.126-3700"
+      - "🇰🇷KR-3.34.6.217-4759"
       - "🇰🇷KR-158.247.253.243-5708"
-      - "KR 🇰🇷 | @Raydikalx | A6AC1E"
-      - "KR 🇰🇷 | @Raydikalx | 7E8798"
-      - "🇰🇷KR-104.37.215.83-1464"
+      - "🇰🇷[www.v2nodes.com] ss-KR-1126..."
+      - "🇰🇷 韩国 | KOR #1"
+      - "🇰🇷 韩国 | KOR 2"
+      - "🇰🇷 韩国 | KOR #3"
+      - "🇰🇷 韩国 | KOR #2"
+      - "KR 🇰🇷 | @Raydikalx | 6C9E0A"
       - "KR 🇰🇷 | @Raydikalx | ED5343"
+      - "KR 🇰🇷 | @Raydikalx | 30C2DD"
+      - "KR 🇰🇷 | @Raydikalx | 7E8798"
+      - "KR 🇰🇷 | @Raydikalx | D518F1"
+      - "KR 🇰🇷 | @Raydikalx | A6AC1E"
+      - "KR 🇰🇷 | @Raydikalx | 9F3BE6"
+      - "🇰🇷"
+      - "🇰🇷"
 rules:
   - "MATCH,Proxy Select"
