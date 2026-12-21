@@ -3,86 +3,36 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇬🇧247431 | ⚡️Telegram = t.me/SOSkeyNET"
+  - name: "🇬🇧248166 | ⚡️Telegram = t.me/SOSkeyNET"
     type: "ss"
-    server: "82.153.62.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "141.98.101.182"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
     udp: true
-  - name: "🇬🇧247426 | ⚡️Telegram = t.me/SOSkeyNET"
-    type: "vmess"
-    server: "188.191.111.56"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇬🇧248203 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "trojan"
+    server: "151.101.56.90"
+    port: 443
     udp: true
+    password: "miTivpn"
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇬🇧247489 | ⚡️Telegram = t.me/SOSkeyNET"
-    type: "vmess"
-    server: "158.173.134.208"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    servername: "ssl.fastly.com"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net"
+  - name: "🇬🇧248111 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "vless"
+    server: "188.191.111.47"
+    port: 52014
     udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇬🇧247331 | ⚡️Telegram = t.me/SOSkeyNET"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+  - name: "🇬🇧248145 | ⚡️Telegram = t.me/SOSkeyNET"
     type: "vmess"
-    server: "82.110.60.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇬🇧GB_5_@Surfboardv2ray"
-    type: "vmess"
-    server: "176.126.194.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇬🇧GB_6_@Surfboardv2ray"
-    type: "vmess"
-    server: "82.152.192.201"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇬🇧GB_10_@Surfboardv2ray"
-    type: "vmess"
-    server: "82.152.192.207"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇬🇧GB_14_@Surfboardv2ray"
-    type: "vmess"
-    server: "80.174.120.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇬🇧GB_3_@Surfboardv2ray"
-    type: "vmess"
-    server: "82.152.192.167"
+    server: "87.83.1.33"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -100,9 +50,99 @@ proxies:
     udp: true
     tls: true
     servername: "82.153.233.42"
-  - name: "🇬🇧 Join+Telegram:@FarahVPN 🇬🇧"
+  - name: "🇬🇧 @V2HUBIR | کانفیگ روزانه"
     type: "vmess"
-    server: "142.202.51.113"
+    server: "82.153.233.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.233.51"
+  - name: "🇬🇧 @V2HUBIR | کانفیگ روزانه"
+    type: "vmess"
+    server: "82.153.62.133"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇬🇧 @V2HUBIR | کانفیگ روزانه"
+    type: "vmess"
+    server: "87.83.1.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "87.83.1.33"
+  - name: "🇬🇧 @V2HUBIR | کانفیگ روزانه"
+    type: "vmess"
+    server: "176.126.192.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇬🇧GB-🚀@VPNine1"
+    type: "vmess"
+    server: "82.153.62.142"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.62.142"
+  - name: "🇬🇧GB-🚀@VPNine1"
+    type: "vmess"
+    server: "82.153.62.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.62.15"
+  - name: "🇬🇧GB-🚀@VPNine1"
+    type: "vmess"
+    server: "82.153.62.153"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇬🇧GB-🚀@VPNine1"
+    type: "vmess"
+    server: "82.153.62.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.62.24"
+  - name: "🇬🇧GB_4_@Surfboardv2ray|||14050930|surfboardv2ray|V2rayCh"
+    type: "vmess"
+    server: "87.82.61.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇬🇧248256 | ⚡️Telegram = t.me/SOSkeyNET"
+    type: "vmess"
+    server: "149.7.16.30"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -112,17 +152,17 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇬🇧 @V2HUBIR | کانفیگ روزانه"
     type: "vmess"
-    server: "176.126.194.33"
-    port: 11371
+    server: "176.126.194.26"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "英国 V2CROSS.COM"
+  - name: "🇬🇧248178 | ⚡️Telegram = t.me/SOSkeyNET"
     type: "vmess"
-    server: "82.153.233.42"
+    server: "82.153.62.133"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -130,9 +170,16 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #1"
+  - name: "英国+V2CROSS.COM"
     type: "vless"
-    server: "176.126.194.25"
+    server: "82.153.62.143"
+    port: 52014
+    udp: true
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+  - name: "🇬🇧[www.v2nodes.com] vless-GB-1..."
+    type: "vless"
+    server: "176.126.194.34"
     port: 52014
     udp: true
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
@@ -144,6 +191,14 @@ proxies:
     port: 4443
     udp: true
     uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #3"
+    type: "vless"
+    server: "130.12.242.106"
+    port: 443
+    udp: true
+    uuid: "bc058e69-0444-4c7b-98da-bd67f0b143da"
+    tls: true
+    servername: "deepl.com"
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1626..."
     type: "ss"
     server: "185.122.130.9"
@@ -151,7 +206,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧GB_1|2.7MB/s"
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1626... #1"
     type: "ss"
     server: "158.173.134.9"
     port: 19999
@@ -160,47 +215,40 @@ proxies:
     udp: true
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1625..."
     type: "ss"
-    server: "172.99.190.13"
+    server: "149.7.16.30"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #1"
     type: "ss"
-    server: "149.7.16.30"
+    server: "172.99.190.149"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #2"
     type: "ss"
-    server: "172.99.190.149"
+    server: "149.7.16.66"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #3"
     type: "ss"
-    server: "149.7.16.66"
+    server: "172.99.190.64"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #4"
     type: "ss"
-    server: "172.99.190.64"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #5"
-    type: "ss"
     server: "38.114.120.191"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #6"
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #5"
     type: "ss"
     server: "66.163.117.245"
     port: 443
@@ -210,13 +258,6 @@ proxies:
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1616..."
     type: "ss"
     server: "198.244.201.129"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1616... #1"
-    type: "ss"
-    server: "198.244.202.215"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -242,434 +283,518 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧 英国 | GBR"
-    type: "vmess"
-    server: "176.126.194.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇬🇧 英国 | GBR #2"
-    type: "vless"
-    server: "185.122.130.25"
-    port: 52014
-    udp: true
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-  - name: "🇬🇧 英国 | GBR #3"
-    type: "vless"
-    server: "87.82.61.61"
-    port: 52014
-    udp: true
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-  - name: "🇬🇧 英国 | GBR #1"
-    type: "vmess"
-    server: "176.126.194.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "176.126.194.17"
-  - name: "🇬🇧GB-82.153.62.136-1853"
-    type: "ss"
-    server: "82.153.62.136"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.38.31.187-0202"
-    type: "ss"
-    server: "82.38.31.187"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.201-0198"
-    type: "ss"
-    server: "82.38.31.201"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.212-0196"
-    type: "ss"
-    server: "82.38.31.212"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.180-0189"
-    type: "ss"
-    server: "82.38.31.180"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.213-0582"
-    type: "ss"
-    server: "82.38.31.213"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.202-0192"
-    type: "ss"
-    server: "82.38.31.202"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.181-0184"
-    type: "ss"
-    server: "82.38.31.181"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.184-0179"
-    type: "ss"
-    server: "82.38.31.184"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.207-0579"
-    type: "ss"
-    server: "82.38.31.207"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-158.173.134.9-0167"
-    type: "ss"
-    server: "158.173.134.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.38.31.189-0180"
-    type: "ss"
-    server: "82.38.31.189"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.193-0188"
-    type: "ss"
-    server: "82.38.31.193"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.192-0226"
-    type: "ss"
-    server: "82.38.31.192"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.153.233.45-0177"
-    type: "ss"
-    server: "82.153.233.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.38.31.190-5784"
-    type: "ss"
-    server: "82.38.31.190"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.153.62.190-0262"
-    type: "ss"
-    server: "82.153.62.190"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.38.31.214-0203"
-    type: "ss"
-    server: "82.38.31.214"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.153.62.81-0629"
-    type: "ss"
-    server: "82.153.62.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.153.62.108-0171"
-    type: "ss"
-    server: "82.153.62.108"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.153.62.163-0191"
-    type: "ss"
-    server: "82.153.62.163"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.38.31.210-0193"
-    type: "ss"
-    server: "82.38.31.210"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.191-0181"
-    type: "ss"
-    server: "82.38.31.191"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.38.31.186-0178"
-    type: "ss"
-    server: "82.38.31.186"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-82.110.60.9-0209"
-    type: "ss"
-    server: "82.110.60.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-185.176.206.9-0285"
+  - name: "🇬🇧GB-185.176.206.9-0269"
     type: "ss"
     server: "185.176.206.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧GB-82.38.31.206-0195"
+  - name: "🇬🇧GB-82.153.62.117-0630"
     type: "ss"
-    server: "82.38.31.206"
+    server: "82.153.62.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.194-0192"
+    type: "ss"
+    server: "82.38.31.194"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-82.38.31.208-0228"
+  - name: "🇬🇧GB-82.153.62.190-0232"
+    type: "ss"
+    server: "82.153.62.190"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.153.62.36-2610"
+    type: "ss"
+    server: "82.153.62.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.191-0252"
+    type: "ss"
+    server: "82.38.31.191"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.180-0193"
+    type: "ss"
+    server: "82.38.31.180"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.153.62.9-0504"
+    type: "ss"
+    server: "82.153.62.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.153.62.90-0631"
+    type: "ss"
+    server: "82.153.62.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.153.233.27-0487"
+    type: "ss"
+    server: "82.153.233.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.217-0189"
+    type: "ss"
+    server: "82.38.31.217"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.186-0255"
+    type: "ss"
+    server: "82.38.31.186"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.192-0217"
+    type: "ss"
+    server: "82.38.31.192"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.207-0205"
+    type: "ss"
+    server: "82.38.31.207"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.208-0302"
     type: "ss"
     server: "82.38.31.208"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-38.114.120.191-0538"
+  - name: "🇬🇧GB-82.38.31.201-0184"
     type: "ss"
-    server: "38.114.120.191"
+    server: "82.38.31.201"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.153.62.81-0241"
+    type: "ss"
+    server: "82.153.62.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧GB-82.38.31.62-0322"
+  - name: "🇬🇧GB-82.38.31.213-0194"
     type: "ss"
-    server: "82.38.31.62"
+    server: "82.38.31.213"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-82.38.31.48-0321"
+  - name: "🇬🇧GB-82.38.31.206-0300"
     type: "ss"
-    server: "82.38.31.48"
+    server: "82.38.31.206"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-172.99.190.13-0532"
+  - name: "🇬🇧GB-82.38.31.205-0179"
     type: "ss"
-    server: "172.99.190.13"
+    server: "82.38.31.205"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.190-0222"
+    type: "ss"
+    server: "82.38.31.190"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.153.233.45-0218"
+    type: "ss"
+    server: "82.153.233.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧GB-178.83.185.156-0335"
+  - name: "🇬🇧GB-82.38.31.214-0234"
     type: "ss"
-    server: "178.83.185.156"
+    server: "82.38.31.214"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-82.38.31.47-0315"
+  - name: "🇬🇧GB-82.38.31.179-5365"
     type: "ss"
-    server: "82.38.31.47"
+    server: "82.38.31.179"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-82.38.31.49-0319"
+  - name: "🇬🇧GB-82.38.31.189-0213"
     type: "ss"
-    server: "82.38.31.49"
+    server: "82.38.31.189"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-82.38.31.61-0324"
+  - name: "🇬🇧GB-82.38.31.187-0183"
     type: "ss"
-    server: "82.38.31.61"
+    server: "82.38.31.187"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-82.38.31.35-0332"
+  - name: "🇬🇧GB-82.153.233.81-0490"
     type: "ss"
-    server: "82.38.31.35"
+    server: "82.153.233.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.212-0185"
+    type: "ss"
+    server: "82.38.31.212"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-82.38.31.66-0328"
+  - name: "🇬🇧GB-82.38.31.210-0251"
     type: "ss"
-    server: "82.38.31.66"
+    server: "82.38.31.210"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-82.38.31.162-0326"
+  - name: "🇬🇧GB-82.38.31.202-0198"
     type: "ss"
-    server: "82.38.31.162"
-    port: 443
+    server: "82.38.31.202"
+    port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-172.99.190.149-0535"
+  - name: "🇬🇧GB-82.153.233.9-0658"
+    type: "ss"
+    server: "82.153.233.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.110.60.9-0264"
+    type: "ss"
+    server: "82.110.60.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-158.173.134.9-0207"
+    type: "ss"
+    server: "158.173.134.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.153.233.36-0626"
+    type: "ss"
+    server: "82.153.233.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.181-0199"
+    type: "ss"
+    server: "82.38.31.181"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.203-0197"
+    type: "ss"
+    server: "82.38.31.203"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.216-0196"
+    type: "ss"
+    server: "82.38.31.216"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.193-0214"
+    type: "ss"
+    server: "82.38.31.193"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.184-0200"
+    type: "ss"
+    server: "82.38.31.184"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.153.62.163-0249"
+    type: "ss"
+    server: "82.153.62.163"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.153.62.18-0616"
+    type: "ss"
+    server: "82.153.62.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.153.62.108-0242"
+    type: "ss"
+    server: "82.153.62.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.153.62.154-0506"
+    type: "ss"
+    server: "82.153.62.154"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-149.7.16.30-0532"
+    type: "ss"
+    server: "149.7.16.30"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-172.99.190.149-0533"
     type: "ss"
     server: "172.99.190.149"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧GB-82.38.31.46-0575"
-    type: "ss"
-    server: "82.38.31.46"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-  - name: "🇬🇧GB-198.244.202.215-0325"
-    type: "ss"
-    server: "198.244.202.215"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-38.114.120.221-0543"
-    type: "ss"
-    server: "38.114.120.221"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-172.99.190.64-0537"
-    type: "ss"
-    server: "172.99.190.64"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.38.31.199-5782"
-    type: "ss"
-    server: "82.38.31.199"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-198.244.201.129-0540"
-    type: "ss"
-    server: "198.244.201.129"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-82.38.31.178-0583"
-    type: "ss"
-    server: "82.38.31.178"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-149.7.16.66-0536"
+  - name: "🇬🇧GB-149.7.16.66-0534"
     type: "ss"
     server: "149.7.16.66"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧GB-82.38.31.176-5781"
+  - name: "🇬🇧GB-38.114.120.191-0326"
+    type: "ss"
+    server: "38.114.120.191"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.66-5385"
+    type: "ss"
+    server: "82.38.31.66"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.61-5383"
+    type: "ss"
+    server: "82.38.31.61"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.62-0335"
+    type: "ss"
+    server: "82.38.31.62"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.49-5357"
+    type: "ss"
+    server: "82.38.31.49"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.48-0336"
+    type: "ss"
+    server: "82.38.31.48"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.47-5359"
+    type: "ss"
+    server: "82.38.31.47"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-198.244.202.215-0539"
+    type: "ss"
+    server: "198.244.202.215"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.35-5376"
+    type: "ss"
+    server: "82.38.31.35"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.46-0572"
+    type: "ss"
+    server: "82.38.31.46"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-38.114.120.221-0541"
+    type: "ss"
+    server: "38.114.120.221"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.162-0573"
+    type: "ss"
+    server: "82.38.31.162"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "🇬🇧GB-198.244.201.129-0538"
+    type: "ss"
+    server: "198.244.201.129"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-172.99.190.13-0531"
+    type: "ss"
+    server: "172.99.190.13"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-82.38.31.176-5386"
     type: "ss"
     server: "82.38.31.176"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇬🇧GB-57.129.132.223-1160"
-    type: "vmess"
-    server: "57.129.132.223"
-    port: 80
-    uuid: "a25cbf11-2908-4a1b-a3a8-9a571777dca3"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇬🇧GB-82.38.31.199-5382"
+    type: "ss"
+    server: "82.38.31.199"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-    network: "ws"
-    ws-opts:
-      path: "/vmess/"
-      headers:
-        Host: "google.com"
-  - name: "🇬🇧GB-66.163.117.245-0539"
+  - name: "🇬🇧GB-82.38.31.218-5372"
+    type: "ss"
+    server: "82.38.31.218"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.219-5366"
+    type: "ss"
+    server: "82.38.31.219"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.38.31.178-0580"
+    type: "ss"
+    server: "82.38.31.178"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "🇬🇧GB-82.153.62.136-0178"
+    type: "ss"
+    server: "82.153.62.136"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-172.99.190.64-0535"
+    type: "ss"
+    server: "172.99.190.64"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧GB-66.163.117.245-0537"
     type: "ss"
     server: "66.163.117.245"
     port: 443
     cipher: "chacha20-ietf-poly1305"
     password: "n87cM0Lv7Y3T"
     udp: true
-  - name: "🇬🇧GB-141.98.101.179-5780"
+  - name: "🇬🇧GB-141.98.101.181-5389"
+    type: "ss"
+    server: "141.98.101.181"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+    udp: true
+  - name: "🇬🇧GB-141.98.101.179-5364"
     type: "ss"
     server: "141.98.101.179"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
     udp: true
-  - name: "🇬🇧GB-141.98.101.182-5778"
+  - name: "🇬🇧GB-141.98.101.182-5362"
     type: "ss"
     server: "141.98.101.182"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
     udp: true
-  - name: "🇬🇧GB-141.98.101.178-5779"
+  - name: "🇬🇧GB-141.98.101.178-5363"
     type: "ss"
     server: "141.98.101.178"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
     udp: true
-  - name: "🇬🇧GB-142.202.51.22-0300"
+  - name: "🇬🇧GB-142.202.51.22-0540"
     type: "ss"
     server: "142.202.51.22"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧GB-51.89.138.147-0422"
+  - name: "🇬🇧GB-51.89.138.147-0420"
     type: "vmess"
     server: "51.89.138.147"
     port: 80
@@ -681,28 +806,7 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇬🇧GB-82.38.31.179-0175"
-    type: "ss"
-    server: "82.38.31.179"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧GB-149.7.16.30-0533"
-    type: "ss"
-    server: "149.7.16.30"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB-141.98.101.181-0545"
-    type: "ss"
-    server: "141.98.101.181"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-    udp: true
-  - name: "🇬🇧GB-132.145.51.172-3782"
+  - name: "🇬🇧GB-132.145.51.172-3362"
     type: "trojan"
     server: "132.145.51.172"
     port: 443
@@ -710,7 +814,7 @@ proxies:
     password: "02e653c9-7c93-46a9-999d-11834bd0c577"
     tls: true
     servername: "132.145.51.172"
-  - name: "🇬🇧GB-51.75.160.126-5107"
+  - name: "🇬🇧GB-51.75.160.126-4687"
     type: "vmess"
     server: "51.75.160.126"
     port: 80
@@ -722,7 +826,7 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇬🇧GB-185.44.76.188-5421"
+  - name: "🇬🇧GB-185.44.76.188-5001"
     type: "trojan"
     server: "185.44.76.188"
     port: 443
@@ -730,21 +834,21 @@ proxies:
     password: "8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272"
     tls: true
     servername: "185.44.76.188"
-  - name: "🇬🇧GB-172.99.190.149-6367"
+  - name: "🇬🇧GB-172.99.190.149-5929"
     type: "ss"
     server: "172.99.190.149"
     port: 443
     cipher: "aes-256-gcm"
     password: "pKEW8JPByTVTLtM"
     udp: true
-  - name: "🇬🇧GB-172.99.190.149-6959"
+  - name: "🇬🇧GB-172.99.190.149-6521"
     type: "ss"
     server: "172.99.190.149"
     port: 8080
     cipher: "aes-256-gcm"
     password: "KixLvKzwjekG00rm"
     udp: true
-  - name: "🇬🇧GB-51.38.71.175-7979"
+  - name: "🇬🇧GB-51.38.71.175-7541"
     type: "trojan"
     server: "51.38.71.175"
     port: 80
@@ -752,50 +856,100 @@ proxies:
     password: "b640d791-ff83-4300-b509-c2a02f97f167"
     tls: true
     servername: "uk1.trojanvh.xyz"
-  - name: "🇬🇧 机场推荐:dafei.de 英国 15"
-    type: "vless"
-    server: "194.147.173.117"
-    port: 443
-    udp: true
-    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
-    tls: true
-    servername: "uk1.connectsuite.org"
-    network: "ws"
-    ws-opts:
-      path: "/cdn-cgi/ws"
-      headers:
-        Host: "uk1.connectsuite.org"
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1626... #1"
+  - name: "🇬🇧 机场推荐:dafei.de 英国 12"
     type: "ss"
     server: "158.173.134.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧 英国 | GBR"
+  - name: "🇬🇧 机场推荐:dafei.de 英国 13"
     type: "vmess"
-    server: "176.126.194.17"
-    port: 1270
+    server: "87.83.1.33"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "176.126.194.17"
-  - name: "🇬🇧 英国 | GBR"
+    servername: "xmfhlpy.com"
+  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #1"
     type: "vless"
-    server: "185.122.130.25"
+    server: "57.129.131.200"
+    port: 4443
+    udp: true
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+  - name: "🇬🇧 英国 | GBR #4"
+    type: "ss"
+    server: "185.122.130.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1625..."
+    type: "ss"
+    server: "172.99.190.13"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #1"
+    type: "ss"
+    server: "149.7.16.30"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #2"
+    type: "ss"
+    server: "172.99.190.149"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1616... #1"
+    type: "ss"
+    server: "198.244.202.215"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧 英国 | GBR #1"
+    type: "vless"
+    server: "176.126.194.25"
     port: 52014
     udp: true
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-  - name: "🇬🇧 英国 | GBR"
+    tls: true
+    servername: "cloudflare.com"
+  - name: "🇬🇧 英国 | GBR #2"
     type: "vless"
-    server: "87.82.61.61"
+    server: "188.191.111.27"
     port: 52014
     udp: true
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+  - name: "🇬🇧 英国 | GBR 3"
+    type: "vmess"
+    server: "87.83.1.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇬🇧 英国 | GBR #3"
+    type: "vmess"
+    server: "87.83.1.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "87.83.1.33"
   - name: "v2go | 🇬🇧 GB | VLESS | 75"
     type: "vless"
     server: "31.76.30.253"
@@ -826,26 +980,6 @@ proxies:
     cipher: "aes-128-gcm"
     password: "shadowsocks"
     udp: true
-  - name: "v2go | 🇬🇧 GB | VLESS | 89"
-    type: "vless"
-    server: "31.77.144.255"
-    port: 8444
-    udp: true
-    uuid: "95580a09-cce7-4b62-af74-a514083ba9e4"
-    network: "xhttp"
-  - name: "v2go | 🇬🇧 GB | VMESS | 25"
-    type: "vmess"
-    server: "57.129.132.223"
-    port: 80
-    uuid: "a25cbf11-2908-4a1b-a3a8-9a571777dca3"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/vmess/"
-      headers:
-        Host: "google.com"
   - name: "v2go | 🇬🇧 GB | VMESS | 108"
     type: "vmess"
     server: "141.11.139.102"
@@ -861,80 +995,7 @@ proxies:
     udp: true
     uuid: "5cbc49cc-b18a-414c-8491-5aed339a0223"
     network: "tcp"
-  - name: "GB 🇬🇧 | @Raydikalx | 24AD1C"
-    type: "vmess"
-    server: "38.114.120.212"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "38.114.120.212"
-  - name: "GB 🇬🇧 | @Raydikalx | 11B223"
-    type: "vmess"
-    server: "82.110.60.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "82.110.60.42"
-  - name: "GB 🇬🇧 | @Raydikalx | 553CA4"
-    type: "vmess"
-    server: "82.153.62.71"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | AB5B41"
-    type: "vmess"
-    server: "82.153.62.133"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | DE738D"
-    type: "vmess"
-    server: "82.153.62.80"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "82.153.62.80"
-  - name: "GB 🇬🇧 | @Raydikalx | 0BF589"
-    type: "vmess"
-    server: "82.110.60.96"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "82.110.60.96"
-  - name: "GB 🇬🇧 | @Raydikalx | 9D0023"
-    type: "vmess"
-    server: "57.128.164.21"
-    port: 80
-    uuid: "d94c0c3e-94cc-4177-ae6d-9a2ead84cd97"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560"
-      headers:
-        Host: "https.http.www.net.com.ramseyv2.ir."
-  - name: "GB 🇬🇧 | @Raydikalx | BC39DB"
+  - name: "GB 🇬🇧 | @Raydikalx | BE2384"
     type: "vmess"
     server: "82.153.233.33"
     port: 11371
@@ -943,10 +1004,10 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | DE23D3"
+    servername: "82.153.233.33"
+  - name: "GB 🇬🇧 | @Raydikalx | F5ADF1"
     type: "vmess"
-    server: "87.83.1.6"
+    server: "87.82.61.24"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -954,16 +1015,86 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | A31638"
+  - name: "GB 🇬🇧 | @Raydikalx | 058A8D"
     type: "vmess"
-    server: "82.153.233.51"
+    server: "82.153.233.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 1BC2B4"
+    type: "vmess"
+    server: "82.153.233.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 5D2CFC"
+    type: "vmess"
+    server: "188.191.111.6"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "82.153.233.51"
+    servername: "188.191.111.6"
+  - name: "GB 🇬🇧 | @Raydikalx | 39928D"
+    type: "vmess"
+    server: "151.101.56.90"
+    port: 443
+    uuid: "6ba68c69-e108-502d-7b1c-e806fbc3cccd"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "default.ssl.fastly.net"
+  - name: "GB 🇬🇧 | @Raydikalx | A6B09E"
+    type: "vmess"
+    server: "87.82.61.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 9BE47C"
+    type: "vmess"
+    server: "82.153.62.116"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | E5BCA8"
+    type: "vmess"
+    server: "142.202.51.113"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 2962A3"
+    type: "vmess"
+    server: "82.153.62.187"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "GB 🇬🇧 | @Raydikalx | 08F878"
     type: "vmess"
     server: "176.126.194.15"
@@ -974,16 +1105,6 @@ proxies:
     udp: true
     tls: true
     servername: "176.126.194.15"
-  - name: "GB 🇬🇧 | @Raydikalx | 6EC9B9"
-    type: "vmess"
-    server: "82.153.233.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "82.153.233.42"
   - name: "GB 🇬🇧 | @Raydikalx | FD94F0"
     type: "vmess"
     server: "82.110.60.96"
@@ -994,9 +1115,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 7662D1"
+  - name: "GB 🇬🇧 | @Raydikalx | 831E0F"
     type: "vmess"
-    server: "149.7.16.72"
+    server: "149.7.16.228"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1004,19 +1125,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | DA7E8D"
+  - name: "GB 🇬🇧 | @Raydikalx | 9E8EA0"
     type: "vmess"
-    server: "82.110.60.89"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | DD158A"
-    type: "vmess"
-    server: "82.110.60.69"
+    server: "176.126.194.42"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1024,9 +1135,62 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | C37F21"
+  - name: "GB 🇬🇧 | @Raydikalx | C97BB4"
     type: "vmess"
-    server: "82.153.62.6"
+    server: "82.153.62.144"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 4DE8B6"
+    type: "vmess"
+    server: "51.38.71.147"
+    port: 2053
+    uuid: "72f2cbe4-2874-45b7-b6aa-b93077c10c72"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "node-uk.connectsuite.org"
+  - name: "GB 🇬🇧 | @Raydikalx | D2ACA3"
+    type: "vmess"
+    server: "57.128.164.21"
+    port: 80
+    uuid: "bda82bcd-f6e2-46ae-9552-673f0b87ac30"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/d3d3LmlyYW5ob3N0LmNvbQ=="
+      headers:
+        Host: "https.http.www.net.com.ramseyv2.ir."
+  - name: "GB 🇬🇧 | @Raydikalx | 1BAE95"
+    type: "vmess"
+    server: "142.202.51.47"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | D42DD4"
+    type: "vmess"
+    server: "176.126.192.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "176.126.192.6"
+  - name: "GB 🇬🇧 | @Raydikalx | DE23D3"
+    type: "vmess"
+    server: "87.83.1.6"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1044,102 +1208,34 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | E2A487"
-    type: "vmess"
-    server: "176.126.194.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "176.126.194.24"
-  - name: "GB 🇬🇧 | @Raydikalx | 674BF0"
+  - name: "GB 🇬🇧 | @Raydikalx | FADDFE"
     type: "vmess"
     server: "57.129.132.223"
     port: 80
     uuid: "a25cbf11-2908-4a1b-a3a8-9a571777dca3"
     alterId: 0
+    cipher: "none"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/vmess/"
+      headers:
+        Host: "google.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 410E97"
+    type: "vmess"
+    server: "77.68.12.207"
+    port: 10000
+    uuid: "f8c2b4dc-aca4-11f1-90d8-d7e65112c6d1"
+    alterId: 0
     cipher: "auto"
     udp: true
     network: "ws"
     ws-opts:
-      path: "/vmess/?ed"
+      path: "/vpnjantit"
       headers:
-        Host: "google.com"
-  - name: "GB 🇬🇧 | @Raydikalx | CF8DE1"
+  - name: "GB 🇬🇧 | @Raydikalx | 8CE33A"
     type: "vmess"
-    server: "142.202.51.42"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "142.202.51.42"
-  - name: "GB 🇬🇧 | @Raydikalx | A2EA62"
-    type: "vmess"
-    server: "82.153.62.35"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | C29A12"
-    type: "vmess"
-    server: "176.126.194.44"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "176.126.194.44"
-  - name: "GB 🇬🇧 | @Raydikalx | 67C5CD"
-    type: "vmess"
-    server: "142.202.51.113"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "142.202.51.113"
-  - name: "GB 🇬🇧 | @Raydikalx | 931956"
-    type: "vmess"
-    server: "176.126.194.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 263E4C"
-    type: "vmess"
-    server: "82.153.62.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "82.153.62.62"
-  - name: "GB 🇬🇧 | @Raydikalx | 0F78C8"
-    type: "vmess"
-    server: "82.153.233.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "82.153.233.6"
-  - name: "GB 🇬🇧 | @Raydikalx | 7CE806"
-    type: "vmess"
-    server: "82.153.62.69"
+    server: "82.110.60.42"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1157,9 +1253,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 4BBD76"
+  - name: "GB 🇬🇧 | @Raydikalx | AF9789"
     type: "vmess"
-    server: "82.153.233.42"
+    server: "82.153.62.178"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1167,9 +1263,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 1C5831"
+  - name: "GB 🇬🇧 | @Raydikalx | BC39DB"
     type: "vmess"
-    server: "188.191.111.46"
+    server: "82.153.233.33"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1177,9 +1273,19 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | E4CBFF"
+  - name: "GB 🇬🇧 | @Raydikalx | A8D79E"
     type: "vmess"
-    server: "82.153.233.51"
+    server: "87.82.61.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "87.82.61.24"
+  - name: "GB 🇬🇧 | @Raydikalx | E145FE"
+    type: "vmess"
+    server: "82.153.62.114"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1187,49 +1293,54 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 0AC00B"
+  - name: "GB 🇬🇧 | @Raydikalx | C1EF8C"
     type: "vmess"
-    server: "188.191.111.48"
+    server: "142.202.51.42"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "188.191.111.48"
-  - name: "GB 🇬🇧 | @Raydikalx | 358530"
-    type: "vmess"
-    server: "82.110.60.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
     servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | D9BB2A"
+  - name: "GB 🇬🇧 | @Raydikalx | 0BF589"
     type: "vmess"
-    server: "188.191.111.46"
+    server: "82.110.60.96"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "188.191.111.46"
-  - name: "GB 🇬🇧 | @Raydikalx | 024AB8"
+    servername: "82.110.60.96"
+  - name: "GB 🇬🇧 | @Raydikalx | 3CCDC8"
     type: "vmess"
-    server: "82.153.233.17"
+    server: "158.173.134.208"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "82.153.233.17"
-  - name: "GB 🇬🇧 | @Raydikalx | A1CA4D"
+    servername: "158.173.134.208"
+  - name: "GB 🇬🇧 | @Raydikalx | B364F3"
     type: "vmess"
-    server: "82.153.233.15"
+    server: "102.177.189.101"
+    port: 443
+    uuid: "8f74ec8a-971c-11ed-a8fc-0242ac120002"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat"
+    network: "ws"
+    ws-opts:
+      path: "/4fc128ce-4845-11f0-a948-6a75f667b472?ed=2365"
+      headers:
+        Host: "4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat"
+  - name: "GB 🇬🇧 | @Raydikalx | 641694"
+    type: "vmess"
+    server: "176.126.194.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1250,190 +1361,7 @@ proxies:
       path: "/vmess/"
       headers:
         Host: "google.com"
-  - name: "GB 🇬🇧 | @Raydikalx | A8D79E"
-    type: "vmess"
-    server: "87.82.61.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "87.82.61.24"
-  - name: "GB 🇬🇧 | @Raydikalx | 1BC2B4"
-    type: "vmess"
-    server: "82.153.233.80"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | E3D226"
-    type: "vmess"
-    server: "82.153.62.89"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | BD68AB"
-    type: "vmess"
-    server: "176.126.194.44"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 35C1F8"
-    type: "vmess"
-    server: "176.126.194.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "176.126.194.15"
-  - name: "GB 🇬🇧 | @Raydikalx | D2ACA3"
-    type: "vmess"
-    server: "57.128.164.21"
-    port: 80
-    uuid: "bda82bcd-f6e2-46ae-9552-673f0b87ac30"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/d3d3LmlyYW5ob3N0LmNvbQ=="
-      headers:
-        Host: "https.http.www.net.com.ramseyv2.ir."
-  - name: "GB 🇬🇧 | @Raydikalx | B61B55"
-    type: "vmess"
-    server: "82.153.62.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "82.153.62.33"
-  - name: "GB 🇬🇧 | @Raydikalx | 4DE8B6"
-    type: "vmess"
-    server: "51.38.71.147"
-    port: 2053
-    uuid: "72f2cbe4-2874-45b7-b6aa-b93077c10c72"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "node-uk.connectsuite.org"
-  - name: "GB 🇬🇧 | @Raydikalx | 052061"
-    type: "vmess"
-    server: "188.191.111.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 65D79F"
-    type: "vmess"
-    server: "158.173.134.208"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 01252A"
-    type: "vmess"
-    server: "188.191.111.18"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | BE0B5D"
-    type: "vmess"
-    server: "82.153.62.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 8CE33A"
-    type: "vmess"
-    server: "82.110.60.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | 766038"
-    type: "vmess"
-    server: "176.126.194.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "176.126.194.24"
-  - name: "GB 🇬🇧 | @Raydikalx | D02DE5"
-    type: "vmess"
-    server: "185.137.223.71"
-    port: 443
-    uuid: "db50a20e-7ff5-4e70-948f-17cc9ca7c154"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "renderer-stream-2-62.mirra.now"
-    network: "ws"
-    ws-opts:
-      path: "/api/v1/gpu-stream/socket"
-      headers:
-        Host: "renderer-stream-2-62.mirra.now"
-  - name: "GB 🇬🇧 | @Raydikalx | C5F779"
-    type: "vmess"
-    server: "176.126.194.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "GB 🇬🇧 | @Raydikalx | B364F3"
-    type: "vmess"
-    server: "102.177.189.101"
-    port: 443
-    uuid: "8f74ec8a-971c-11ed-a8fc-0242ac120002"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat"
-    network: "ws"
-    ws-opts:
-      path: "/4fc128ce-4845-11f0-a948-6a75f667b472?ed=2365"
-      headers:
-        Host: "4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat"
-  - name: "GB 🇬🇧 | @Raydikalx | 360227"
+  - name: "GB 🇬🇧 | @Raydikalx | 4B9793"
     type: "vmess"
     server: "57.129.132.223"
     port: 80
@@ -1445,7 +1373,251 @@ proxies:
     ws-opts:
       path: "/vmess/"
       headers:
-        Host: "viber.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 0AC00B"
+    type: "vmess"
+    server: "188.191.111.48"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "188.191.111.48"
+  - name: "GB 🇬🇧 | @Raydikalx | C96927"
+    type: "vmess"
+    server: "57.128.164.21"
+    port: 80
+    uuid: "10029c03-5d2f-4185-aab2-cbf91eef7361"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560"
+      headers:
+        Host: "https.http.www.net.com.ramseyv2.ir."
+  - name: "GB 🇬🇧 | @Raydikalx | 759717"
+    type: "vmess"
+    server: "176.126.194.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 2C75B3"
+    type: "vmess"
+    server: "82.153.62.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.62.35"
+  - name: "GB 🇬🇧 | @Raydikalx | CF8DE1"
+    type: "vmess"
+    server: "142.202.51.42"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "142.202.51.42"
+  - name: "GB 🇬🇧 | @Raydikalx | BFA8CA"
+    type: "vmess"
+    server: "38.114.120.212"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 9F4A4A"
+    type: "vmess"
+    server: "188.191.111.36"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | BF6AEE"
+    type: "vmess"
+    server: "87.83.1.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "87.83.1.33"
+  - name: "GB 🇬🇧 | @Raydikalx | 497DF8"
+    type: "vmess"
+    server: "188.191.111.18"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "188.191.111.18"
+  - name: "GB 🇬🇧 | @Raydikalx | 358530"
+    type: "vmess"
+    server: "82.110.60.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 154A47"
+    type: "vmess"
+    server: "176.126.194.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | AA3A4A"
+    type: "vmess"
+    server: "87.82.61.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 9E073F"
+    type: "vmess"
+    server: "176.126.192.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 24FD97"
+    type: "vmess"
+    server: "82.153.62.105"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.62.105"
+  - name: "GB 🇬🇧 | @Raydikalx | B61B55"
+    type: "vmess"
+    server: "82.153.62.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.62.33"
+  - name: "GB 🇬🇧 | @Raydikalx | DA7E8D"
+    type: "vmess"
+    server: "82.110.60.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | 931956"
+    type: "vmess"
+    server: "176.126.194.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | C3C29D"
+    type: "vmess"
+    server: "82.153.62.153"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | C152B3"
+    type: "vmess"
+    server: "57.129.132.223"
+    port: 80
+    uuid: "a25cbf11-2908-4a1b-a3a8-9a571777dca3"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      headers:
+  - name: "GB 🇬🇧 | @Raydikalx | DE738D"
+    type: "vmess"
+    server: "82.153.62.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.62.80"
+  - name: "GB 🇬🇧 | @Raydikalx | A1CA4D"
+    type: "vmess"
+    server: "82.153.233.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | A2EA62"
+    type: "vmess"
+    server: "82.153.62.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GB 🇬🇧 | @Raydikalx | B6C54F"
+    type: "vmess"
+    server: "82.153.62.114"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "82.153.62.114"
+  - name: "GB 🇬🇧 | @Raydikalx | 30D953"
+    type: "vmess"
+    server: "82.153.62.151"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
   - name: "🇬🇧"
     type: "vless"
     server: "104.248.173.190"
@@ -1540,164 +1712,64 @@ proxies:
     udp: true
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "ss"
-    server: "82.38.31.181"
+    server: "82.38.31.176"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "ss"
-    server: "82.38.31.184"
+    server: "82.38.31.186"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "ss"
-    server: "82.38.31.202"
+    server: "82.38.31.192"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "ss"
-    server: "82.38.31.206"
+    server: "82.38.31.207"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "ss"
-    server: "82.38.31.211"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "82.38.31.212"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "82.38.31.213"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "82.38.31.214"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "82.38.31.162"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "82.38.31.165"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "82.38.31.61"
+    server: "82.38.31.156"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "oZIoA69Q8yhcQV8ka3Pa3A"
     udp: true
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "ss"
-    server: "82.38.31.62"
+    server: "82.38.31.46"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "141.98.101.181"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "185.176.206.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "82.110.60.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "198.244.202.215"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "vless"
-    server: "16.61.92.127"
+    server: "18.133.114.129"
     port: 22222
     udp: true
     uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
     network: "tcp"
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "vless"
-    server: "3.11.91.25"
+    server: "18.170.158.93"
     port: 22222
     udp: true
     uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
     network: "tcp"
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vmess"
-    server: "142.202.51.42"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "142.202.51.42"
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vmess"
-    server: "142.202.51.42"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "142.202.51.42"
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vmess"
-    server: "142.202.51.113"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
   - name: "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
     type: "vmess"
-    server: "82.110.60.89"
-    port: 1270
+    server: "87.83.1.6"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -1708,173 +1780,197 @@ proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇬🇧247431 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇬🇧247426 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇬🇧247489 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇬🇧247331 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇬🇧GB_5_@Surfboardv2ray"
-      - "🇬🇧GB_6_@Surfboardv2ray"
-      - "🇬🇧GB_10_@Surfboardv2ray"
-      - "🇬🇧GB_14_@Surfboardv2ray"
-      - "🇬🇧GB_3_@Surfboardv2ray"
+      - "🇬🇧248166 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇬🇧248203 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇬🇧248111 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇬🇧248145 | ⚡️Telegram = t.me/SOSkeyNET"
       - "🇬🇧 @V2HUBIR | کانفیگ روزانه"
-      - "🇬🇧 Join+Telegram:@FarahVPN 🇬🇧"
       - "🇬🇧 @V2HUBIR | کانفیگ روزانه"
-      - "英国 V2CROSS.COM"
-      - "🇬🇧[www.v2nodes.com] vless-GB-1... #1"
+      - "🇬🇧 @V2HUBIR | کانفیگ روزانه"
+      - "🇬🇧 @V2HUBIR | کانفیگ روزانه"
+      - "🇬🇧 @V2HUBIR | کانفیگ روزانه"
+      - "🇬🇧GB-🚀@VPNine1"
+      - "🇬🇧GB-🚀@VPNine1"
+      - "🇬🇧GB-🚀@VPNine1"
+      - "🇬🇧GB-🚀@VPNine1"
+      - "🇬🇧GB_4_@Surfboardv2ray|||14050930|surfboardv2ray|V2rayCh"
+      - "🇬🇧248256 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "🇬🇧 @V2HUBIR | کانفیگ روزانه"
+      - "🇬🇧248178 | ⚡️Telegram = t.me/SOSkeyNET"
+      - "英国+V2CROSS.COM"
+      - "🇬🇧[www.v2nodes.com] vless-GB-1..."
       - "🇬🇧[www.v2nodes.com] vless-GB-1... #2"
+      - "🇬🇧[www.v2nodes.com] vless-GB-1... #3"
       - "🇬🇧[www.v2nodes.com] ss-GB-1626..."
-      - "🇬🇧GB_1|2.7MB/s"
+      - "🇬🇧[www.v2nodes.com] ss-GB-1626... #1"
       - "🇬🇧[www.v2nodes.com] ss-GB-1625..."
       - "🇬🇧[www.v2nodes.com] ss-GB-1625... #1"
       - "🇬🇧[www.v2nodes.com] ss-GB-1625... #2"
       - "🇬🇧[www.v2nodes.com] ss-GB-1625... #3"
       - "🇬🇧[www.v2nodes.com] ss-GB-1625... #4"
       - "🇬🇧[www.v2nodes.com] ss-GB-1625... #5"
-      - "🇬🇧[www.v2nodes.com] ss-GB-1625... #6"
       - "🇬🇧[www.v2nodes.com] ss-GB-1616..."
-      - "🇬🇧[www.v2nodes.com] ss-GB-1616... #1"
       - "🇬🇧[www.v2nodes.com] ss-GB-1615..."
       - "🇬🇧[www.v2nodes.com] ss-GB-1615... #1"
       - "🇬🇧[www.v2nodes.com] ss-GB-1602..."
-      - "🇬🇧 英国 | GBR"
-      - "🇬🇧 英国 | GBR #2"
-      - "🇬🇧 英国 | GBR #3"
+      - "🇬🇧GB-185.176.206.9-0269"
+      - "🇬🇧GB-82.153.62.117-0630"
+      - "🇬🇧GB-82.38.31.194-0192"
+      - "🇬🇧GB-82.153.62.190-0232"
+      - "🇬🇧GB-82.153.62.36-2610"
+      - "🇬🇧GB-82.38.31.191-0252"
+      - "🇬🇧GB-82.38.31.180-0193"
+      - "🇬🇧GB-82.153.62.9-0504"
+      - "🇬🇧GB-82.153.62.90-0631"
+      - "🇬🇧GB-82.153.233.27-0487"
+      - "🇬🇧GB-82.38.31.217-0189"
+      - "🇬🇧GB-82.38.31.186-0255"
+      - "🇬🇧GB-82.38.31.192-0217"
+      - "🇬🇧GB-82.38.31.207-0205"
+      - "🇬🇧GB-82.38.31.208-0302"
+      - "🇬🇧GB-82.38.31.201-0184"
+      - "🇬🇧GB-82.153.62.81-0241"
+      - "🇬🇧GB-82.38.31.213-0194"
+      - "🇬🇧GB-82.38.31.206-0300"
+      - "🇬🇧GB-82.38.31.205-0179"
+      - "🇬🇧GB-82.38.31.190-0222"
+      - "🇬🇧GB-82.153.233.45-0218"
+      - "🇬🇧GB-82.38.31.214-0234"
+      - "🇬🇧GB-82.38.31.179-5365"
+      - "🇬🇧GB-82.38.31.189-0213"
+      - "🇬🇧GB-82.38.31.187-0183"
+      - "🇬🇧GB-82.153.233.81-0490"
+      - "🇬🇧GB-82.38.31.212-0185"
+      - "🇬🇧GB-82.38.31.210-0251"
+      - "🇬🇧GB-82.38.31.202-0198"
+      - "🇬🇧GB-82.153.233.9-0658"
+      - "🇬🇧GB-82.110.60.9-0264"
+      - "🇬🇧GB-158.173.134.9-0207"
+      - "🇬🇧GB-82.153.233.36-0626"
+      - "🇬🇧GB-82.38.31.181-0199"
+      - "🇬🇧GB-82.38.31.203-0197"
+      - "🇬🇧GB-82.38.31.216-0196"
+      - "🇬🇧GB-82.38.31.193-0214"
+      - "🇬🇧GB-82.38.31.184-0200"
+      - "🇬🇧GB-82.153.62.163-0249"
+      - "🇬🇧GB-82.153.62.18-0616"
+      - "🇬🇧GB-82.153.62.108-0242"
+      - "🇬🇧GB-82.153.62.154-0506"
+      - "🇬🇧GB-149.7.16.30-0532"
+      - "🇬🇧GB-172.99.190.149-0533"
+      - "🇬🇧GB-149.7.16.66-0534"
+      - "🇬🇧GB-38.114.120.191-0326"
+      - "🇬🇧GB-82.38.31.66-5385"
+      - "🇬🇧GB-82.38.31.61-5383"
+      - "🇬🇧GB-82.38.31.62-0335"
+      - "🇬🇧GB-82.38.31.49-5357"
+      - "🇬🇧GB-82.38.31.48-0336"
+      - "🇬🇧GB-82.38.31.47-5359"
+      - "🇬🇧GB-198.244.202.215-0539"
+      - "🇬🇧GB-82.38.31.35-5376"
+      - "🇬🇧GB-82.38.31.46-0572"
+      - "🇬🇧GB-38.114.120.221-0541"
+      - "🇬🇧GB-82.38.31.162-0573"
+      - "🇬🇧GB-198.244.201.129-0538"
+      - "🇬🇧GB-172.99.190.13-0531"
+      - "🇬🇧GB-82.38.31.176-5386"
+      - "🇬🇧GB-82.38.31.199-5382"
+      - "🇬🇧GB-82.38.31.218-5372"
+      - "🇬🇧GB-82.38.31.219-5366"
+      - "🇬🇧GB-82.38.31.178-0580"
+      - "🇬🇧GB-82.153.62.136-0178"
+      - "🇬🇧GB-172.99.190.64-0535"
+      - "🇬🇧GB-66.163.117.245-0537"
+      - "🇬🇧GB-141.98.101.181-5389"
+      - "🇬🇧GB-141.98.101.179-5364"
+      - "🇬🇧GB-141.98.101.182-5362"
+      - "🇬🇧GB-141.98.101.178-5363"
+      - "🇬🇧GB-142.202.51.22-0540"
+      - "🇬🇧GB-51.89.138.147-0420"
+      - "🇬🇧GB-132.145.51.172-3362"
+      - "🇬🇧GB-51.75.160.126-4687"
+      - "🇬🇧GB-185.44.76.188-5001"
+      - "🇬🇧GB-172.99.190.149-5929"
+      - "🇬🇧GB-172.99.190.149-6521"
+      - "🇬🇧GB-51.38.71.175-7541"
+      - "🇬🇧 机场推荐:dafei.de 英国 12"
+      - "🇬🇧 机场推荐:dafei.de 英国 13"
+      - "🇬🇧[www.v2nodes.com] vless-GB-1... #1"
+      - "🇬🇧 英国 | GBR #4"
+      - "🇬🇧[www.v2nodes.com] ss-GB-1625..."
+      - "🇬🇧[www.v2nodes.com] ss-GB-1625... #1"
+      - "🇬🇧[www.v2nodes.com] ss-GB-1625... #2"
+      - "🇬🇧[www.v2nodes.com] ss-GB-1616... #1"
       - "🇬🇧 英国 | GBR #1"
-      - "🇬🇧GB-82.153.62.136-1853"
-      - "🇬🇧GB-82.38.31.187-0202"
-      - "🇬🇧GB-82.38.31.201-0198"
-      - "🇬🇧GB-82.38.31.212-0196"
-      - "🇬🇧GB-82.38.31.180-0189"
-      - "🇬🇧GB-82.38.31.213-0582"
-      - "🇬🇧GB-82.38.31.202-0192"
-      - "🇬🇧GB-82.38.31.181-0184"
-      - "🇬🇧GB-82.38.31.184-0179"
-      - "🇬🇧GB-82.38.31.207-0579"
-      - "🇬🇧GB-158.173.134.9-0167"
-      - "🇬🇧GB-82.38.31.189-0180"
-      - "🇬🇧GB-82.38.31.193-0188"
-      - "🇬🇧GB-82.38.31.192-0226"
-      - "🇬🇧GB-82.153.233.45-0177"
-      - "🇬🇧GB-82.38.31.190-5784"
-      - "🇬🇧GB-82.153.62.190-0262"
-      - "🇬🇧GB-82.38.31.214-0203"
-      - "🇬🇧GB-82.153.62.81-0629"
-      - "🇬🇧GB-82.153.62.108-0171"
-      - "🇬🇧GB-82.153.62.163-0191"
-      - "🇬🇧GB-82.38.31.210-0193"
-      - "🇬🇧GB-82.38.31.191-0181"
-      - "🇬🇧GB-82.38.31.186-0178"
-      - "🇬🇧GB-82.110.60.9-0209"
-      - "🇬🇧GB-185.176.206.9-0285"
-      - "🇬🇧GB-82.38.31.206-0195"
-      - "🇬🇧GB-82.38.31.208-0228"
-      - "🇬🇧GB-38.114.120.191-0538"
-      - "🇬🇧GB-82.38.31.62-0322"
-      - "🇬🇧GB-82.38.31.48-0321"
-      - "🇬🇧GB-172.99.190.13-0532"
-      - "🇬🇧GB-178.83.185.156-0335"
-      - "🇬🇧GB-82.38.31.47-0315"
-      - "🇬🇧GB-82.38.31.49-0319"
-      - "🇬🇧GB-82.38.31.61-0324"
-      - "🇬🇧GB-82.38.31.35-0332"
-      - "🇬🇧GB-82.38.31.66-0328"
-      - "🇬🇧GB-82.38.31.162-0326"
-      - "🇬🇧GB-172.99.190.149-0535"
-      - "🇬🇧GB-82.38.31.46-0575"
-      - "🇬🇧GB-198.244.202.215-0325"
-      - "🇬🇧GB-38.114.120.221-0543"
-      - "🇬🇧GB-172.99.190.64-0537"
-      - "🇬🇧GB-82.38.31.199-5782"
-      - "🇬🇧GB-198.244.201.129-0540"
-      - "🇬🇧GB-82.38.31.178-0583"
-      - "🇬🇧GB-149.7.16.66-0536"
-      - "🇬🇧GB-82.38.31.176-5781"
-      - "🇬🇧GB-57.129.132.223-1160"
-      - "🇬🇧GB-66.163.117.245-0539"
-      - "🇬🇧GB-141.98.101.179-5780"
-      - "🇬🇧GB-141.98.101.182-5778"
-      - "🇬🇧GB-141.98.101.178-5779"
-      - "🇬🇧GB-142.202.51.22-0300"
-      - "🇬🇧GB-51.89.138.147-0422"
-      - "🇬🇧GB-82.38.31.179-0175"
-      - "🇬🇧GB-149.7.16.30-0533"
-      - "🇬🇧GB-141.98.101.181-0545"
-      - "🇬🇧GB-132.145.51.172-3782"
-      - "🇬🇧GB-51.75.160.126-5107"
-      - "🇬🇧GB-185.44.76.188-5421"
-      - "🇬🇧GB-172.99.190.149-6367"
-      - "🇬🇧GB-172.99.190.149-6959"
-      - "🇬🇧GB-51.38.71.175-7979"
-      - "🇬🇧 机场推荐:dafei.de 英国 15"
-      - "🇬🇧[www.v2nodes.com] ss-GB-1626... #1"
-      - "🇬🇧 英国 | GBR"
-      - "🇬🇧 英国 | GBR"
-      - "🇬🇧 英国 | GBR"
+      - "🇬🇧 英国 | GBR #2"
+      - "🇬🇧 英国 | GBR 3"
+      - "🇬🇧 英国 | GBR #3"
       - "v2go | 🇬🇧 GB | VLESS | 75"
       - "v2go | 🇬🇧 GB | VLESS | 63"
       - "v2go | 🇬🇧 GB | VLESS | 231"
       - "v2go | 🇬🇧 GB | SS | 336"
-      - "v2go | 🇬🇧 GB | VLESS | 89"
-      - "v2go | 🇬🇧 GB | VMESS | 25"
       - "v2go | 🇬🇧 GB | VMESS | 108"
       - "v2go | 🇬🇧 GB | VLESS | 380"
-      - "GB 🇬🇧 | @Raydikalx | 24AD1C"
-      - "GB 🇬🇧 | @Raydikalx | 11B223"
-      - "GB 🇬🇧 | @Raydikalx | 553CA4"
-      - "GB 🇬🇧 | @Raydikalx | AB5B41"
-      - "GB 🇬🇧 | @Raydikalx | DE738D"
-      - "GB 🇬🇧 | @Raydikalx | 0BF589"
-      - "GB 🇬🇧 | @Raydikalx | 9D0023"
-      - "GB 🇬🇧 | @Raydikalx | BC39DB"
-      - "GB 🇬🇧 | @Raydikalx | DE23D3"
-      - "GB 🇬🇧 | @Raydikalx | A31638"
-      - "GB 🇬🇧 | @Raydikalx | 08F878"
-      - "GB 🇬🇧 | @Raydikalx | 6EC9B9"
-      - "GB 🇬🇧 | @Raydikalx | FD94F0"
-      - "GB 🇬🇧 | @Raydikalx | 7662D1"
-      - "GB 🇬🇧 | @Raydikalx | DA7E8D"
-      - "GB 🇬🇧 | @Raydikalx | DD158A"
-      - "GB 🇬🇧 | @Raydikalx | C37F21"
-      - "GB 🇬🇧 | @Raydikalx | 7CC04B"
-      - "GB 🇬🇧 | @Raydikalx | E2A487"
-      - "GB 🇬🇧 | @Raydikalx | 674BF0"
-      - "GB 🇬🇧 | @Raydikalx | CF8DE1"
-      - "GB 🇬🇧 | @Raydikalx | A2EA62"
-      - "GB 🇬🇧 | @Raydikalx | C29A12"
-      - "GB 🇬🇧 | @Raydikalx | 67C5CD"
-      - "GB 🇬🇧 | @Raydikalx | 931956"
-      - "GB 🇬🇧 | @Raydikalx | 263E4C"
-      - "GB 🇬🇧 | @Raydikalx | 0F78C8"
-      - "GB 🇬🇧 | @Raydikalx | 7CE806"
-      - "GB 🇬🇧 | @Raydikalx | 16D02F"
-      - "GB 🇬🇧 | @Raydikalx | 4BBD76"
-      - "GB 🇬🇧 | @Raydikalx | 1C5831"
-      - "GB 🇬🇧 | @Raydikalx | E4CBFF"
-      - "GB 🇬🇧 | @Raydikalx | 0AC00B"
-      - "GB 🇬🇧 | @Raydikalx | 358530"
-      - "GB 🇬🇧 | @Raydikalx | D9BB2A"
-      - "GB 🇬🇧 | @Raydikalx | 024AB8"
-      - "GB 🇬🇧 | @Raydikalx | A1CA4D"
-      - "GB 🇬🇧 | @Raydikalx | A26980"
-      - "GB 🇬🇧 | @Raydikalx | A8D79E"
+      - "GB 🇬🇧 | @Raydikalx | BE2384"
+      - "GB 🇬🇧 | @Raydikalx | F5ADF1"
+      - "GB 🇬🇧 | @Raydikalx | 058A8D"
       - "GB 🇬🇧 | @Raydikalx | 1BC2B4"
-      - "GB 🇬🇧 | @Raydikalx | E3D226"
-      - "GB 🇬🇧 | @Raydikalx | BD68AB"
-      - "GB 🇬🇧 | @Raydikalx | 35C1F8"
-      - "GB 🇬🇧 | @Raydikalx | D2ACA3"
-      - "GB 🇬🇧 | @Raydikalx | B61B55"
+      - "GB 🇬🇧 | @Raydikalx | 5D2CFC"
+      - "GB 🇬🇧 | @Raydikalx | 39928D"
+      - "GB 🇬🇧 | @Raydikalx | A6B09E"
+      - "GB 🇬🇧 | @Raydikalx | 9BE47C"
+      - "GB 🇬🇧 | @Raydikalx | E5BCA8"
+      - "GB 🇬🇧 | @Raydikalx | 2962A3"
+      - "GB 🇬🇧 | @Raydikalx | 08F878"
+      - "GB 🇬🇧 | @Raydikalx | FD94F0"
+      - "GB 🇬🇧 | @Raydikalx | 831E0F"
+      - "GB 🇬🇧 | @Raydikalx | 9E8EA0"
+      - "GB 🇬🇧 | @Raydikalx | C97BB4"
       - "GB 🇬🇧 | @Raydikalx | 4DE8B6"
-      - "GB 🇬🇧 | @Raydikalx | 052061"
-      - "GB 🇬🇧 | @Raydikalx | 65D79F"
-      - "GB 🇬🇧 | @Raydikalx | 01252A"
-      - "GB 🇬🇧 | @Raydikalx | BE0B5D"
+      - "GB 🇬🇧 | @Raydikalx | D2ACA3"
+      - "GB 🇬🇧 | @Raydikalx | 1BAE95"
+      - "GB 🇬🇧 | @Raydikalx | D42DD4"
+      - "GB 🇬🇧 | @Raydikalx | DE23D3"
+      - "GB 🇬🇧 | @Raydikalx | 7CC04B"
+      - "GB 🇬🇧 | @Raydikalx | FADDFE"
+      - "GB 🇬🇧 | @Raydikalx | 410E97"
       - "GB 🇬🇧 | @Raydikalx | 8CE33A"
-      - "GB 🇬🇧 | @Raydikalx | 766038"
-      - "GB 🇬🇧 | @Raydikalx | D02DE5"
-      - "GB 🇬🇧 | @Raydikalx | C5F779"
+      - "GB 🇬🇧 | @Raydikalx | 16D02F"
+      - "GB 🇬🇧 | @Raydikalx | AF9789"
+      - "GB 🇬🇧 | @Raydikalx | BC39DB"
+      - "GB 🇬🇧 | @Raydikalx | A8D79E"
+      - "GB 🇬🇧 | @Raydikalx | E145FE"
+      - "GB 🇬🇧 | @Raydikalx | C1EF8C"
+      - "GB 🇬🇧 | @Raydikalx | 0BF589"
+      - "GB 🇬🇧 | @Raydikalx | 3CCDC8"
       - "GB 🇬🇧 | @Raydikalx | B364F3"
-      - "GB 🇬🇧 | @Raydikalx | 360227"
+      - "GB 🇬🇧 | @Raydikalx | 641694"
+      - "GB 🇬🇧 | @Raydikalx | A26980"
+      - "GB 🇬🇧 | @Raydikalx | 4B9793"
+      - "GB 🇬🇧 | @Raydikalx | 0AC00B"
+      - "GB 🇬🇧 | @Raydikalx | C96927"
+      - "GB 🇬🇧 | @Raydikalx | 759717"
+      - "GB 🇬🇧 | @Raydikalx | 2C75B3"
+      - "GB 🇬🇧 | @Raydikalx | CF8DE1"
+      - "GB 🇬🇧 | @Raydikalx | BFA8CA"
+      - "GB 🇬🇧 | @Raydikalx | 9F4A4A"
+      - "GB 🇬🇧 | @Raydikalx | BF6AEE"
+      - "GB 🇬🇧 | @Raydikalx | 497DF8"
+      - "GB 🇬🇧 | @Raydikalx | 358530"
+      - "GB 🇬🇧 | @Raydikalx | 154A47"
+      - "GB 🇬🇧 | @Raydikalx | AA3A4A"
+      - "GB 🇬🇧 | @Raydikalx | 9E073F"
+      - "GB 🇬🇧 | @Raydikalx | 24FD97"
+      - "GB 🇬🇧 | @Raydikalx | B61B55"
+      - "GB 🇬🇧 | @Raydikalx | DA7E8D"
+      - "GB 🇬🇧 | @Raydikalx | 931956"
+      - "GB 🇬🇧 | @Raydikalx | C3C29D"
+      - "GB 🇬🇧 | @Raydikalx | C152B3"
+      - "GB 🇬🇧 | @Raydikalx | DE738D"
+      - "GB 🇬🇧 | @Raydikalx | A1CA4D"
+      - "GB 🇬🇧 | @Raydikalx | A2EA62"
+      - "GB 🇬🇧 | @Raydikalx | B6C54F"
+      - "GB 🇬🇧 | @Raydikalx | 30D953"
       - "🇬🇧"
       - "🇬🇧"
       - "🇬🇧"
@@ -1892,19 +1988,6 @@ proxy-groups:
       - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
       - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
       - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
       - "🇬🇧 🔥Join+Telegram:@Farah_VPN🟣"
 rules:
   - "MATCH,Proxy Select"
