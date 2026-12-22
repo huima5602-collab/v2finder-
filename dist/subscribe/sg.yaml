@@ -3,14 +3,21 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇸🇬248192 | ⚡️Telegram = t.me/SOSkeyNET"
+  - name: "🇸🇬Singapore+->+🇸🇬Singapore+⚡@DeamNet_Proxy"
     type: "ss"
-    server: "149.88.106.74"
+    server: "149.88.106.73"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬248228 | ⚡️Telegram = t.me/SOSkeyNET"
+  - name: "🇸🇬248824 | ⚡️Telegram = t.me/LonUp_M"
+    type: "trojan"
+    server: "45.135.228.80"
+    port: 443
+    udp: true
+    password: "UX82473651"
+    network: "tcp"
+  - name: "🇸🇬Singapore+->+🇸🇬Singapore+⚡@DeamNet_Proxy"
     type: "vless"
     server: "142.91.101.39"
     port: 627
@@ -23,7 +30,14 @@ proxies:
       path: "/@Marisa_kristi"
       headers:
         Host: "3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev"
-  - name: "🇸🇬248233 | ⚡️Telegram = t.me/SOSkeyNET"
+  - name: "🇸🇬248801 | ⚡️Telegram = t.me/LonUp_M"
+    type: "vless"
+    server: "149.88.106.72"
+    port: 52014
+    udp: true
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+  - name: "🇸🇬Singapore+->+🇸🇬Singapore+⚡@DeamNet_Proxy"
     type: "vless"
     server: "142.91.101.39"
     port: 627
@@ -36,16 +50,6 @@ proxies:
       path: "/@Marisa_kristi"
       headers:
         Host: "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
-  - name: "[206435] - 🇸🇬 Singapore | @freenettir"
-    type: "vmess"
-    server: "178.83.114.89"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
   - name: "新加坡|@ripaojiedian"
     type: "vmess"
     server: "158.173.142.208"
@@ -80,38 +84,29 @@ proxies:
     udp: true
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1..."
     type: "vless"
-    server: "104.18.109.147"
-    port: 2052
+    server: "163.128.98.245"
+    port: 443
     udp: true
-    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
-    network: "ws"
-    ws-opts:
-      path: "/Telegram-XV2ry2?ed=2048"
-      headers:
-        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2..."
+    uuid: "999ccd5a-7f5d-4cd2-8686-176bb0dc507b"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
     type: "vless"
-    server: "104.26.13.31"
-    port: 8080
+    server: "66.90.116.135"
+    port: 443
     udp: true
-    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+    uuid: "6b9aec02-7ea9-4760-bbfa-738341571e01"
+    tls: true
+    servername: "www.apple.com"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+    type: "vless"
+    server: "5.34.177.164"
+    port: 443
+    udp: true
+    uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
   - name: "🇸🇬[www.v2nodes.com] ss-SG-1626..."
     type: "ss"
     server: "158.173.142.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "新加坡3|@ripaojiedian"
-    type: "ss"
-    server: "158.173.142.209"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -157,6 +152,13 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
+  - name: "新加坡3|@ripaojiedian"
+    type: "ss"
+    server: "158.173.142.209"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "新加坡4|@ripaojiedian"
     type: "vless"
     server: "178.83.114.43"
@@ -185,42 +187,70 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "🇸🇬SG-158.173.142.9-0307"
-    type: "ss"
-    server: "158.173.142.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬SG-149.88.107.74-0305"
+  - name: "🇸🇬SG-149.88.107.74-1759"
     type: "ss"
     server: "149.88.107.74"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬SG-149.88.106.73-0315"
+  - name: "🇸🇬SG-158.173.142.9-1737"
     type: "ss"
-    server: "149.88.106.73"
+    server: "158.173.142.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬SG-149.88.107.47-0319"
+  - name: "🇸🇬SG-158.173.142.209-2081"
+    type: "ss"
+    server: "158.173.142.209"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬SG-149.88.107.47-2084"
     type: "ss"
     server: "149.88.107.47"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬SG-149.88.106.74-0322"
+  - name: "🇸🇬SG-149.88.106.73-7349"
+    type: "ss"
+    server: "149.88.106.73"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇬SG-149.88.106.74-2082"
     type: "ss"
     server: "149.88.106.74"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬SG-15.235.147.186-0124"
+  - name: "🇸🇬SG-8.222.172.146-3318"
+    type: "vmess"
+    server: "8.222.172.146"
+    port: 54327
+    uuid: "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/pages"
+      headers:
+        Host: "8.222.172.146"
+  - name: "🇸🇬SG-184.168.127.50-1407"
+    type: "trojan"
+    server: "184.168.127.50"
+    port: 443
+    udp: true
+    password: "a3fa58b581353bb375d2ddad0f327938"
+    tls: true
+    servername: "184.168.127.50"
+  - name: "🇸🇬SG-15.235.147.186-0251"
     type: "vmess"
     server: "15.235.147.186"
     port: 80
@@ -233,7 +263,7 @@ proxies:
       path: "/sshkit/Ertusg86/635014638c264/"
       headers:
         Host: "15.235.147.186"
-  - name: "🇸🇬SG-15.235.147.186-0094"
+  - name: "🇸🇬SG-15.235.147.186-1960"
     type: "vmess"
     server: "15.235.147.186"
     port: 80
@@ -245,7 +275,7 @@ proxies:
     ws-opts:
       path: "/sshkit/Ertusg86/635014638c264/"
       headers:
-  - name: "🇸🇬SG-103.25.202.114-0855"
+  - name: "🇸🇬SG-103.25.202.114-2350"
     type: "trojan"
     server: "103.25.202.114"
     port: 443
@@ -257,7 +287,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-43.169.19.179-0932"
+  - name: "🇸🇬SG-43.169.19.179-2427"
     type: "trojan"
     server: "43.169.19.179"
     port: 443
@@ -269,7 +299,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-43.170.8.95-0962"
+  - name: "🇸🇬SG-43.170.8.95-2457"
     type: "trojan"
     server: "43.170.8.95"
     port: 443
@@ -281,7 +311,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-168.144.109.68-1050"
+  - name: "🇸🇬SG-168.144.109.68-2545"
     type: "trojan"
     server: "168.144.109.68"
     port: 443
@@ -293,7 +323,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-161.118.213.45-1059"
+  - name: "🇸🇬SG-161.118.213.45-2554"
     type: "trojan"
     server: "161.118.213.45"
     port: 443
@@ -305,7 +335,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-139.162.62.195-1061"
+  - name: "🇸🇬SG-139.162.62.195-2556"
     type: "trojan"
     server: "139.162.62.195"
     port: 443
@@ -317,7 +347,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-168.144.96.147-1073"
+  - name: "🇸🇬SG-168.144.96.147-2568"
     type: "trojan"
     server: "168.144.96.147"
     port: 443
@@ -329,7 +359,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-159.223.41.212-1089"
+  - name: "🇸🇬SG-159.223.41.212-2584"
     type: "trojan"
     server: "159.223.41.212"
     port: 443
@@ -341,7 +371,20 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-139.99.61.154-1810"
+  - name: "🇸🇬SG-15.235.163.44-2694"
+    type: "vmess"
+    server: "15.235.163.44"
+    port: 80
+    uuid: "52573c40-7e29-11ed-b539-205c6d5f5d78"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/fastssh"
+      headers:
+        Host: "zoom.us"
+  - name: "🇸🇬SG-139.99.61.154-3111"
     type: "vmess"
     server: "139.99.61.154"
     port: 80
@@ -354,7 +397,7 @@ proxies:
       path: "/vmess"
       headers:
         Host: "139.99.61.154"
-  - name: "🇸🇬SG-143.198.219.182-1949"
+  - name: "🇸🇬SG-143.198.219.182-3852"
     type: "vmess"
     server: "143.198.219.182"
     port: 80
@@ -366,7 +409,7 @@ proxies:
     ws-opts:
       path: "/v2ray"
       headers:
-  - name: "🇸🇬SG-146.190.82.241-2399"
+  - name: "🇸🇬SG-146.190.82.241-4302"
     type: "vmess"
     server: "146.190.82.241"
     port: 443
@@ -380,7 +423,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-15.235.184.36-2807"
+  - name: "🇸🇬SG-15.235.184.36-4729"
     type: "vmess"
     server: "15.235.184.36"
     port: 80
@@ -392,7 +435,7 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇸🇬SG-139.99.61.154-2812"
+  - name: "🇸🇬SG-139.99.61.154-4734"
     type: "vmess"
     server: "139.99.61.154"
     port: 80
@@ -404,7 +447,7 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇸🇬SG-109.123.237.41-2839"
+  - name: "🇸🇬SG-109.123.237.41-4761"
     type: "vmess"
     server: "109.123.237.41"
     port: 80
@@ -416,7 +459,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇸🇬SG-109.123.237.41-3001"
+  - name: "🇸🇬SG-109.123.237.41-4923"
     type: "vmess"
     server: "109.123.237.41"
     port: 80
@@ -428,7 +471,7 @@ proxies:
     ws-opts:
       path: "/fastssh"
       headers:
-  - name: "🇸🇬SG-15.235.192.196-3093"
+  - name: "🇸🇬SG-15.235.192.196-5015"
     type: "vmess"
     server: "15.235.192.196"
     port: 80
@@ -440,14 +483,33 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇸🇬SG-3.0.148.195-3188"
+  - name: "🇸🇬SG-157.230.36.235-5016"
+    type: "vmess"
+    server: "157.230.36.235"
+    port: 80
+    uuid: "b484d576-b3e3-4ac5-b108-88a300dfe7e3"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/graphql"
+      headers:
+  - name: "🇸🇬SG-3.0.148.195-5110"
     type: "ss"
     server: "3.0.148.195"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "🇸🇬SG-159.223.94.156-5324"
+  - name: "🇸🇬SG-13.215.174.243-5549"
+    type: "ss"
+    server: "13.215.174.243"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+  - name: "🇸🇬SG-159.223.94.156-7246"
     type: "vmess"
     server: "159.223.94.156"
     port: 80
@@ -459,28 +521,7 @@ proxies:
     ws-opts:
       path: "/anti13.zingfast.vn"
       headers:
-  - name: "🇸🇬SG-43.160.197.160-5335"
-    type: "trojan"
-    server: "43.160.197.160"
-    port: 443
-    udp: true
-    password: "38f169d6-d202-4b1b-8db8-e6eb1648f5cf"
-    tls: true
-    servername: "43.160.197.160"
-  - name: "🇸🇬SG-157.230.36.235-0008"
-    type: "vmess"
-    server: "157.230.36.235"
-    port: 80
-    uuid: "b484d576-b3e3-4ac5-b108-88a300dfe7e3"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/graphql"
-      headers:
-        Host: "157.230.36.235"
-  - name: "🇸🇬SG-81.28.13.92-5414"
+  - name: "🇸🇬SG-81.28.13.92-7399"
     type: "trojan"
     server: "81.28.13.92"
     port: 443
@@ -488,19 +529,14 @@ proxies:
     password: "IQ68037294"
     tls: true
     servername: "81.28.13.92"
-  - name: "🇸🇬SG-157.230.36.235-0003"
-    type: "vmess"
-    server: "157.230.36.235"
-    port: 80
-    uuid: "b484d576-b3e3-4ac5-b108-88a300dfe7e3"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇸🇬SG-103.36.91.32-7517"
+    type: "ss"
+    server: "103.36.91.32"
+    port: 8388
+    cipher: "chacha20-ietf"
+    password: "asd123456"
     udp: true
-    network: "ws"
-    ws-opts:
-      path: "/graphql"
-      headers:
-  - name: "🇸🇬SG-18.140.67.76-5902"
+  - name: "🇸🇬SG-18.140.67.76-7949"
     type: "trojan"
     server: "18.140.67.76"
     port: 443
@@ -508,7 +544,7 @@ proxies:
     password: "iyinglong"
     tls: true
     servername: "18.140.67.76"
-  - name: "🇸🇬SG-8.219.123.35-7497"
+  - name: "🇸🇬SG-8.219.123.35-9544"
     type: "vmess"
     server: "8.219.123.35"
     port: 80
@@ -520,21 +556,21 @@ proxies:
     ws-opts:
       path: "/2TokGE9A/"
       headers:
-  - name: "🇸🇬SG-54.254.129.246-7520"
+  - name: "🇸🇬SG-54.254.129.246-9567"
     type: "ss"
     server: "54.254.129.246"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "🇸🇬SG-51.79.161.232-7536"
+  - name: "🇸🇬SG-51.79.161.232-9583"
     type: "ss"
     server: "51.79.161.232"
     port: 443
     cipher: "chacha20-ietf-poly1305"
     password: "4Hub2f9JyhECyAq2Opm0NS"
     udp: true
-  - name: "🇸🇬SG-15.235.197.4-8129"
+  - name: "🇸🇬SG-15.235.197.4-10176"
     type: "trojan"
     server: "15.235.197.4"
     port: 80
@@ -542,7 +578,7 @@ proxies:
     password: "16bcc187-a1a0-4b8a-8b69-627f38b7cc0d"
     tls: true
     servername: "15.235.197.4"
-  - name: "🇸🇬SG-15.235.197.4-8131"
+  - name: "🇸🇬SG-15.235.197.4-10178"
     type: "trojan"
     server: "15.235.197.4"
     port: 80
@@ -550,59 +586,7 @@ proxies:
     password: "16bcc187-a1a0-4b8a-8b69-627f38b7cc0d"
     tls: true
     servername: "getandroid.com"
-  - name: "🇸🇬 机场推荐:dafei.de 新加坡 09"
-    type: "vmess"
-    server: "158.173.142.208"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇸🇬 机场推荐:dafei.de 新加坡 10"
-    type: "ss"
-    server: "158.173.142.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬 机场推荐:dafei.de 新加坡 11"
-    type: "ss"
-    server: "158.173.142.209"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇬 机场推荐:dafei.de 新加坡 12"
-    type: "vmess"
-    server: "155.117.141.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇸🇬 机场推荐:dafei.de 新加坡 17"
-    type: "vless"
-    server: "84.32.23.68"
-    port: 443
-    udp: true
-    uuid: "432a6c28-d3f3-4738-9324-a94141ae01f4"
-    network: "tcp"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-2..."
-    type: "vless"
-    server: "104.18.109.147"
-    port: 2052
-    udp: true
-    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
-    network: "ws"
-    ws-opts:
-      path: "/Telegram-XV2ry2?ed=2048"
-      headers:
-        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
     type: "vless"
     server: "104.26.13.31"
     port: 8080
@@ -613,31 +597,26 @@ proxies:
       path: "/"
       headers:
         Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
-  - name: "🇸🇬SG_2|1.3MB/s"
-    type: "ss"
-    server: "158.173.142.209"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "新加坡|@ripaojiedian"
-    type: "vless"
-    server: "178.83.114.88"
-    port: 52014
-    udp: true
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-  - name: "🇸🇬SG_1|1.1MB/s"
+  - name: "🇸🇬 新加坡 | SGP"
     type: "vmess"
-    server: "155.117.141.17"
+    server: "158.173.142.8"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
+    servername: "158.173.142.8"
+  - name: "🇸🇬 新加坡 | SGP"
+    type: "vmess"
+    server: "151.247.107.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "151.247.107.26"
   - name: "v2go | 🇸🇬 SG | VLESS | 147"
     type: "vless"
     server: "149.88.106.72"
@@ -645,19 +624,6 @@ proxies:
     udp: true
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
-  - name: "v2go | 🇸🇬 SG | VMESS | 141"
-    type: "vmess"
-    server: "8.222.172.146"
-    port: 54327
-    uuid: "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/pages"
-      headers:
-        Host: "8.222.172.146"
   - name: "v2go | 🇸🇬 SG | SS | 344"
     type: "ss"
     server: "149.88.106.73"
@@ -694,9 +660,9 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "SG 🇸🇬 | @Raydikalx | 6316FD"
+  - name: "SG 🇸🇬 | @Raydikalx | E316D4"
     type: "vmess"
-    server: "178.83.114.116"
+    server: "178.83.114.107"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -704,113 +670,17 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | A44C48"
+  - name: "SG 🇸🇬 | @Raydikalx | 4DD190"
     type: "vmess"
-    server: "178.83.114.116"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "149.88.23.207"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: 0
     cipher: "auto"
     udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 2306D8"
-    type: "vmess"
-    server: "178.83.114.78"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 9442D3"
-    type: "vmess"
-    server: "13.140.68.94"
-    port: 80
-    uuid: "32adde06-2036-416a-de77-2665d5205883"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/@nkka404"
-      headers:
-  - name: "SG 🇸🇬 | @Raydikalx | 52C744"
-    type: "vmess"
-    server: "178.83.114.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | A36678"
-    type: "vmess"
-    server: "178.83.114.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | F63413"
-    type: "vmess"
-    server: "8.222.172.146"
-    port: 54327
-    uuid: "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/pages"
-      headers:
-  - name: "SG 🇸🇬 | @Raydikalx | 4979E9"
-    type: "vmess"
-    server: "178.83.114.80"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 5FA13C"
-    type: "vmess"
-    server: "178.83.114.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 13888E"
-    type: "vmess"
-    server: "178.83.114.78"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
   - name: "SG 🇸🇬 | @Raydikalx | D9FF49"
     type: "vmess"
     server: "178.83.114.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | A687B0"
-    type: "vmess"
-    server: "149.88.107.38"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -833,9 +703,9 @@ proxies:
       path: "/vmess-argo"
       headers:
         Host: "gathered-fat-gsm-weekend.trycloudflare.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 5B73A5"
+  - name: "SG 🇸🇬 | @Raydikalx | AE843C"
     type: "vmess"
-    server: "155.117.215.8"
+    server: "178.83.114.26"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -843,17 +713,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 32C65E"
+  - name: "SG 🇸🇬 | @Raydikalx | F82A33"
     type: "vmess"
-    server: "149.88.23.202"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "SG 🇸🇬 | @Raydikalx | 110EC6"
-    type: "vmess"
-    server: "178.83.114.114"
+    server: "178.83.114.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -861,9 +723,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 7C4116"
+  - name: "SG 🇸🇬 | @Raydikalx | 8F3F38"
     type: "vmess"
-    server: "178.83.114.107"
+    server: "178.83.114.98"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -871,25 +733,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | CE47F7"
+  - name: "SG 🇸🇬 | @Raydikalx | AF7D9A"
     type: "vmess"
-    server: "149.88.23.207"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "SG 🇸🇬 | @Raydikalx | CAF34F"
-    type: "vmess"
-    server: "149.88.23.207"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "SG 🇸🇬 | @Raydikalx | 594520"
-    type: "vmess"
-    server: "178.83.114.44"
+    server: "178.83.114.89"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -897,7 +743,7 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | B2185A"
+  - name: "SG 🇸🇬 | @Raydikalx | F79334"
     type: "vmess"
     server: "178.83.114.17"
     port: 1270
@@ -907,9 +753,27 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 4158D4"
+  - name: "SG 🇸🇬 | @Raydikalx | D9F41E"
     type: "vmess"
-    server: "178.83.114.69"
+    server: "155.117.215.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 5DA107"
+    type: "vmess"
+    server: "149.88.23.207"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "SG 🇸🇬 | @Raydikalx | EF5A90"
+    type: "vmess"
+    server: "178.83.114.6"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -917,17 +781,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | B5390E"
+  - name: "SG 🇸🇬 | @Raydikalx | 8E62CD"
     type: "vmess"
-    server: "195.133.135.238"
-    port: 10086
-    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "SG 🇸🇬 | @Raydikalx | 102918"
-    type: "vmess"
-    server: "149.88.107.51"
+    server: "155.117.215.17"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -945,19 +801,9 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | AE843C"
+  - name: "SG 🇸🇬 | @Raydikalx | 3DB8E1"
     type: "vmess"
-    server: "178.83.114.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | BFFAFC"
-    type: "vmess"
-    server: "178.83.114.60"
+    server: "178.83.114.105"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -965,10 +811,58 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "SG 🇸🇬 | @Raydikalx | 1D71A5"
+  - name: "SG 🇸🇬 | @Raydikalx | E8BD1A"
     type: "vmess"
-    server: "178.83.114.53"
+    server: "178.83.114.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 9B406F"
+    type: "vmess"
+    server: "149.88.107.51"
     port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "149.88.107.51"
+  - name: "SG 🇸🇬 | @Raydikalx | 594520"
+    type: "vmess"
+    server: "178.83.114.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 4158D4"
+    type: "vmess"
+    server: "178.83.114.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | FF69D9"
+    type: "vmess"
+    server: "149.88.23.207"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "SG 🇸🇬 | @Raydikalx | DED162"
+    type: "vmess"
+    server: "178.83.114.96"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -985,7 +879,17 @@ proxies:
     udp: true
     tls: true
     servername: "178.83.114.96"
-  - name: "SG 🇸🇬 | @Raydikalx | AD5D64"
+  - name: "SG 🇸🇬 | @Raydikalx | 35336C"
+    type: "vmess"
+    server: "178.83.114.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.83.114.62"
+  - name: "SG 🇸🇬 | @Raydikalx | 738D4E"
     type: "vmess"
     server: "149.88.107.51"
     port: 1270
@@ -994,25 +898,10 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
-    servername: "149.88.107.51"
-  - name: "SG 🇸🇬 | @Raydikalx | 9DDCC3"
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | E9D343"
     type: "vmess"
-    server: "8.219.97.17"
-    port: 443
-    uuid: "a9f4de8b-68f1-44b6-b6a2-1db60940503a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "wjofhsqteueywxeq.v.3dns.vip"
-    network: "ws"
-    ws-opts:
-      path: "/ws-vmess"
-      headers:
-        Host: "wjofhsqteueywxeq.v.3dns.vip"
-  - name: "SG 🇸🇬 | @Raydikalx | 415EF1"
-    type: "vmess"
-    server: "178.83.114.51"
+    server: "155.117.215.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1020,6 +909,106 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 6358C7"
+    type: "vmess"
+    server: "45.32.120.173"
+    port: 443
+    uuid: "XEXEVIL"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "SG 🇸🇬 | @Raydikalx | 38F357"
+    type: "vmess"
+    server: "151.247.107.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | C7EDDD"
+    type: "vmess"
+    server: "178.83.114.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 7E884C"
+    type: "vmess"
+    server: "159.223.94.156"
+    port: 80
+    uuid: "533724ad-58ef-4147-88dc-9da523c15fc4"
+    alterId: 64
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/anti13.zingfast.vn"
+      headers:
+  - name: "SG 🇸🇬 | @Raydikalx | 102918"
+    type: "vmess"
+    server: "149.88.107.51"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 4979E9"
+    type: "vmess"
+    server: "178.83.114.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 686F18"
+    type: "vmess"
+    server: "178.83.114.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | A687B0"
+    type: "vmess"
+    server: "149.88.107.38"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 110EC6"
+    type: "vmess"
+    server: "178.83.114.114"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "SG 🇸🇬 | @Raydikalx | 7E249B"
+    type: "vmess"
+    server: "178.83.114.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.83.114.60"
   - name: "🇸🇬"
     type: "vless"
     server: "45.40.149.50"
@@ -1216,135 +1205,123 @@ proxies:
     cipher: "�����Ʒ{�믛��~k�9G�ov"
     password: "�����Ʒ{�믛��~k�9G�ov�"
     udp: true
-  - name: "🇸🇬 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "ss"
-    server: "158.173.142.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🔥Join+Telegram:@Farah_VPN🟣"
+    type: "vmess"
+    server: "195.133.135.238"
+    port: 10086
+    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
+    alterId: 0
+    cipher: "auto"
     udp: true
-  - name: "🇸🇬 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vless"
-    server: "163.128.99.186"
-    port: 443
-    udp: true
-    uuid: "08e8f802-15b1-4874-8ed5-724a869a359e"
-    network: "tcp"
-  - name: "🇸🇬 🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vless"
-    server: "5.34.177.164"
-    port: 443
-    udp: true
-    uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
-    network: "tcp"
 proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇸🇬248192 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇸🇬248228 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "🇸🇬248233 | ⚡️Telegram = t.me/SOSkeyNET"
-      - "[206435] - 🇸🇬 Singapore | @freenettir"
+      - "🇸🇬Singapore+->+🇸🇬Singapore+⚡@DeamNet_Proxy"
+      - "🇸🇬248824 | ⚡️Telegram = t.me/LonUp_M"
+      - "🇸🇬Singapore+->+🇸🇬Singapore+⚡@DeamNet_Proxy"
+      - "🇸🇬248801 | ⚡️Telegram = t.me/LonUp_M"
+      - "🇸🇬Singapore+->+🇸🇬Singapore+⚡@DeamNet_Proxy"
       - "新加坡|@ripaojiedian"
       - "新加坡2|@ripaojiedian"
       - "新加坡3|@ripaojiedian"
       - "新加坡4|@ripaojiedian"
-      - "🇸🇬[www.v2nodes.com] vless-SG"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2..."
+      - "🇸🇬[www.v2nodes.com] vless-SG-1..."
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
       - "🇸🇬[www.v2nodes.com] ss-SG-1626..."
-      - "新加坡3|@ripaojiedian"
       - "🇸🇬[www.v2nodes.com] ss-SG-1615..."
       - "🇸🇬[www.v2nodes.com] ss-SG-1615... #1"
       - "🇸🇬[www.v2nodes.com] ss-SG-1615... #2"
       - "🇸🇬 新加坡|@ripaojiedian"
       - "🇸🇬 新加坡2|@ripaojiedian"
+      - "新加坡3|@ripaojiedian"
       - "新加坡4|@ripaojiedian"
       - "新加坡|@ripaojiedian"
       - "新加坡2|@ripaojiedian"
-      - "🇸🇬SG-158.173.142.9-0307"
-      - "🇸🇬SG-149.88.107.74-0305"
-      - "🇸🇬SG-149.88.106.73-0315"
-      - "🇸🇬SG-149.88.107.47-0319"
-      - "🇸🇬SG-149.88.106.74-0322"
-      - "🇸🇬SG-15.235.147.186-0124"
-      - "🇸🇬SG-15.235.147.186-0094"
-      - "🇸🇬SG-103.25.202.114-0855"
-      - "🇸🇬SG-43.169.19.179-0932"
-      - "🇸🇬SG-43.170.8.95-0962"
-      - "🇸🇬SG-168.144.109.68-1050"
-      - "🇸🇬SG-161.118.213.45-1059"
-      - "🇸🇬SG-139.162.62.195-1061"
-      - "🇸🇬SG-168.144.96.147-1073"
-      - "🇸🇬SG-159.223.41.212-1089"
-      - "🇸🇬SG-139.99.61.154-1810"
-      - "🇸🇬SG-143.198.219.182-1949"
-      - "🇸🇬SG-146.190.82.241-2399"
-      - "🇸🇬SG-15.235.184.36-2807"
-      - "🇸🇬SG-139.99.61.154-2812"
-      - "🇸🇬SG-109.123.237.41-2839"
-      - "🇸🇬SG-109.123.237.41-3001"
-      - "🇸🇬SG-15.235.192.196-3093"
-      - "🇸🇬SG-3.0.148.195-3188"
-      - "🇸🇬SG-159.223.94.156-5324"
-      - "🇸🇬SG-43.160.197.160-5335"
-      - "🇸🇬SG-157.230.36.235-0008"
-      - "🇸🇬SG-81.28.13.92-5414"
-      - "🇸🇬SG-157.230.36.235-0003"
-      - "🇸🇬SG-18.140.67.76-5902"
-      - "🇸🇬SG-8.219.123.35-7497"
-      - "🇸🇬SG-54.254.129.246-7520"
-      - "🇸🇬SG-51.79.161.232-7536"
-      - "🇸🇬SG-15.235.197.4-8129"
-      - "🇸🇬SG-15.235.197.4-8131"
-      - "🇸🇬 机场推荐:dafei.de 新加坡 09"
-      - "🇸🇬 机场推荐:dafei.de 新加坡 10"
-      - "🇸🇬 机场推荐:dafei.de 新加坡 11"
-      - "🇸🇬 机场推荐:dafei.de 新加坡 12"
-      - "🇸🇬 机场推荐:dafei.de 新加坡 17"
+      - "🇸🇬SG-149.88.107.74-1759"
+      - "🇸🇬SG-158.173.142.9-1737"
+      - "🇸🇬SG-158.173.142.209-2081"
+      - "🇸🇬SG-149.88.107.47-2084"
+      - "🇸🇬SG-149.88.106.73-7349"
+      - "🇸🇬SG-149.88.106.74-2082"
+      - "🇸🇬SG-8.222.172.146-3318"
+      - "🇸🇬SG-184.168.127.50-1407"
+      - "🇸🇬SG-15.235.147.186-0251"
+      - "🇸🇬SG-15.235.147.186-1960"
+      - "🇸🇬SG-103.25.202.114-2350"
+      - "🇸🇬SG-43.169.19.179-2427"
+      - "🇸🇬SG-43.170.8.95-2457"
+      - "🇸🇬SG-168.144.109.68-2545"
+      - "🇸🇬SG-161.118.213.45-2554"
+      - "🇸🇬SG-139.162.62.195-2556"
+      - "🇸🇬SG-168.144.96.147-2568"
+      - "🇸🇬SG-159.223.41.212-2584"
+      - "🇸🇬SG-15.235.163.44-2694"
+      - "🇸🇬SG-139.99.61.154-3111"
+      - "🇸🇬SG-143.198.219.182-3852"
+      - "🇸🇬SG-146.190.82.241-4302"
+      - "🇸🇬SG-15.235.184.36-4729"
+      - "🇸🇬SG-139.99.61.154-4734"
+      - "🇸🇬SG-109.123.237.41-4761"
+      - "🇸🇬SG-109.123.237.41-4923"
+      - "🇸🇬SG-15.235.192.196-5015"
+      - "🇸🇬SG-157.230.36.235-5016"
+      - "🇸🇬SG-3.0.148.195-5110"
+      - "🇸🇬SG-13.215.174.243-5549"
+      - "🇸🇬SG-159.223.94.156-7246"
+      - "🇸🇬SG-81.28.13.92-7399"
+      - "🇸🇬SG-103.36.91.32-7517"
+      - "🇸🇬SG-18.140.67.76-7949"
+      - "🇸🇬SG-8.219.123.35-9544"
+      - "🇸🇬SG-54.254.129.246-9567"
+      - "🇸🇬SG-51.79.161.232-9583"
+      - "🇸🇬SG-15.235.197.4-10176"
+      - "🇸🇬SG-15.235.197.4-10178"
       - "🇸🇬[www.v2nodes.com] vless-SG-2..."
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
-      - "🇸🇬SG_2|1.3MB/s"
-      - "新加坡|@ripaojiedian"
-      - "🇸🇬SG_1|1.1MB/s"
+      - "🇸🇬 新加坡 | SGP"
+      - "🇸🇬 新加坡 | SGP"
       - "v2go | 🇸🇬 SG | VLESS | 147"
-      - "v2go | 🇸🇬 SG | VMESS | 141"
       - "v2go | 🇸🇬 SG | SS | 344"
       - "v2go | 🇸🇬 SG | SS | 342"
       - "v2go | 🇸🇬 SG | SS | 343"
       - "v2go | 🇸🇬 SG | SS | 346"
       - "v2go | 🇸🇬 SG | VMESS | 129"
-      - "SG 🇸🇬 | @Raydikalx | 6316FD"
-      - "SG 🇸🇬 | @Raydikalx | A44C48"
-      - "SG 🇸🇬 | @Raydikalx | 2306D8"
-      - "SG 🇸🇬 | @Raydikalx | 9442D3"
-      - "SG 🇸🇬 | @Raydikalx | 52C744"
-      - "SG 🇸🇬 | @Raydikalx | A36678"
-      - "SG 🇸🇬 | @Raydikalx | F63413"
-      - "SG 🇸🇬 | @Raydikalx | 4979E9"
-      - "SG 🇸🇬 | @Raydikalx | 5FA13C"
-      - "SG 🇸🇬 | @Raydikalx | 13888E"
+      - "SG 🇸🇬 | @Raydikalx | E316D4"
+      - "SG 🇸🇬 | @Raydikalx | 4DD190"
       - "SG 🇸🇬 | @Raydikalx | D9FF49"
-      - "SG 🇸🇬 | @Raydikalx | A687B0"
       - "SG 🇸🇬 | @Raydikalx | 8DCEC7"
-      - "SG 🇸🇬 | @Raydikalx | 5B73A5"
-      - "SG 🇸🇬 | @Raydikalx | 32C65E"
-      - "SG 🇸🇬 | @Raydikalx | 110EC6"
-      - "SG 🇸🇬 | @Raydikalx | 7C4116"
-      - "SG 🇸🇬 | @Raydikalx | CE47F7"
-      - "SG 🇸🇬 | @Raydikalx | CAF34F"
-      - "SG 🇸🇬 | @Raydikalx | 594520"
-      - "SG 🇸🇬 | @Raydikalx | B2185A"
-      - "SG 🇸🇬 | @Raydikalx | 4158D4"
-      - "SG 🇸🇬 | @Raydikalx | B5390E"
-      - "SG 🇸🇬 | @Raydikalx | 102918"
-      - "SG 🇸🇬 | @Raydikalx | 3C2B20"
       - "SG 🇸🇬 | @Raydikalx | AE843C"
-      - "SG 🇸🇬 | @Raydikalx | BFFAFC"
-      - "SG 🇸🇬 | @Raydikalx | 1D71A5"
+      - "SG 🇸🇬 | @Raydikalx | F82A33"
+      - "SG 🇸🇬 | @Raydikalx | 8F3F38"
+      - "SG 🇸🇬 | @Raydikalx | AF7D9A"
+      - "SG 🇸🇬 | @Raydikalx | F79334"
+      - "SG 🇸🇬 | @Raydikalx | D9F41E"
+      - "SG 🇸🇬 | @Raydikalx | 5DA107"
+      - "SG 🇸🇬 | @Raydikalx | EF5A90"
+      - "SG 🇸🇬 | @Raydikalx | 8E62CD"
+      - "SG 🇸🇬 | @Raydikalx | 3C2B20"
+      - "SG 🇸🇬 | @Raydikalx | 3DB8E1"
+      - "SG 🇸🇬 | @Raydikalx | E8BD1A"
+      - "SG 🇸🇬 | @Raydikalx | 9B406F"
+      - "SG 🇸🇬 | @Raydikalx | 594520"
+      - "SG 🇸🇬 | @Raydikalx | 4158D4"
+      - "SG 🇸🇬 | @Raydikalx | FF69D9"
+      - "SG 🇸🇬 | @Raydikalx | DED162"
       - "SG 🇸🇬 | @Raydikalx | DEBDD0"
-      - "SG 🇸🇬 | @Raydikalx | AD5D64"
-      - "SG 🇸🇬 | @Raydikalx | 9DDCC3"
-      - "SG 🇸🇬 | @Raydikalx | 415EF1"
+      - "SG 🇸🇬 | @Raydikalx | 35336C"
+      - "SG 🇸🇬 | @Raydikalx | 738D4E"
+      - "SG 🇸🇬 | @Raydikalx | E9D343"
+      - "SG 🇸🇬 | @Raydikalx | 6358C7"
+      - "SG 🇸🇬 | @Raydikalx | 38F357"
+      - "SG 🇸🇬 | @Raydikalx | C7EDDD"
+      - "SG 🇸🇬 | @Raydikalx | 7E884C"
+      - "SG 🇸🇬 | @Raydikalx | 102918"
+      - "SG 🇸🇬 | @Raydikalx | 4979E9"
+      - "SG 🇸🇬 | @Raydikalx | 686F18"
+      - "SG 🇸🇬 | @Raydikalx | A687B0"
+      - "SG 🇸🇬 | @Raydikalx | 110EC6"
+      - "SG 🇸🇬 | @Raydikalx | 7E249B"
       - "🇸🇬"
       - "🇸🇬"
       - "🇸🇬"
@@ -1365,8 +1342,6 @@ proxy-groups:
       - "🇸🇬"
       - "🇸🇬"
       - "🇸🇬"
-      - "🇸🇬 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇸🇬 🔥Join+Telegram:@Farah_VPN🟣"
-      - "🇸🇬 🔥Join+Telegram:@Farah_VPN🟣"
+      - "🔥Join+Telegram:@Farah_VPN🟣"
 rules:
   - "MATCH,Proxy Select"
