@@ -3,6 +3,13 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
+  - name: "韩国|@ripaojiedian"
+    type: "vless"
+    server: "89.19.49.175"
+    port: 443
+    udp: true
+    uuid: "7e2f2c84-98dc-46a5-a641-83bd90625bd2"
+    network: "tcp"
   - name: "🇰🇷[www.v2nodes.com] vless-KR-1..."
     type: "vless"
     server: "152.69.226.63"
@@ -13,27 +20,15 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷[www.v2nodes.com] ss-KR-1126..."
-    type: "ss"
-    server: "115.161.136.145"
-    port: 10099
-    cipher: "chacha20-ietf-poly1305"
-    password: "12242"
+  - name: "韩国|@ripaojiedian"
+    type: "vless"
+    server: "89.19.49.175"
+    port: 443
     udp: true
-  - name: "🇰🇷KR-132.145.80.230-1135"
-    type: "vmess"
-    server: "132.145.80.230"
-    port: 80
-    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/cctv13.m3u8"
-      headers:
-        Host: "kr02.a0a.xyz"
-  - name: "🇰🇷KR-118.218.10.159-1024"
+    uuid: "7e2f2c84-98dc-46a5-a641-83bd90625bd2"
+    tls: true
+    servername: "www.ubuntu.com"
+  - name: "🇰🇷KR-118.218.10.159-1042"
     type: "trojan"
     server: "118.218.10.159"
     port: 443
@@ -45,7 +40,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷KR-150.230.249.88-1034"
+  - name: "🇰🇷KR-150.230.249.88-1052"
     type: "trojan"
     server: "150.230.249.88"
     port: 443
@@ -57,7 +52,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷KR-158.180.71.69-1041"
+  - name: "🇰🇷KR-158.180.71.69-1059"
     type: "trojan"
     server: "158.180.71.69"
     port: 443
@@ -69,7 +64,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷KR-158.247.199.106-1045"
+  - name: "🇰🇷KR-158.247.199.106-1063"
     type: "trojan"
     server: "158.247.199.106"
     port: 443
@@ -81,7 +76,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷KR-64.110.70.64-1049"
+  - name: "🇰🇷KR-64.110.70.64-1067"
     type: "trojan"
     server: "64.110.70.64"
     port: 443
@@ -93,7 +88,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷KR-146.56.187.1-1061"
+  - name: "🇰🇷KR-146.56.187.1-1079"
     type: "trojan"
     server: "146.56.187.1"
     port: 8443
@@ -105,7 +100,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷KR-54.180.151.15-1085"
+  - name: "🇰🇷KR-54.180.151.15-1103"
     type: "trojan"
     server: "54.180.151.15"
     port: 443
@@ -117,7 +112,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷KR-132.226.23.185-1122"
+  - name: "🇰🇷KR-132.226.23.185-1140"
     type: "trojan"
     server: "132.226.23.185"
     port: 443
@@ -129,7 +124,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "🇰🇷KR-104.37.215.102-1423"
+  - name: "🇰🇷KR-104.37.215.102-1446"
     type: "vmess"
     server: "104.37.215.102"
     port: 443
@@ -144,7 +139,7 @@ proxies:
       path: "/path/191019072927"
       headers:
         Host: "www.31733109.xyz"
-  - name: "🇰🇷KR-104.37.215.83-1449"
+  - name: "🇰🇷KR-104.37.215.83-1472"
     type: "vmess"
     server: "104.37.215.83"
     port: 30000
@@ -159,7 +154,7 @@ proxies:
       path: "/path/191019072927"
       headers:
         Host: "www.19289243.xyz"
-  - name: "🇰🇷KR-138.2.115.240-3573"
+  - name: "🇰🇷KR-138.2.115.240-3606"
     type: "trojan"
     server: "138.2.115.240"
     port: 443
@@ -167,7 +162,7 @@ proxies:
     password: "3a2c0c6c-9ee5-c05f-c951-fcd73831983e"
     tls: true
     servername: "138.2.115.240"
-  - name: "🇰🇷KR-144.24.72.126-3789"
+  - name: "🇰🇷KR-144.24.72.126-3822"
     type: "trojan"
     server: "144.24.72.126"
     port: 443
@@ -175,7 +170,7 @@ proxies:
     password: "7118b5f4-0ea4-4c11-be7f-11471cb91e4a"
     tls: true
     servername: "144.24.72.126"
-  - name: "🇰🇷KR-158.247.253.243-5937"
+  - name: "🇰🇷KR-158.247.253.243-5983"
     type: "trojan"
     server: "158.247.253.243"
     port: 443
@@ -183,32 +178,58 @@ proxies:
     password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
     tls: true
     servername: "158.247.253.243"
-  - name: "KR 🇰🇷 | @Raydikalx | ED5343"
+  - name: "KR 🇰🇷 | @Raydikalx | 6C9E0A"
     type: "vmess"
-    server: "146.56.112.110"
-    port: 8888
-    uuid: "e7c302f3-90d6-42dd-9d7d-94a3683a3707"
+    server: "141.164.34.105"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "KR 🇰🇷 | @Raydikalx | AF447B"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "KR 🇰🇷 | @Raydikalx | 7E8798"
     type: "vmess"
-    server: "104.37.215.74"
-    port: 30004
-    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
-    alterId: 64
+    server: "129.154.61.196"
+    port: 800
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "KR 🇰🇷 | @Raydikalx | 77F675"
+    type: "vmess"
+    server: "141.164.37.134"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "104.37.215.74"
-    network: "ws"
-    ws-opts:
-      path: "/path/191019072927"
-      headers:
+    servername: "xmfhlpy.com"
   - name: "KR 🇰🇷 | @Raydikalx | CFFE63"
     type: "vmess"
     server: "141.164.54.56"
     port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "KR 🇰🇷 | @Raydikalx | B757F6"
+    type: "vmess"
+    server: "158.247.233.85"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "KR 🇰🇷 | @Raydikalx | F247B4"
+    type: "vmess"
+    server: "158.247.218.240"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -243,19 +264,6 @@ proxies:
       path: "/"
       headers:
         Host: "t1s1.rittbo.kdns.fr"
-  - name: "🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷"
-    type: "vmess"
-    server: "132.145.80.230"
-    port: 80
-    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/cctv13.m3u8"
-      headers:
-        Host: "kr02.a0a.xyz"
   - name: "🇰🇷"
     type: "ss"
     server: "47.80.60.254"
@@ -267,28 +275,30 @@ proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
+      - "韩国|@ripaojiedian"
       - "🇰🇷[www.v2nodes.com] vless-KR-1..."
-      - "🇰🇷[www.v2nodes.com] ss-KR-1126..."
-      - "🇰🇷KR-132.145.80.230-1135"
-      - "🇰🇷KR-118.218.10.159-1024"
-      - "🇰🇷KR-150.230.249.88-1034"
-      - "🇰🇷KR-158.180.71.69-1041"
-      - "🇰🇷KR-158.247.199.106-1045"
-      - "🇰🇷KR-64.110.70.64-1049"
-      - "🇰🇷KR-146.56.187.1-1061"
-      - "🇰🇷KR-54.180.151.15-1085"
-      - "🇰🇷KR-132.226.23.185-1122"
-      - "🇰🇷KR-104.37.215.102-1423"
-      - "🇰🇷KR-104.37.215.83-1449"
-      - "🇰🇷KR-138.2.115.240-3573"
-      - "🇰🇷KR-144.24.72.126-3789"
-      - "🇰🇷KR-158.247.253.243-5937"
-      - "KR 🇰🇷 | @Raydikalx | ED5343"
-      - "KR 🇰🇷 | @Raydikalx | AF447B"
+      - "韩国|@ripaojiedian"
+      - "🇰🇷KR-118.218.10.159-1042"
+      - "🇰🇷KR-150.230.249.88-1052"
+      - "🇰🇷KR-158.180.71.69-1059"
+      - "🇰🇷KR-158.247.199.106-1063"
+      - "🇰🇷KR-64.110.70.64-1067"
+      - "🇰🇷KR-146.56.187.1-1079"
+      - "🇰🇷KR-54.180.151.15-1103"
+      - "🇰🇷KR-132.226.23.185-1140"
+      - "🇰🇷KR-104.37.215.102-1446"
+      - "🇰🇷KR-104.37.215.83-1472"
+      - "🇰🇷KR-138.2.115.240-3606"
+      - "🇰🇷KR-144.24.72.126-3822"
+      - "🇰🇷KR-158.247.253.243-5983"
+      - "KR 🇰🇷 | @Raydikalx | 6C9E0A"
+      - "KR 🇰🇷 | @Raydikalx | 7E8798"
+      - "KR 🇰🇷 | @Raydikalx | 77F675"
       - "KR 🇰🇷 | @Raydikalx | CFFE63"
+      - "KR 🇰🇷 | @Raydikalx | B757F6"
+      - "KR 🇰🇷 | @Raydikalx | F247B4"
       - "KR 🇰🇷 | @Raydikalx | 9F13DD"
       - "🇰🇷"
-      - "🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷"
       - "🇰🇷"
 rules:
   - "MATCH,Proxy Select"
