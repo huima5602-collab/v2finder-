@@ -3,14 +3,21 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "台湾2|@ripaojiedian"
-    type: "vless"
-    server: "130.94.36.68"
-    port: 443
+  - name: "🇹🇼TW-136.176.200.9-0197"
+    type: "ss"
+    server: "136.176.200.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    uuid: "1e95ba10-cae4-4ecc-b8c9-f170fb71e401"
-    network: "tcp"
-  - name: "台湾|@ripaojiedian"
+  - name: "🇹🇼TW-136.176.200.18-0196"
+    type: "ss"
+    server: "136.176.200.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "台湾2|@ripaojiedian"
     type: "vless"
     server: "130.94.36.68"
     port: 443
@@ -18,41 +25,7 @@ proxies:
     uuid: "1e95ba10-cae4-4ecc-b8c9-f170fb71e401"
     tls: true
     servername: "www.ubuntu.com"
-  - name: "🇹🇼TW-136.176.200.18-3775"
-    type: "ss"
-    server: "136.176.200.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇹🇼TW-136.176.200.9-3774"
-    type: "ss"
-    server: "136.176.200.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "TW 🇹🇼 | @Raydikalx | 65A0D4"
-    type: "vmess"
-    server: "136.176.200.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "136.176.200.15"
-  - name: "TW 🇹🇼 | @Raydikalx | C877CB"
-    type: "vmess"
-    server: "136.176.200.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "136.176.200.8"
-  - name: "TW 🇹🇼 | @Raydikalx | F9552F"
+  - name: "TW 🇹🇼 | @Raydikalx | 79B584"
     type: "vmess"
     server: "136.176.200.6"
     port: 11371
@@ -62,20 +35,10 @@ proxies:
     udp: true
     tls: true
     servername: "136.176.200.6"
-  - name: "TW 🇹🇼 | @Raydikalx | C22C36"
+  - name: "TW 🇹🇼 | @Raydikalx | 060651"
     type: "vmess"
-    server: "136.176.200.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "TW 🇹🇼 | @Raydikalx | 595414"
-    type: "vmess"
-    server: "136.176.200.17"
-    port: 1270
+    server: "136.176.200.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -92,41 +55,26 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "TW 🇹🇼 | @Raydikalx | 060651"
+  - name: "TW 🇹🇼 | @Raydikalx | C877CB"
     type: "vmess"
-    server: "136.176.200.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "TW 🇹🇼 | @Raydikalx | 643C70"
-    type: "vmess"
-    server: "136.176.200.17"
+    server: "136.176.200.8"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
+    servername: "136.176.200.8"
 proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
+      - "🇹🇼TW-136.176.200.9-0197"
+      - "🇹🇼TW-136.176.200.18-0196"
       - "台湾2|@ripaojiedian"
-      - "台湾|@ripaojiedian"
-      - "🇹🇼TW-136.176.200.18-3775"
-      - "🇹🇼TW-136.176.200.9-3774"
-      - "TW 🇹🇼 | @Raydikalx | 65A0D4"
-      - "TW 🇹🇼 | @Raydikalx | C877CB"
-      - "TW 🇹🇼 | @Raydikalx | F9552F"
-      - "TW 🇹🇼 | @Raydikalx | C22C36"
-      - "TW 🇹🇼 | @Raydikalx | 595414"
-      - "TW 🇹🇼 | @Raydikalx | 960995"
+      - "TW 🇹🇼 | @Raydikalx | 79B584"
       - "TW 🇹🇼 | @Raydikalx | 060651"
-      - "TW 🇹🇼 | @Raydikalx | 643C70"
+      - "TW 🇹🇼 | @Raydikalx | 960995"
+      - "TW 🇹🇼 | @Raydikalx | C877CB"
 rules:
   - "MATCH,Proxy Select"
