@@ -3,34 +3,61 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇭🇰 Hong Kong | ⏱1407ms | ⚡135KB/s | @NamazVPN"
-    type: "vless"
-    server: "209.248.46.191"
-    port: 8443
-    udp: true
-    uuid: "01031a63-071e-4f08-be37-1cfd2ff60f4c"
-    network: "tcp"
   - name: "🇭🇰 @V2HUBIR | کانفیگ روزانه"
     type: "vmess"
-    server: "87.83.171.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "156.245.232.239"
+    port: 35043
+    uuid: "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
     alterId: 0
     cipher: "auto"
     udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+  - name: "香港2|@ripaojiedian"
+    type: "vless"
+    server: "191.223.39.187"
+    port: 443
+    udp: true
+    uuid: "940fe5ca-aabe-476b-8670-1eb50ceb325e"
+    network: "tcp"
+  - name: "🇭🇰[www.v2nodes.com] ss-HK-1625..."
+    type: "ss"
+    server: "151.247.44.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "香港2|@ripaojiedian"
+    type: "vless"
+    server: "191.223.39.187"
+    port: 443
+    udp: true
+    uuid: "940fe5ca-aabe-476b-8670-1eb50ceb325e"
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇭🇰 Join+Telegram:@FarahVPN 🇭🇰"
+    servername: "www.17173.com"
+  - name: "🇭🇰HK-151.247.44.9-0569"
+    type: "ss"
+    server: "151.247.44.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇭🇰HK-103.225.22.54-1381"
     type: "vmess"
-    server: "157.254.25.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "103.225.22.54"
+    port: 56780
+    uuid: "17e42a50-debe-461d-91ea-0fca3b99fb9f"
     alterId: 0
     cipher: "auto"
     udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇭🇰 Join+Telegram:@FarahVPN 🇭🇰"
+    network: "ws"
+    ws-opts:
+      path: "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm"
+      headers:
+        Host: "www.bing.com"
+  - name: "🇭🇰HK-47.86.198.75-0855"
     type: "vmess"
     server: "47.86.198.75"
     port: 80
@@ -43,7 +70,7 @@ proxies:
       path: "/spn.html"
       headers:
         Host: "realname.chinatelecomhk.com"
-  - name: "🇭🇰 Join+Telegram:@FarahVPN 🇭🇰"
+  - name: "🇭🇰HK-156.245.232.239-5577"
     type: "vmess"
     server: "156.245.232.239"
     port: 35043
@@ -55,19 +82,43 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "香港3|@ripaojiedian"
-    type: "vless"
-    server: "191.223.39.187"
+  - name: "🇭🇰HK-20.187.85.198-4894"
+    type: "trojan"
+    server: "20.187.85.198"
     port: 443
     udp: true
-    uuid: "afad8e36-5e33-4bc3-85c9-ae5d56d38fb7"
-    network: "tcp"
-  - name: "🇭🇰[www.v2nodes.com] ss-HK-1625..."
+    password: "b26e31e5-eac1-45b0-9069-83830bd69521"
+    tls: true
+    servername: "hkt.iamnotagoodman.com"
+  - name: "🇭🇰HK-103.149.182.79-5394"
     type: "ss"
-    server: "151.247.44.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "103.149.182.79"
+    port: 8388
+    cipher: "chacha20-ietf"
+    password: "asd123456"
+    udp: true
+  - name: "🇭🇰HK-103.149.182.158-5395"
+    type: "ss"
+    server: "103.149.182.158"
+    port: 8388
+    cipher: "chacha20-ietf"
+    password: "asd123456"
+    udp: true
+  - name: "🇭🇰HK-219.76.13.181-7340"
+    type: "trojan"
+    server: "219.76.13.181"
+    port: 443
+    udp: true
+    password: "SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ"
+    tls: true
+    servername: "arbettp.freetrade.link"
+  - name: "HK6"
+    type: "vmess"
+    server: "45.194.20.61"
+    port: 23309
+    uuid: "c5f7bfab-65d0-4741-9b19-b9665e66c60c"
+    alterId: 0
+    cipher: "auto"
     udp: true
   - name: "香港3|@ripaojiedian"
     type: "vless"
@@ -79,56 +130,13 @@ proxies:
     servername: "www.17173.com"
   - name: "🇭🇰 香港 | HKG #1"
     type: "vless"
-    server: "8.210.92.38"
-    port: 443
+    server: "157.254.25.7"
+    port: 52014
     udp: true
-    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
-    servername: "www.ebay.com"
-  - name: "🇭🇰HK-151.247.44.9-0249"
-    type: "ss"
-    server: "151.247.44.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇭🇰HK-156.245.232.239-5239"
-    type: "vmess"
-    server: "156.245.232.239"
-    port: 35043
-    uuid: "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-  - name: "🇭🇰HK-152.175.12.244-0624"
-    type: "trojan"
-    server: "152.175.12.244"
-    port: 55619
-    udp: true
-    password: "eadc39f6-48cf-4f35-b786-7d8606bb01a8"
-    tls: true
-    servername: "www.biliimg.com"
-  - name: "🇭🇰HK-20.187.85.198-4539"
-    type: "trojan"
-    server: "20.187.85.198"
-    port: 443
-    udp: true
-    password: "b26e31e5-eac1-45b0-9069-83830bd69521"
-    tls: true
-    servername: "hkt.iamnotagoodman.com"
-  - name: "🇭🇰HK-219.76.13.181-6971"
-    type: "trojan"
-    server: "219.76.13.181"
-    port: 443
-    udp: true
-    password: "SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ"
-    tls: true
-    servername: "arbettp.freetrade.link"
-  - name: "HK4 947 B/s"
+    servername: "cloudflare.com"
+  - name: "🇭🇰 香港 | HKG #2"
     type: "vmess"
     server: "47.86.198.75"
     port: 80
@@ -141,17 +149,6 @@ proxies:
       path: "/spn.html"
       headers:
         Host: "realname.chinatelecomhk.com"
-  - name: "🇭🇰 香港 | HKG #1"
-    type: "vless"
-    server: "202.85.53.7"
-    port: 48826
-    udp: true
-    uuid: "c190fa36-269d-4de8-9a34-79125242f061"
-    network: "ws"
-    ws-opts:
-      path: "/?ed=2560fp=chrome"
-      headers:
-        Host: "202.85.53.7"
   - name: "🇭🇰 香港 | HKG"
     type: "vmess"
     server: "47.86.198.75"
@@ -178,16 +175,26 @@ proxies:
       path: "/"
       headers:
         Host: "156.245.232.239"
-  - name: "HK 🇭🇰 | @Raydikalx | A8587E"
+  - name: "HK 🇭🇰 | @Raydikalx | C1CAF5"
     type: "vmess"
-    server: "151.247.44.8"
-    port: 1270
+    server: "151.247.44.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
     servername: "xmfhlpy.com"
+  - name: "HK 🇭🇰 | @Raydikalx | F73285"
+    type: "vmess"
+    server: "151.247.44.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "151.247.44.6"
   - name: "HK 🇭🇰 | @Raydikalx | 01F06C"
     type: "vmess"
     server: "87.83.171.8"
@@ -198,62 +205,20 @@ proxies:
     udp: true
     tls: true
     servername: "87.83.171.8"
-  - name: "HK 🇭🇰 | @Raydikalx | DFDBBC"
+  - name: "HK 🇭🇰 | @Raydikalx | 41F631"
     type: "vmess"
-    server: "47.83.171.176"
-    port: 20292
-    uuid: "57f5c2bd-bb79-4fd8-eea1-a84d1ddf3a21"
+    server: "103.225.22.54"
+    port: 56780
+    uuid: "17e42a50-debe-461d-91ea-0fca3b99fb9f"
     alterId: 0
     cipher: "auto"
     udp: true
     network: "ws"
     ws-opts:
-      path: "/"
+      path: "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm"
       headers:
+        Host: "www.bing.com"
   - name: "HK 🇭🇰 | @Raydikalx | EF49D0"
-    type: "vmess"
-    server: "151.247.44.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "HK 🇭🇰 | @Raydikalx | 52B86F"
-    type: "vmess"
-    server: "87.83.171.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "HK 🇭🇰 | @Raydikalx | C9AB39"
-    type: "vmess"
-    server: "151.247.44.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "HK 🇭🇰 | @Raydikalx | F125F6"
-    type: "vmess"
-    server: "156.245.232.239"
-    port: 35043
-    uuid: "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "156.245.232.239"
-  - name: "HK 🇭🇰 | @Raydikalx | 9CF2DB"
     type: "vmess"
     server: "151.247.44.17"
     port: 1270
@@ -273,10 +238,10 @@ proxies:
     udp: true
     tls: true
     servername: "151.247.44.8"
-  - name: "HK 🇭🇰 | @Raydikalx | 065FA6"
+  - name: "HK 🇭🇰 | @Raydikalx | 02E7F7"
     type: "vmess"
-    server: "151.247.44.15"
-    port: 11371
+    server: "87.83.171.8"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -296,71 +261,62 @@ proxies:
       path: "/adfavvawd"
       headers:
         Host: "hk2.kkgezi.cloudns.be"
-  - name: "HK 🇭🇰 | @Raydikalx | C1CAF5"
+  - name: "HK 🇭🇰 | @Raydikalx | FEFA4C"
     type: "vmess"
-    server: "151.247.44.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "38.55.96.246"
+    port: 2082
+    uuid: "e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8"
     alterId: 0
     cipher: "auto"
     udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
+    network: "ws"
+    ws-opts:
+      path: "/vmess"
+      headers:
+  - name: "HK 🇭🇰 | @Raydikalx | 570F14"
     type: "vmess"
-    server: "151.247.44.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "156.245.232.239"
+    port: 35043
+    uuid: "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
     alterId: 0
     cipher: "auto"
     udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vmess"
-    server: "151.247.44.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "www.pubgmobile.com"
 proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇭🇰 Hong Kong | ⏱1407ms | ⚡135KB/s | @NamazVPN"
       - "🇭🇰 @V2HUBIR | کانفیگ روزانه"
-      - "🇭🇰 Join+Telegram:@FarahVPN 🇭🇰"
-      - "🇭🇰 Join+Telegram:@FarahVPN 🇭🇰"
-      - "🇭🇰 Join+Telegram:@FarahVPN 🇭🇰"
-      - "香港3|@ripaojiedian"
+      - "香港2|@ripaojiedian"
       - "🇭🇰[www.v2nodes.com] ss-HK-1625..."
+      - "香港2|@ripaojiedian"
+      - "🇭🇰HK-151.247.44.9-0569"
+      - "🇭🇰HK-103.225.22.54-1381"
+      - "🇭🇰HK-47.86.198.75-0855"
+      - "🇭🇰HK-156.245.232.239-5577"
+      - "🇭🇰HK-20.187.85.198-4894"
+      - "🇭🇰HK-103.149.182.79-5394"
+      - "🇭🇰HK-103.149.182.158-5395"
+      - "🇭🇰HK-219.76.13.181-7340"
+      - "HK6"
       - "香港3|@ripaojiedian"
       - "🇭🇰 香港 | HKG #1"
-      - "🇭🇰HK-151.247.44.9-0249"
-      - "🇭🇰HK-156.245.232.239-5239"
-      - "🇭🇰HK-152.175.12.244-0624"
-      - "🇭🇰HK-20.187.85.198-4539"
-      - "🇭🇰HK-219.76.13.181-6971"
-      - "HK4 947 B/s"
-      - "🇭🇰 香港 | HKG #1"
+      - "🇭🇰 香港 | HKG #2"
       - "🇭🇰 香港 | HKG"
       - "v2go | 🇭🇰 HK | VMESS | 115"
-      - "HK 🇭🇰 | @Raydikalx | A8587E"
-      - "HK 🇭🇰 | @Raydikalx | 01F06C"
-      - "HK 🇭🇰 | @Raydikalx | DFDBBC"
-      - "HK 🇭🇰 | @Raydikalx | EF49D0"
-      - "HK 🇭🇰 | @Raydikalx | 52B86F"
-      - "HK 🇭🇰 | @Raydikalx | C9AB39"
-      - "HK 🇭🇰 | @Raydikalx | F125F6"
-      - "HK 🇭🇰 | @Raydikalx | 9CF2DB"
-      - "HK 🇭🇰 | @Raydikalx | F5E9FC"
-      - "HK 🇭🇰 | @Raydikalx | 065FA6"
-      - "HK 🇭🇰 | @Raydikalx | 442A15"
       - "HK 🇭🇰 | @Raydikalx | C1CAF5"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
+      - "HK 🇭🇰 | @Raydikalx | F73285"
+      - "HK 🇭🇰 | @Raydikalx | 01F06C"
+      - "HK 🇭🇰 | @Raydikalx | 41F631"
+      - "HK 🇭🇰 | @Raydikalx | EF49D0"
+      - "HK 🇭🇰 | @Raydikalx | F5E9FC"
+      - "HK 🇭🇰 | @Raydikalx | 02E7F7"
+      - "HK 🇭🇰 | @Raydikalx | 442A15"
+      - "HK 🇭🇰 | @Raydikalx | FEFA4C"
+      - "HK 🇭🇰 | @Raydikalx | 570F14"
 rules:
   - "MATCH,Proxy Select"
