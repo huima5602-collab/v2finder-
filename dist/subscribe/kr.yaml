@@ -3,13 +3,32 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
+  - name: "韩国2|@ripaojiedian"
+    type: "vless"
+    server: "124.57.36.207"
+    port: 37020
+    udp: true
+    uuid: "d9863405-25e6-4359-8fe4-2d7856c3fb1c"
+    tls: true
+    servername: "firefly-free-nodes.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "firefly-free-nodes.pages.dev"
   - name: "韩国|@ripaojiedian"
     type: "vless"
-    server: "107.149.126.51"
-    port: 443
+    server: "152.67.211.114"
+    port: 58337
     udp: true
-    uuid: "e13ff430-227d-4a6b-b890-20a0851699b9"
-    network: "tcp"
+    uuid: "92ab1244-9730-48d4-a899-2eb0619bd04f"
+    tls: true
+    servername: "firefly-free-nodes-91k.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "firefly-free-nodes-91k.pages.dev"
   - name: "🇰🇷[www.v2nodes.com] vless-KR-1..."
     type: "vless"
     server: "152.69.226.63"
@@ -20,15 +39,70 @@ proxies:
     ws-opts:
       path: "/"
       headers:
+  - name: "🇰🇷[www.v2nodes.com] ss-KR-1126..."
+    type: "ss"
+    server: "115.161.136.145"
+    port: 10099
+    cipher: "chacha20-ietf-poly1305"
+    password: "12242"
+    udp: true
+  - name: "韩国2|@ripaojiedian"
+    type: "vless"
+    server: "124.57.36.207"
+    port: 37020
+    udp: true
+    uuid: "d9863405-25e6-4359-8fe4-2d7856c3fb1c"
+    tls: true
+    servername: "firefly-free-nodes.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/flow="
+      headers:
+        Host: "firefly-free-nodes.pages.dev"
   - name: "韩国|@ripaojiedian"
     type: "vless"
-    server: "107.149.126.51"
-    port: 443
+    server: "152.67.211.114"
+    port: 58337
     udp: true
-    uuid: "e13ff430-227d-4a6b-b890-20a0851699b9"
+    uuid: "92ab1244-9730-48d4-a899-2eb0619bd04f"
     tls: true
-    servername: "www.17173.com"
-  - name: "🇰🇷KR-138.2.115.240-3144"
+    servername: "firefly-free-nodes-91k.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/flow="
+      headers:
+        Host: "firefly-free-nodes-91k.pages.dev"
+  - name: "🇰🇷KR-104.37.215.102-1207"
+    type: "vmess"
+    server: "104.37.215.102"
+    port: 443
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: 64
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "www.31733109.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/path/191019072927"
+      headers:
+        Host: "www.31733109.xyz"
+  - name: "🇰🇷KR-104.37.215.83-1233"
+    type: "vmess"
+    server: "104.37.215.83"
+    port: 30000
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: 64
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "www.19289243.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/path/191019072927"
+      headers:
+        Host: "www.19289243.xyz"
+  - name: "🇰🇷KR-138.2.115.240-2967"
     type: "trojan"
     server: "138.2.115.240"
     port: 443
@@ -36,7 +110,7 @@ proxies:
     password: "3a2c0c6c-9ee5-c05f-c951-fcd73831983e"
     tls: true
     servername: "138.2.115.240"
-  - name: "🇰🇷KR-144.24.72.126-3360"
+  - name: "🇰🇷KR-144.24.72.126-3183"
     type: "trojan"
     server: "144.24.72.126"
     port: 443
@@ -44,12 +118,28 @@ proxies:
     password: "7118b5f4-0ea4-4c11-be7f-11471cb91e4a"
     tls: true
     servername: "144.24.72.126"
-  - name: "韩国2|@ripaojiedian"
+  - name: "🇰🇷KR-3.34.6.217-4242"
+    type: "trojan"
+    server: "3.34.6.217"
+    port: 443
+    udp: true
+    password: "xxoo"
+    tls: true
+    servername: "3.34.6.217"
+  - name: "🇰🇷KR-158.247.253.243-5338"
+    type: "trojan"
+    server: "158.247.253.243"
+    port: 443
+    udp: true
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    servername: "158.247.253.243"
+  - name: "韩国|@ripaojiedian"
     type: "vless"
     server: "107.149.126.51"
     port: 443
     udp: true
-    uuid: "cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5"
+    uuid: "e13ff430-227d-4a6b-b890-20a0851699b9"
     tls: true
     servername: "www.17173.com"
   - name: "KR 🇰🇷 | @Raydikalx | 26D86F"
@@ -64,9 +154,9 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-  - name: "KR 🇰🇷 | @Raydikalx | 93C4EA"
+  - name: "KR 🇰🇷 | @Raydikalx | 386335"
     type: "vmess"
-    server: "141.164.54.56"
+    server: "158.247.233.85"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -84,16 +174,6 @@ proxies:
     udp: true
     tls: true
     servername: "158.247.218.240"
-  - name: "KR 🇰🇷 | @Raydikalx | 3EE2F0"
-    type: "vmess"
-    server: "141.164.34.105"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "141.164.34.105"
   - name: "KR 🇰🇷 | @Raydikalx | 77F675"
     type: "vmess"
     server: "141.164.37.134"
@@ -104,35 +184,7 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "KR 🇰🇷 | @Raydikalx | 7E8798"
-    type: "vmess"
-    server: "129.154.61.196"
-    port: 800
-    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "KR 🇰🇷 | @Raydikalx | 232D4A"
-    type: "vmess"
-    server: "158.247.225.206"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "KR 🇰🇷 | @Raydikalx | 6C9E0A"
-    type: "vmess"
-    server: "141.164.34.105"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "KR 🇰🇷 | @Raydikalx | 8D5E00"
+  - name: "KR 🇰🇷 | @Raydikalx | DCBEC5"
     type: "vmess"
     server: "140.238.2.81"
     port: 39892
@@ -144,10 +196,9 @@ proxies:
     ws-opts:
       path: "/2f05e358-0758-45ef-98c0-23e975ad2c46-vm"
       headers:
-        Host: "www.bing.com"
-  - name: "KR 🇰🇷 | @Raydikalx | 4F4E2B"
+  - name: "KR 🇰🇷 | @Raydikalx | F247B4"
     type: "vmess"
-    server: "64.176.226.66"
+    server: "158.247.218.240"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -155,16 +206,14 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "KR 🇰🇷 | @Raydikalx | 5C22AD"
+  - name: "KR 🇰🇷 | @Raydikalx | 168118"
     type: "vmess"
-    server: "141.164.54.56"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "217.142.138.61"
+    port: 80
+    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
     alterId: 0
     cipher: "auto"
     udp: true
-    tls: true
-    servername: "xmfhlpy.com"
   - name: "🇰🇷"
     type: "vless"
     server: "47.80.60.254"
@@ -189,23 +238,26 @@ proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
+      - "韩国2|@ripaojiedian"
       - "韩国|@ripaojiedian"
       - "🇰🇷[www.v2nodes.com] vless-KR-1..."
-      - "韩国|@ripaojiedian"
-      - "🇰🇷KR-138.2.115.240-3144"
-      - "🇰🇷KR-144.24.72.126-3360"
+      - "🇰🇷[www.v2nodes.com] ss-KR-1126..."
       - "韩国2|@ripaojiedian"
+      - "韩国|@ripaojiedian"
+      - "🇰🇷KR-104.37.215.102-1207"
+      - "🇰🇷KR-104.37.215.83-1233"
+      - "🇰🇷KR-138.2.115.240-2967"
+      - "🇰🇷KR-144.24.72.126-3183"
+      - "🇰🇷KR-3.34.6.217-4242"
+      - "🇰🇷KR-158.247.253.243-5338"
+      - "韩国|@ripaojiedian"
       - "KR 🇰🇷 | @Raydikalx | 26D86F"
-      - "KR 🇰🇷 | @Raydikalx | 93C4EA"
+      - "KR 🇰🇷 | @Raydikalx | 386335"
       - "KR 🇰🇷 | @Raydikalx | 4D6AD3"
-      - "KR 🇰🇷 | @Raydikalx | 3EE2F0"
       - "KR 🇰🇷 | @Raydikalx | 77F675"
-      - "KR 🇰🇷 | @Raydikalx | 7E8798"
-      - "KR 🇰🇷 | @Raydikalx | 232D4A"
-      - "KR 🇰🇷 | @Raydikalx | 6C9E0A"
-      - "KR 🇰🇷 | @Raydikalx | 8D5E00"
-      - "KR 🇰🇷 | @Raydikalx | 4F4E2B"
-      - "KR 🇰🇷 | @Raydikalx | 5C22AD"
+      - "KR 🇰🇷 | @Raydikalx | DCBEC5"
+      - "KR 🇰🇷 | @Raydikalx | F247B4"
+      - "KR 🇰🇷 | @Raydikalx | 168118"
       - "🇰🇷"
       - "🇰🇷"
 rules:

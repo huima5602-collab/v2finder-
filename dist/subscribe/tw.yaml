@@ -3,43 +3,20 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "台湾|@ripaojiedian"
-    type: "vless"
-    server: "104.192.82.52"
-    port: 443
-    udp: true
-    uuid: "f7a7f0a5-b321-4572-9e76-12d733d294fc"
-    network: "tcp"
-  - name: "台湾|@ripaojiedian"
-    type: "vless"
-    server: "104.192.82.52"
-    port: 443
-    udp: true
-    uuid: "f7a7f0a5-b321-4572-9e76-12d733d294fc"
-    tls: true
-    servername: "www.apple.com"
-  - name: "🇹🇼TW-136.176.200.9-0333"
-    type: "ss"
-    server: "136.176.200.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇹🇼TW-136.176.200.18-0352"
+  - name: "🇹🇼TW-136.176.200.18-0306"
     type: "ss"
     server: "136.176.200.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇹🇼 🇨🇳 台湾 | TWN #1"
-    type: "vless"
-    server: "35.236.181.93"
-    port: 443
+  - name: "🇹🇼TW-136.176.200.9-0301"
+    type: "ss"
+    server: "136.176.200.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    uuid: "e3c64d9b-ae65-4c95-b262-0821b77d0b69"
-    tls: true
-    servername: "www.apple.com"
   - name: "TW 🇹🇼 | @Raydikalx | 6CC85C"
     type: "vmess"
     server: "136.176.200.8"
@@ -50,37 +27,23 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "TW 🇹🇼 | @Raydikalx | 595414"
+  - name: "TW 🇹🇼 | @Raydikalx | 65A0D4"
     type: "vmess"
-    server: "136.176.200.17"
-    port: 1270
+    server: "136.176.200.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "TW 🇹🇼 | @Raydikalx | C877CB"
-    type: "vmess"
-    server: "136.176.200.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "136.176.200.8"
+    servername: "136.176.200.15"
 proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "台湾|@ripaojiedian"
-      - "台湾|@ripaojiedian"
-      - "🇹🇼TW-136.176.200.9-0333"
-      - "🇹🇼TW-136.176.200.18-0352"
-      - "🇹🇼 🇨🇳 台湾 | TWN #1"
+      - "🇹🇼TW-136.176.200.18-0306"
+      - "🇹🇼TW-136.176.200.9-0301"
       - "TW 🇹🇼 | @Raydikalx | 6CC85C"
-      - "TW 🇹🇼 | @Raydikalx | 595414"
-      - "TW 🇹🇼 | @Raydikalx | C877CB"
+      - "TW 🇹🇼 | @Raydikalx | 65A0D4"
 rules:
   - "MATCH,Proxy Select"
