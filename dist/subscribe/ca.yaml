@@ -3,24 +3,20 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇨🇦CA_6_@Surfboardv2ray"
-    type: "vmess"
-    server: "23.162.200.198"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇨🇦 @freedom_iran_npv (21)"
+    type: "ss"
+    server: "169.197.142.84"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦 @V2HUBIR | کانفیگ روزانه"
-    type: "vmess"
-    server: "178.93.212.206"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇨🇦Canada+->+🇨🇦Canada+⚡@DeamNet_Proxy"
+    type: "vless"
+    server: "209.200.246.148"
+    port: 443
     udp: true
-    tls: true
-    servername: "178.93.212.206"
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    network: "raw"
   - name: "🇨🇦 @V2HUBIR | کانفیگ روزانه"
     type: "vmess"
     server: "134.195.196.211"
@@ -29,14 +25,21 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦[www.v2nodes.com] vless-CA-1..."
-    type: "vless"
-    server: "178.93.212.106"
-    port: 52014
+  - name: "🇨🇦 @V2HUBIR | کانفیگ روزانه"
+    type: "vmess"
+    server: "188.114.96.2"
+    port: 443
+    uuid: "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
-    servername: "cloudflare.com"
+    servername: "www.windowsmsidownloads.com"
+    network: "ws"
+    ws-opts:
+      path: "/truth"
+      headers:
+        Host: "www.windowsmsidownloads.com"
   - name: "🇨🇦[www.v2nodes.com] ss-CA-1626..."
     type: "ss"
     server: "178.93.212.18"
@@ -93,6 +96,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1559..."
+    type: "ss"
+    server: "51.79.85.185"
+    port: 8118
+    cipher: "aes-256-gcm"
+    password: "cdBIDV42DCwnfIN"
+    udp: true
   - name: "🇨🇦[www.v2nodes.com] ss-CA-1538..."
     type: "ss"
     server: "51.222.12.127"
@@ -100,203 +110,203 @@ proxies:
     cipher: "aes-256-gcm"
     password: "zDNVedRFPQexG9v"
     udp: true
-  - name: "🇨🇦CA-178.93.212.117-0215"
-    type: "ss"
-    server: "178.93.212.117"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.153-0187"
-    type: "ss"
-    server: "178.93.212.153"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.216-0171"
-    type: "ss"
-    server: "178.93.212.216"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.225-0178"
-    type: "ss"
-    server: "178.93.212.225"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.108-0201"
-    type: "ss"
-    server: "178.93.212.108"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.234-0173"
-    type: "ss"
-    server: "178.93.212.234"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.18-0218"
-    type: "ss"
-    server: "178.93.212.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.27-0200"
-    type: "ss"
-    server: "178.93.212.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.126-0193"
-    type: "ss"
-    server: "178.93.212.126"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.135-0181"
-    type: "ss"
-    server: "178.93.212.135"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.162-0191"
-    type: "ss"
-    server: "178.93.212.162"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.171-0361"
-    type: "ss"
-    server: "178.93.212.171"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.63-0221"
-    type: "ss"
-    server: "178.93.212.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.198-0206"
-    type: "ss"
-    server: "178.93.212.198"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.45-5714"
-    type: "ss"
-    server: "178.93.212.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.99-0202"
-    type: "ss"
-    server: "178.93.212.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.180-0270"
-    type: "ss"
-    server: "178.93.212.180"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.81-0186"
-    type: "ss"
-    server: "178.93.212.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.144-0179"
-    type: "ss"
-    server: "178.93.212.144"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-158.173.16.9-0210"
-    type: "ss"
-    server: "158.173.16.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦CA-178.93.212.189-0184"
+  - name: "🇨🇦CA-178.93.212.189-0206"
     type: "ss"
     server: "178.93.212.189"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦CA-178.93.212.90-0197"
+  - name: "🇨🇦CA-178.93.212.153-0162"
     type: "ss"
-    server: "178.93.212.90"
+    server: "178.93.212.153"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦CA-178.93.212.207-5717"
+  - name: "🇨🇦CA-178.93.212.225-0165"
+    type: "ss"
+    server: "178.93.212.225"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.162-0176"
+    type: "ss"
+    server: "178.93.212.162"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.144-0199"
+    type: "ss"
+    server: "178.93.212.144"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.171-0177"
+    type: "ss"
+    server: "178.93.212.171"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.234-0167"
+    type: "ss"
+    server: "178.93.212.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.117-0161"
+    type: "ss"
+    server: "178.93.212.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.27-0169"
+    type: "ss"
+    server: "178.93.212.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.216-0163"
+    type: "ss"
+    server: "178.93.212.216"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.108-0166"
+    type: "ss"
+    server: "178.93.212.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.126-0170"
+    type: "ss"
+    server: "178.93.212.126"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.198-0179"
+    type: "ss"
+    server: "178.93.212.198"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.207-0208"
     type: "ss"
     server: "178.93.212.207"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦CA-178.93.212.36-0192"
+  - name: "🇨🇦CA-178.93.212.45-0180"
     type: "ss"
-    server: "178.93.212.36"
+    server: "178.93.212.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦CA-137.184.174.93-5821"
+  - name: "🇨🇦CA-178.93.212.99-0181"
     type: "ss"
-    server: "137.184.174.93"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
+    server: "178.93.212.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦CA-178.93.212.72-0509"
+  - name: "🇨🇦CA-178.93.212.72-0492"
     type: "ss"
     server: "178.93.212.72"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦CA-51.222.12.127-0511"
+  - name: "🇨🇦CA-178.93.212.135-0174"
     type: "ss"
-    server: "51.222.12.127"
-    port: 445
+    server: "178.93.212.135"
+    port: 19999
     cipher: "aes-256-gcm"
-    password: "zDNVedRFPQexG9v"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦CA-51.79.85.185-0510"
+  - name: "🇨🇦CA-178.93.212.81-0197"
+    type: "ss"
+    server: "178.93.212.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.36-0211"
+    type: "ss"
+    server: "178.93.212.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-137.184.174.93-0319"
+    type: "ss"
+    server: "137.184.174.93"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇨🇦CA-178.93.212.90-0207"
+    type: "ss"
+    server: "178.93.212.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.18-0168"
+    type: "ss"
+    server: "178.93.212.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.180-0196"
+    type: "ss"
+    server: "178.93.212.180"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-178.93.212.63-0178"
+    type: "ss"
+    server: "178.93.212.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-158.173.16.9-0203"
+    type: "ss"
+    server: "158.173.16.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦CA-51.79.85.185-0493"
     type: "ss"
     server: "51.79.85.185"
     port: 8118
     cipher: "aes-256-gcm"
     password: "cdBIDV42DCwnfIN"
     udp: true
-  - name: "🇨🇦CA-51.79.102.253-0896"
+  - name: "🇨🇦CA-51.222.12.127-0494"
+    type: "ss"
+    server: "51.222.12.127"
+    port: 445
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
+    udp: true
+  - name: "🇨🇦CA-51.79.102.253-0957"
     type: "vmess"
     server: "51.79.102.253"
     port: 80
@@ -309,7 +319,7 @@ proxies:
       path: "/IOebhLMhl1CTbFHbL95myfRX2"
       headers:
         Host: "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-  - name: "🇨🇦CA-148.113.153.113-1167"
+  - name: "🇨🇦CA-148.113.153.113-1176"
     type: "vmess"
     server: "148.113.153.113"
     port: 443
@@ -324,7 +334,7 @@ proxies:
       path: "linkvws"
       headers:
         Host: "serkat.org"
-  - name: "🇨🇦CA-15.235.85.147-1171"
+  - name: "🇨🇦CA-15.235.85.147-1180"
     type: "vmess"
     server: "15.235.85.147"
     port: 443
@@ -339,7 +349,7 @@ proxies:
       path: "linkvws"
       headers:
         Host: "pelang.org"
-  - name: "🇨🇦CA-148.113.141.99-1706"
+  - name: "🇨🇦CA-148.113.141.99-1713"
     type: "trojan"
     server: "148.113.141.99"
     port: 443
@@ -347,7 +357,7 @@ proxies:
     password: "HdsUZmsHQW"
     tls: true
     servername: "148.113.141.99"
-  - name: "🇨🇦CA-149.56.141.11-3485"
+  - name: "🇨🇦CA-149.56.141.11-3504"
     type: "trojan"
     server: "149.56.141.11"
     port: 443
@@ -355,7 +365,7 @@ proxies:
     password: "8b6daf15-8342-482d-b894-1239fd98ce7f"
     tls: true
     servername: "149.56.141.11"
-  - name: "🇨🇦CA-149.56.141.11-4197"
+  - name: "🇨🇦CA-149.56.141.11-4216"
     type: "trojan"
     server: "149.56.141.11"
     port: 443
@@ -363,7 +373,7 @@ proxies:
     password: "8b6daf15-8342-482d-b894-1239fd98ce7f"
     tls: true
     servername: "149.56.141.11"
-  - name: "🇨🇦CA-137.184.164.233-7628"
+  - name: "🇨🇦CA-137.184.164.233-7612"
     type: "vmess"
     server: "137.184.164.233"
     port: 80
@@ -375,95 +385,60 @@ proxies:
     ws-opts:
       path: "/vmess"
       headers:
-  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625..."
+  - name: "🇨🇦[www.v2nodes.com] vless-CA-1..."
+    type: "vless"
+    server: "178.93.212.106"
+    port: 52014
+    udp: true
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    servername: "cloudflare.com"
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #1"
     type: "ss"
     server: "178.93.212.198"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #1"
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #2"
     type: "ss"
     server: "178.93.212.117"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #2"
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #3"
     type: "ss"
     server: "178.93.212.153"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #3"
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #4"
     type: "ss"
     server: "178.93.212.72"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦[www.v2nodes.com] ss-CA-1559..."
-    type: "ss"
-    server: "51.79.85.185"
-    port: 8118
-    cipher: "aes-256-gcm"
-    password: "cdBIDV42DCwnfIN"
-    udp: true
-  - name: "v2go | 🇨🇦 CA | VLESS | 23"
-    type: "vless"
-    server: "72.57.78.170"
+  - name: "CA 🇨🇦 | @Raydikalx | 0426CC"
+    type: "vmess"
+    server: "172.67.156.116"
     port: 443
-    udp: true
-    uuid: "30371d35-af2a-4ed4-a7c7-d45a03a37a4d"
-    network: "xhttp"
-  - name: "v2go | 🇨🇦 CA | VLESS | 221"
-    type: "vless"
-    server: "130.12.242.106"
-    port: 443
-    udp: true
-    uuid: "bc058e69-0444-4c7b-98da-bd67f0b143da"
-    network: "tcp"
-  - name: "v2go | 🇨🇦 CA | SS | 245"
-    type: "ss"
-    server: "51.79.49.116"
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-    udp: true
-  - name: "CA 🇨🇦 | @Raydikalx | BB1D16"
-    type: "vmess"
-    server: "178.93.212.116"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 02D161"
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | 25F5DE"
     type: "vmess"
-    server: "178.93.212.123"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.123"
-  - name: "CA 🇨🇦 | @Raydikalx | 482644"
-    type: "vmess"
-    server: "178.93.212.197"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 50E5DC"
-    type: "vmess"
-    server: "178.93.212.87"
+    server: "178.93.212.132"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -471,10 +446,401 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | E9DA75"
+  - name: "CA 🇨🇦 | @Raydikalx | 8B8136"
+    type: "vmess"
+    server: "104.17.0.1"
+    port: 80
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/ws?ed=2048"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | BBEBD0"
+    type: "vmess"
+    server: "178.93.212.98"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 30C528"
     type: "vmess"
     server: "178.93.212.35"
     port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 0EC88D"
+    type: "vmess"
+    server: "178.93.212.231"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | FDAA57"
+    type: "vmess"
+    server: "104.17.204.19"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | 197ECD"
+    type: "vmess"
+    server: "178.93.212.134"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.134"
+  - name: "CA 🇨🇦 | @Raydikalx | 619116"
+    type: "vmess"
+    server: "104.18.37.116"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | 924ABF"
+    type: "vmess"
+    server: "104.24.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | A6A880"
+    type: "vmess"
+    server: "104.17.142.122"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | F965E4"
+    type: "vmess"
+    server: "188.114.96.1"
+    port: 443
+    uuid: "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "www.windowsmsidownloads.com"
+    network: "ws"
+    ws-opts:
+      path: "/truth"
+      headers:
+        Host: "www.windowsmsidownloads.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 6A92FC"
+    type: "vmess"
+    server: "188.114.96.19"
+    port: 80
+    uuid: "af4be52a-aab3-4db1-a6bb-c23700dcb9c2"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560"
+      headers:
+        Host: "https.http.www.net.com.ramseyv2.ir."
+  - name: "CA 🇨🇦 | @Raydikalx | 713BDB"
+    type: "vmess"
+    server: "188.114.97.6"
+    port: 443
+    uuid: "e70a5b70-f63c-4450-af8b-94990cdf80c0"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "www.gptcloudai.com"
+    network: "ws"
+    ws-opts:
+      path: "/truth"
+      headers:
+        Host: "www.gptcloudai.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 90BAC1"
+    type: "vmess"
+    server: "178.93.212.159"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 4FE55F"
+    type: "vmess"
+    server: "178.93.212.195"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | CA0C28"
+    type: "vmess"
+    server: "172.67.167.78"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | 0C8E98"
+    type: "vmess"
+    server: "172.66.203.67"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | 157557"
+    type: "vmess"
+    server: "172.67.190.164"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: "ws"
+    ws-opts:
+      path: "/hls/cctv5phd.m3u8"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | F88A0D"
+    type: "vmess"
+    server: "178.93.212.71"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.71"
+  - name: "CA 🇨🇦 | @Raydikalx | 7E72D0"
+    type: "vmess"
+    server: "104.19.190.154"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | E20903"
+    type: "vmess"
+    server: "104.18.42.163"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: "ws"
+    ws-opts:
+      path: "/hls/cctv5phd.m3u8"
+      headers:
+        Host: "guanwang.awsno.com"
+  - name: "CA 🇨🇦 | @Raydikalx | C65989"
+    type: "vmess"
+    server: "178.93.212.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 61309C"
+    type: "vmess"
+    server: "178.93.212.177"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.177"
+  - name: "CA 🇨🇦 | @Raydikalx | B42005"
+    type: "vmess"
+    server: "178.93.212.195"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.195"
+  - name: "CA 🇨🇦 | @Raydikalx | 04A84E"
+    type: "vmess"
+    server: "104.19.250.20"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | 557A3F"
+    type: "vmess"
+    server: "178.93.212.215"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 3145C6"
+    type: "vmess"
+    server: "178.93.212.233"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.233"
+  - name: "CA 🇨🇦 | @Raydikalx | C972B5"
+    type: "vmess"
+    server: "104.17.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | 7B3D71"
+    type: "vmess"
+    server: "178.93.212.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 6F7505"
+    type: "vmess"
+    server: "178.93.212.161"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | B8884C"
+    type: "vmess"
+    server: "178.93.212.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.80"
+  - name: "CA 🇨🇦 | @Raydikalx | 08463F"
+    type: "vmess"
+    server: "104.18.0.181"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | F00FD8"
+    type: "vmess"
+    server: "178.93.212.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 1C6E94"
+    type: "vmess"
+    server: "178.93.212.213"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -496,239 +862,24 @@ proxies:
       path: "/lMnsZUN4/"
       headers:
         Host: "v2ray1.dozapp.xyz"
-  - name: "CA 🇨🇦 | @Raydikalx | EAA472"
+  - name: "CA 🇨🇦 | @Raydikalx | 1871C2"
     type: "vmess"
-    server: "178.93.212.141"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.141"
-  - name: "CA 🇨🇦 | @Raydikalx | 168CD7"
-    type: "vmess"
-    server: "188.114.96.3"
-    port: 8443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "v2ray1.dozapp.xyz"
-    network: "ws"
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "CA 🇨🇦 | @Raydikalx | 594728"
-    type: "vmess"
-    server: "178.93.212.152"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 3145C6"
-    type: "vmess"
-    server: "178.93.212.233"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.233"
-  - name: "CA 🇨🇦 | @Raydikalx | F88A0D"
-    type: "vmess"
-    server: "178.93.212.71"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.71"
-  - name: "CA 🇨🇦 | @Raydikalx | 08C82B"
-    type: "vmess"
-    server: "178.93.212.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 197ECD"
-    type: "vmess"
-    server: "178.93.212.134"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.134"
-  - name: "CA 🇨🇦 | @Raydikalx | 6D09E9"
-    type: "vmess"
-    server: "178.93.212.78"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "FI 🇫🇮 | @Raydikalx | 0230CA"
-    type: "vmess"
-    server: "107.149.35.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "107.149.35.17"
-  - name: "CA 🇨🇦 | @Raydikalx | F6B9F9"
-    type: "vmess"
-    server: "178.93.212.150"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | DFE68B"
-    type: "vmess"
-    server: "178.93.212.114"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.114"
-  - name: "CA 🇨🇦 | @Raydikalx | 7FA9DD"
-    type: "vmess"
-    server: "178.93.212.107"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | E79778"
-    type: "vmess"
-    server: "178.93.212.213"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.213"
-  - name: "CA 🇨🇦 | @Raydikalx | 5C4F59"
-    type: "vmess"
-    server: "178.93.212.179"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 189963"
-    type: "vmess"
-    server: "188.114.96.1"
+    server: "104.17.215.148"
     port: 443
-    uuid: "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
+    uuid: "e6b39bae-ee37-4565-b8af-8bb35189013b"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "www.windowsmsidownloads.com"
+    servername: "raising-brunette-pointing-orbit.trycloudflare.com"
     network: "ws"
     ws-opts:
-      path: "/truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
+      path: "/e6b39bae-ee37-4565-b8af-8bb35189013b-vmess"
       headers:
-        Host: "www.windowsmsidownloads.com"
-  - name: "CA 🇨🇦 | @Raydikalx | C54722"
+        Host: "raising-brunette-pointing-orbit.trycloudflare.com"
+  - name: "CA 🇨🇦 | @Raydikalx | C40393"
     type: "vmess"
-    server: "178.93.212.150"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.150"
-  - name: "CA 🇨🇦 | @Raydikalx | 5982F8"
-    type: "vmess"
-    server: "188.114.96.2"
-    port: 443
-    uuid: "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "www.windowsmsidownloads.com"
-    network: "ws"
-    ws-opts:
-      path: "/truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
-      headers:
-        Host: "www.windowsmsidownloads.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 400B03"
-    type: "vmess"
-    server: "178.93.212.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.62"
-  - name: "SE 🇸🇪 | @Raydikalx | CA2BCF"
-    type: "vmess"
-    server: "151.247.88.53"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "151.247.88.53"
-  - name: "🇨🇦 Canada"
-    type: "vmess"
-    server: "15.235.83.228"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "lammaland.org"
-    network: "ws"
-    ws-opts:
-      path: "linkvws"
-      headers:
-        Host: "lammaland.org"
-  - name: "CA 🇨🇦 | @Raydikalx | EAEBF4"
-    type: "vmess"
-    server: "178.93.212.78"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.78"
-  - name: "CA 🇨🇦 | @Raydikalx | 00AE10"
-    type: "vmess"
-    server: "178.93.212.24"
+    server: "178.93.212.177"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -736,16 +887,21 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 82D4EF"
+  - name: "CA 🇨🇦 | @Raydikalx | 0BDCA2"
     type: "vmess"
-    server: "178.93.212.116"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "104.18.33.45"
+    port: 443
+    uuid: "e6b39bae-ee37-4565-b8af-8bb35189013b"
     alterId: 0
-    cipher: "auto"
+    cipher: "aes-128-gcm"
     udp: true
     tls: true
-    servername: "178.93.212.116"
+    servername: "raising-brunette-pointing-orbit.trycloudflare.com"
+    network: "ws"
+    ws-opts:
+      path: "/e6b39bae-ee37-4565-b8af-8bb35189013b-vmess"
+      headers:
+        Host: "raising-brunette-pointing-orbit.trycloudflare.com"
   - name: "CA 🇨🇦 | @Raydikalx | D4B915"
     type: "vmess"
     server: "188.114.96.2"
@@ -761,39 +917,9 @@ proxies:
       path: "/truth"
       headers:
         Host: "www.windowsmsidownloads.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 0527F6"
+  - name: "CA 🇨🇦 | @Raydikalx | 3D913F"
     type: "vmess"
-    server: "178.93.212.197"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 0BC9DF"
-    type: "vmess"
-    server: "178.93.212.107"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.107"
-  - name: "CA 🇨🇦 | @Raydikalx | 30C528"
-    type: "vmess"
-    server: "178.93.212.35"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | C65989"
-    type: "vmess"
-    server: "178.93.212.51"
+    server: "178.93.212.69"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -801,32 +927,62 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | B4D366"
+  - name: "CA 🇨🇦 | @Raydikalx | 4AD635"
     type: "vmess"
-    server: "178.93.212.105"
-    port: 11371
+    server: "15.235.83.228"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "lammaland.org"
+    network: "ws"
+    ws-opts:
+      path: "linkvws"
+      headers:
+        Host: "lammaland.org"
+  - name: "CA 🇨🇦 | @Raydikalx | E6D6C2"
+    type: "vmess"
+    server: "104.25.174.226"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | 042562"
+    type: "vmess"
+    server: "178.93.212.206"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "178.93.212.105"
-  - name: "CA 🇨🇦 | @Raydikalx | 6A92FC"
+    servername: "178.93.212.206"
+  - name: "CA 🇨🇦 | @Raydikalx | F65B9D"
     type: "vmess"
-    server: "188.114.96.19"
+    server: "104.17.147.222"
     port: 80
-    uuid: "af4be52a-aab3-4db1-a6bb-c23700dcb9c2"
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
     alterId: 0
     cipher: "auto"
     udp: true
     network: "ws"
     ws-opts:
-      path: "/d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560"
+      path: "/ws"
       headers:
-        Host: "https.http.www.net.com.ramseyv2.ir."
-  - name: "CA 🇨🇦 | @Raydikalx | B22BC6"
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | D3F0F3"
     type: "vmess"
-    server: "178.93.212.233"
+    server: "178.93.212.143"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -834,29 +990,24 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | AB0C75"
+  - name: "CA 🇨🇦 | @Raydikalx | F60DB5"
     type: "vmess"
-    server: "178.93.212.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "172.64.155.209"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "178.93.212.6"
-  - name: "CA 🇨🇦 | @Raydikalx | 4E3B1B"
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | F6B9F9"
     type: "vmess"
-    server: "178.93.212.89"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.89"
-  - name: "CA 🇨🇦 | @Raydikalx | 1C6E94"
-    type: "vmess"
-    server: "178.93.212.213"
+    server: "178.93.212.150"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -864,46 +1015,31 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "LU 🇱🇺 | @Raydikalx | B714CA"
+  - name: "CA 🇨🇦 | @Raydikalx | 2C3657"
     type: "vmess"
-    server: "158.173.198.6"
+    server: "178.93.212.60"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "158.173.198.6"
-  - name: "CA 🇨🇦 | @Raydikalx | BC6A49"
+    servername: "178.93.212.60"
+  - name: "CA 🇨🇦 | @Raydikalx | 6B24DD"
     type: "vmess"
-    server: "178.93.212.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "104.17.135.117"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "178.93.212.42"
-  - name: "CA 🇨🇦 | @Raydikalx | 4179ED"
-    type: "vmess"
-    server: "178.93.212.96"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.96"
-  - name: "CA 🇨🇦 | @Raydikalx | 61309C"
-    type: "vmess"
-    server: "178.93.212.177"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.177"
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
   - name: "CA 🇨🇦 | @Raydikalx | 3FA4E2"
     type: "vmess"
     server: "178.93.212.6"
@@ -924,97 +1060,74 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 7B3D71"
+  - name: "CA 🇨🇦 | @Raydikalx | 20FAC2"
     type: "vmess"
-    server: "178.93.212.15"
+    server: "178.93.212.168"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 6F7505"
+    servername: "178.93.212.168"
+  - name: "CA 🇨🇦 | @Raydikalx | 8F7F3B"
     type: "vmess"
-    server: "178.93.212.161"
+    server: "178.93.212.98"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 9FB60E"
+    servername: "178.93.212.98"
+  - name: "CA 🇨🇦 | @Raydikalx | 5982F8"
     type: "vmess"
-    server: "178.93.212.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "178.93.212.24"
-  - name: "CA 🇨🇦 | @Raydikalx | 3E46DE"
-    type: "vmess"
-    server: "66.154.101.91"
-    port: 2083
-    uuid: "e0b310f1-df35-4b2a-8953-0e49e661ecb8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "CA 🇨🇦 | @Raydikalx | 713BDB"
-    type: "vmess"
-    server: "188.114.97.6"
+    server: "188.114.96.2"
     port: 443
-    uuid: "e70a5b70-f63c-4450-af8b-94990cdf80c0"
+    uuid: "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "www.gptcloudai.com"
+    servername: "www.windowsmsidownloads.com"
     network: "ws"
     ws-opts:
-      path: "/truth"
+      path: "/truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
       headers:
-        Host: "www.gptcloudai.com"
-  - name: "BE 🇧🇪 | @Raydikalx | 7850CA"
+        Host: "www.windowsmsidownloads.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 82D4EF"
     type: "vmess"
-    server: "82.152.192.167"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | EC5145"
-    type: "vmess"
-    server: "178.93.212.8"
+    server: "178.93.212.116"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "178.93.212.8"
-  - name: "CA 🇨🇦 | @Raydikalx | D11C31"
+    servername: "178.93.212.116"
+  - name: "CA 🇨🇦 | @Raydikalx | 9051DE"
     type: "vmess"
-    server: "188.114.97.1"
-    port: 443
-    uuid: "ba1116e2-8c2f-4e3d-8e50-c954360cf970"
+    server: "178.93.212.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "www.windowssearchtools.com"
-    network: "ws"
-    ws-opts:
-      path: "/truth"
-      headers:
-        Host: "www.windowssearchtools.com"
-  - name: "CA 🇨🇦 | @Raydikalx | 25F5DE"
+    servername: "178.93.212.69"
+  - name: "LU 🇱🇺 | @Raydikalx | B714CA"
     type: "vmess"
-    server: "178.93.212.132"
+    server: "158.173.198.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "158.173.198.6"
+  - name: "CA 🇨🇦 | @Raydikalx | 6D09E9"
+    type: "vmess"
+    server: "178.93.212.78"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -1022,9 +1135,19 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "CA 🇨🇦 | @Raydikalx | DAFEE1"
+  - name: "CA 🇨🇦 | @Raydikalx | 50E5DC"
     type: "vmess"
-    server: "188.114.97.3"
+    server: "178.93.212.87"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | D39A6C"
+    type: "vmess"
+    server: "172.66.0.1"
     port: 8443
     uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
     alterId: 0
@@ -1037,6 +1160,229 @@ proxies:
       path: "/lMnsZUN4/"
       headers:
         Host: "v2ray1.dozapp.xyz"
+  - name: "BE 🇧🇪 | @Raydikalx | 7850CA"
+    type: "vmess"
+    server: "82.152.192.167"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | C54722"
+    type: "vmess"
+    server: "178.93.212.150"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.150"
+  - name: "CA 🇨🇦 | @Raydikalx | 408106"
+    type: "vmess"
+    server: "172.64.145.93"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: "ws"
+    ws-opts:
+      path: "/hls/cctv5phd.m3u8"
+      headers:
+        Host: "guanwang.awsno.com"
+  - name: "CA 🇨🇦 | @Raydikalx | A2407D"
+    type: "vmess"
+    server: "172.64.80.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | E79778"
+    type: "vmess"
+    server: "178.93.212.213"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.213"
+  - name: "CA 🇨🇦 | @Raydikalx | 05C918"
+    type: "vmess"
+    server: "178.93.212.206"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 553958"
+    type: "vmess"
+    server: "104.17.0.1"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | E5ABBA"
+    type: "vmess"
+    server: "172.67.161.144"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | B0999D"
+    type: "vmess"
+    server: "178.93.212.188"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | EAA472"
+    type: "vmess"
+    server: "178.93.212.141"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.141"
+  - name: "CA 🇨🇦 | @Raydikalx | 0A1F72"
+    type: "vmess"
+    server: "178.93.212.71"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 4179ED"
+    type: "vmess"
+    server: "178.93.212.96"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.96"
+  - name: "CA 🇨🇦 | @Raydikalx | 19FFC9"
+    type: "vmess"
+    server: "104.17.136.198"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | 3E40BC"
+    type: "vmess"
+    server: "162.159.140.245"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+  - name: "🇨🇦 Canada"
+    type: "vmess"
+    server: "15.235.83.228"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "lammaland.org"
+    network: "ws"
+    ws-opts:
+      path: "linkvws"
+      headers:
+        Host: "lammaland.org"
+  - name: "CA 🇨🇦 | @Raydikalx | EC5145"
+    type: "vmess"
+    server: "178.93.212.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.8"
+  - name: "CA 🇨🇦 | @Raydikalx | 651F64"
+    type: "vmess"
+    server: "178.93.212.224"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 482644"
+    type: "vmess"
+    server: "178.93.212.197"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 400B03"
+    type: "vmess"
+    server: "178.93.212.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.62"
   - name: "CA 🇨🇦 | @Raydikalx | 4C2057"
     type: "vmess"
     server: "178.93.212.132"
@@ -1047,6 +1393,333 @@ proxies:
     udp: true
     tls: true
     servername: "178.93.212.132"
+  - name: "CA 🇨🇦 | @Raydikalx | EC8581"
+    type: "vmess"
+    server: "104.16.0.1"
+    port: 80
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | CEA2FA"
+    type: "vmess"
+    server: "178.93.212.170"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | BF5E50"
+    type: "vmess"
+    server: "104.17.77.77"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | 168CD7"
+    type: "vmess"
+    server: "188.114.96.3"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | 125076"
+    type: "vmess"
+    server: "178.93.212.215"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.215"
+  - name: "CA 🇨🇦 | @Raydikalx | 2DD7CE"
+    type: "vmess"
+    server: "178.93.212.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 08C82B"
+    type: "vmess"
+    server: "178.93.212.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 4BDD4D"
+    type: "vmess"
+    server: "178.93.212.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | BA3D8F"
+    type: "vmess"
+    server: "104.27.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | 4E3B1B"
+    type: "vmess"
+    server: "178.93.212.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.89"
+  - name: "CA 🇨🇦 | @Raydikalx | E24359"
+    type: "vmess"
+    server: "172.67.187.145"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | DDC038"
+    type: "vmess"
+    server: "178.93.212.222"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | C7986A"
+    type: "vmess"
+    server: "104.21.57.84"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | 5A4804"
+    type: "vmess"
+    server: "104.21.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "CA 🇨🇦 | @Raydikalx | A9BDF3"
+    type: "vmess"
+    server: "104.21.3.99"
+    port: 443
+    uuid: "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "www.windowsmsidownloads.com"
+    network: "ws"
+    ws-opts:
+      path: "/truth"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | F16FAF"
+    type: "vmess"
+    server: "178.93.212.125"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | 874860"
+    type: "vmess"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "CA 🇨🇦 | @Raydikalx | 4790AB"
+    type: "vmess"
+    server: "178.93.212.222"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.222"
+  - name: "CA 🇨🇦 | @Raydikalx | 8DE6BE"
+    type: "vmess"
+    server: "104.27.0.1"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | DA05CE"
+    type: "vmess"
+    server: "104.24.0.1"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+  - name: "CA 🇨🇦 | @Raydikalx | 09CFBA"
+    type: "vmess"
+    server: "172.67.156.116"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | 6F2029"
+    type: "vmess"
+    server: "178.93.212.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.35"
+  - name: "CA 🇨🇦 | @Raydikalx | A67137"
+    type: "vmess"
+    server: "104.17.134.117"
+    port: 443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "CA 🇨🇦 | @Raydikalx | 5C4F59"
+    type: "vmess"
+    server: "178.93.212.179"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | B7CAE3"
+    type: "vmess"
+    server: "178.93.212.123"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "CA 🇨🇦 | @Raydikalx | ADA40F"
+    type: "vmess"
+    server: "178.93.212.204"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "178.93.212.204"
+  - name: "CA 🇨🇦 | @Raydikalx | 629BDB"
+    type: "vmess"
+    server: "104.17.147.22"
+    port: 2083
+    uuid: "c9bb9389-6109-46e1-84d6-3f1e0cd27dd8"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "ws.mm22.top"
+    network: "ws"
+    ws-opts:
+      path: "/vmess"
+      headers:
+        Host: "ws.mm22.top"
   - name: "🇨🇦"
     type: "vless"
     server: "162.159.12.41"
@@ -1223,38 +1896,21 @@ proxies:
     cipher: "��x�]�����5ݿ�m�>ov�զ���"
     password: "��x�]�����5ݿ�m�>ov�զ����"
     udp: true
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vless"
-    server: "162.159.9.83"
-    port: 443
+  - name: "🇨🇦 🔥Join+Telegram:@Farah_VPN🟣"
+    type: "ss"
+    server: "51.222.155.32"
+    port: 5003
+    cipher: "aes-256-gcm"
+    password: "g5MeD6Ft3CWlJId"
     udp: true
-    uuid: "82241d60-2bdf-4de7-9a29-2d57ebc09b76"
-    tls: true
-    servername: "h18I2JaM-v6hTJQ-F-vwAI0PvGltC6On.hGhOrBAni-MC70.WoRkErS.dev"
-    network: "ws"
-    ws-opts:
-      path: "/eyJqdW5rIjoiSWVocjJHeWRvSGxYaThvIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ"
-      headers:
-        Host: "h18i2jam-v6htjq-f-vwai0pvgltc6on.hghorbani-mc70.workers.dev"
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vless"
-    server: "108.162.194.165"
-    port: 2086
+  - name: "🇨🇦 🔥Join+Telegram:@Farah_VPN🟣"
+    type: "vmess"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    uuid: "a0fe052d-6ca1-4a9c-b626-7ecf78f386cb"
-    network: "httpupgrade"
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vless"
-    server: "23.227.38.74"
-    port: 2083
-    udp: true
-    uuid: "f06b7460-1371-4dfa-a37d-be983ae74827"
-    tls: true
-    servername: "q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
   - name: "🇨🇦 🔥Join+Telegram:@Farah_VPN🟣"
     type: "vmess"
     server: "23.162.200.198"
@@ -1267,10 +1923,10 @@ proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇨🇦CA_6_@Surfboardv2ray"
+      - "🇨🇦 @freedom_iran_npv (21)"
+      - "🇨🇦Canada+->+🇨🇦Canada+⚡@DeamNet_Proxy"
       - "🇨🇦 @V2HUBIR | کانفیگ روزانه"
       - "🇨🇦 @V2HUBIR | کانفیگ روزانه"
-      - "🇨🇦[www.v2nodes.com] vless-CA-1..."
       - "🇨🇦[www.v2nodes.com] ss-CA-1626..."
       - "🇨🇦[www.v2nodes.com] ss-CA-1626... #1"
       - "🇨🇦[www.v2nodes.com] ss-CA-1625..."
@@ -1279,107 +1935,156 @@ proxy-groups:
       - "🇨🇦[www.v2nodes.com] ss-CA-1625... #3"
       - "🇨🇦[www.v2nodes.com] ss-CA-1625... #4"
       - "🇨🇦[www.v2nodes.com] ss-CA-1625... #5"
+      - "🇨🇦[www.v2nodes.com] ss-CA-1559..."
       - "🇨🇦[www.v2nodes.com] ss-CA-1538..."
-      - "🇨🇦CA-178.93.212.117-0215"
-      - "🇨🇦CA-178.93.212.153-0187"
-      - "🇨🇦CA-178.93.212.216-0171"
-      - "🇨🇦CA-178.93.212.225-0178"
-      - "🇨🇦CA-178.93.212.108-0201"
-      - "🇨🇦CA-178.93.212.234-0173"
-      - "🇨🇦CA-178.93.212.18-0218"
-      - "🇨🇦CA-178.93.212.27-0200"
-      - "🇨🇦CA-178.93.212.126-0193"
-      - "🇨🇦CA-178.93.212.135-0181"
-      - "🇨🇦CA-178.93.212.162-0191"
-      - "🇨🇦CA-178.93.212.171-0361"
-      - "🇨🇦CA-178.93.212.63-0221"
-      - "🇨🇦CA-178.93.212.198-0206"
-      - "🇨🇦CA-178.93.212.45-5714"
-      - "🇨🇦CA-178.93.212.99-0202"
-      - "🇨🇦CA-178.93.212.180-0270"
-      - "🇨🇦CA-178.93.212.81-0186"
-      - "🇨🇦CA-178.93.212.144-0179"
-      - "🇨🇦CA-158.173.16.9-0210"
-      - "🇨🇦CA-178.93.212.189-0184"
-      - "🇨🇦CA-178.93.212.90-0197"
-      - "🇨🇦CA-178.93.212.207-5717"
-      - "🇨🇦CA-178.93.212.36-0192"
-      - "🇨🇦CA-137.184.174.93-5821"
-      - "🇨🇦CA-178.93.212.72-0509"
-      - "🇨🇦CA-51.222.12.127-0511"
-      - "🇨🇦CA-51.79.85.185-0510"
-      - "🇨🇦CA-51.79.102.253-0896"
-      - "🇨🇦CA-148.113.153.113-1167"
-      - "🇨🇦CA-15.235.85.147-1171"
-      - "🇨🇦CA-148.113.141.99-1706"
-      - "🇨🇦CA-149.56.141.11-3485"
-      - "🇨🇦CA-149.56.141.11-4197"
-      - "🇨🇦CA-137.184.164.233-7628"
-      - "🇨🇦[www.v2nodes.com] ss-CA-1625..."
+      - "🇨🇦CA-178.93.212.189-0206"
+      - "🇨🇦CA-178.93.212.153-0162"
+      - "🇨🇦CA-178.93.212.225-0165"
+      - "🇨🇦CA-178.93.212.162-0176"
+      - "🇨🇦CA-178.93.212.144-0199"
+      - "🇨🇦CA-178.93.212.171-0177"
+      - "🇨🇦CA-178.93.212.234-0167"
+      - "🇨🇦CA-178.93.212.117-0161"
+      - "🇨🇦CA-178.93.212.27-0169"
+      - "🇨🇦CA-178.93.212.216-0163"
+      - "🇨🇦CA-178.93.212.108-0166"
+      - "🇨🇦CA-178.93.212.126-0170"
+      - "🇨🇦CA-178.93.212.198-0179"
+      - "🇨🇦CA-178.93.212.207-0208"
+      - "🇨🇦CA-178.93.212.45-0180"
+      - "🇨🇦CA-178.93.212.99-0181"
+      - "🇨🇦CA-178.93.212.72-0492"
+      - "🇨🇦CA-178.93.212.135-0174"
+      - "🇨🇦CA-178.93.212.81-0197"
+      - "🇨🇦CA-178.93.212.36-0211"
+      - "🇨🇦CA-137.184.174.93-0319"
+      - "🇨🇦CA-178.93.212.90-0207"
+      - "🇨🇦CA-178.93.212.18-0168"
+      - "🇨🇦CA-178.93.212.180-0196"
+      - "🇨🇦CA-178.93.212.63-0178"
+      - "🇨🇦CA-158.173.16.9-0203"
+      - "🇨🇦CA-51.79.85.185-0493"
+      - "🇨🇦CA-51.222.12.127-0494"
+      - "🇨🇦CA-51.79.102.253-0957"
+      - "🇨🇦CA-148.113.153.113-1176"
+      - "🇨🇦CA-15.235.85.147-1180"
+      - "🇨🇦CA-148.113.141.99-1713"
+      - "🇨🇦CA-149.56.141.11-3504"
+      - "🇨🇦CA-149.56.141.11-4216"
+      - "🇨🇦CA-137.184.164.233-7612"
+      - "🇨🇦[www.v2nodes.com] vless-CA-1..."
       - "🇨🇦[www.v2nodes.com] ss-CA-1625... #1"
       - "🇨🇦[www.v2nodes.com] ss-CA-1625... #2"
       - "🇨🇦[www.v2nodes.com] ss-CA-1625... #3"
-      - "🇨🇦[www.v2nodes.com] ss-CA-1559..."
-      - "v2go | 🇨🇦 CA | VLESS | 23"
-      - "v2go | 🇨🇦 CA | VLESS | 221"
-      - "v2go | 🇨🇦 CA | SS | 245"
-      - "CA 🇨🇦 | @Raydikalx | BB1D16"
-      - "CA 🇨🇦 | @Raydikalx | 02D161"
-      - "CA 🇨🇦 | @Raydikalx | 482644"
-      - "CA 🇨🇦 | @Raydikalx | 50E5DC"
-      - "CA 🇨🇦 | @Raydikalx | E9DA75"
-      - "CA 🇨🇦 | @Raydikalx | CE130C"
-      - "CA 🇨🇦 | @Raydikalx | EAA472"
-      - "CA 🇨🇦 | @Raydikalx | 168CD7"
-      - "CA 🇨🇦 | @Raydikalx | 594728"
-      - "CA 🇨🇦 | @Raydikalx | 3145C6"
-      - "CA 🇨🇦 | @Raydikalx | F88A0D"
-      - "CA 🇨🇦 | @Raydikalx | 08C82B"
-      - "CA 🇨🇦 | @Raydikalx | 197ECD"
-      - "CA 🇨🇦 | @Raydikalx | 6D09E9"
-      - "FI 🇫🇮 | @Raydikalx | 0230CA"
-      - "CA 🇨🇦 | @Raydikalx | F6B9F9"
-      - "CA 🇨🇦 | @Raydikalx | DFE68B"
-      - "CA 🇨🇦 | @Raydikalx | 7FA9DD"
-      - "CA 🇨🇦 | @Raydikalx | E79778"
-      - "CA 🇨🇦 | @Raydikalx | 5C4F59"
-      - "CA 🇨🇦 | @Raydikalx | 189963"
-      - "CA 🇨🇦 | @Raydikalx | C54722"
-      - "CA 🇨🇦 | @Raydikalx | 5982F8"
-      - "CA 🇨🇦 | @Raydikalx | 400B03"
-      - "SE 🇸🇪 | @Raydikalx | CA2BCF"
-      - "🇨🇦 Canada"
-      - "CA 🇨🇦 | @Raydikalx | EAEBF4"
-      - "CA 🇨🇦 | @Raydikalx | 00AE10"
-      - "CA 🇨🇦 | @Raydikalx | 82D4EF"
-      - "CA 🇨🇦 | @Raydikalx | D4B915"
-      - "CA 🇨🇦 | @Raydikalx | 0527F6"
-      - "CA 🇨🇦 | @Raydikalx | 0BC9DF"
+      - "🇨🇦[www.v2nodes.com] ss-CA-1625... #4"
+      - "CA 🇨🇦 | @Raydikalx | 0426CC"
+      - "CA 🇨🇦 | @Raydikalx | 25F5DE"
+      - "CA 🇨🇦 | @Raydikalx | 8B8136"
+      - "CA 🇨🇦 | @Raydikalx | BBEBD0"
       - "CA 🇨🇦 | @Raydikalx | 30C528"
-      - "CA 🇨🇦 | @Raydikalx | C65989"
-      - "CA 🇨🇦 | @Raydikalx | B4D366"
+      - "CA 🇨🇦 | @Raydikalx | 0EC88D"
+      - "CA 🇨🇦 | @Raydikalx | FDAA57"
+      - "CA 🇨🇦 | @Raydikalx | 197ECD"
+      - "CA 🇨🇦 | @Raydikalx | 619116"
+      - "CA 🇨🇦 | @Raydikalx | 924ABF"
+      - "CA 🇨🇦 | @Raydikalx | A6A880"
+      - "CA 🇨🇦 | @Raydikalx | F965E4"
       - "CA 🇨🇦 | @Raydikalx | 6A92FC"
-      - "CA 🇨🇦 | @Raydikalx | B22BC6"
-      - "CA 🇨🇦 | @Raydikalx | AB0C75"
-      - "CA 🇨🇦 | @Raydikalx | 4E3B1B"
-      - "CA 🇨🇦 | @Raydikalx | 1C6E94"
-      - "LU 🇱🇺 | @Raydikalx | B714CA"
-      - "CA 🇨🇦 | @Raydikalx | BC6A49"
-      - "CA 🇨🇦 | @Raydikalx | 4179ED"
+      - "CA 🇨🇦 | @Raydikalx | 713BDB"
+      - "CA 🇨🇦 | @Raydikalx | 90BAC1"
+      - "CA 🇨🇦 | @Raydikalx | 4FE55F"
+      - "CA 🇨🇦 | @Raydikalx | CA0C28"
+      - "CA 🇨🇦 | @Raydikalx | 0C8E98"
+      - "CA 🇨🇦 | @Raydikalx | 157557"
+      - "CA 🇨🇦 | @Raydikalx | F88A0D"
+      - "CA 🇨🇦 | @Raydikalx | 7E72D0"
+      - "CA 🇨🇦 | @Raydikalx | E20903"
+      - "CA 🇨🇦 | @Raydikalx | C65989"
       - "CA 🇨🇦 | @Raydikalx | 61309C"
-      - "CA 🇨🇦 | @Raydikalx | 3FA4E2"
-      - "CA 🇨🇦 | @Raydikalx | 3B145D"
+      - "CA 🇨🇦 | @Raydikalx | B42005"
+      - "CA 🇨🇦 | @Raydikalx | 04A84E"
+      - "CA 🇨🇦 | @Raydikalx | 557A3F"
+      - "CA 🇨🇦 | @Raydikalx | 3145C6"
+      - "CA 🇨🇦 | @Raydikalx | C972B5"
       - "CA 🇨🇦 | @Raydikalx | 7B3D71"
       - "CA 🇨🇦 | @Raydikalx | 6F7505"
-      - "CA 🇨🇦 | @Raydikalx | 9FB60E"
-      - "CA 🇨🇦 | @Raydikalx | 3E46DE"
-      - "CA 🇨🇦 | @Raydikalx | 713BDB"
+      - "CA 🇨🇦 | @Raydikalx | B8884C"
+      - "CA 🇨🇦 | @Raydikalx | 08463F"
+      - "CA 🇨🇦 | @Raydikalx | F00FD8"
+      - "CA 🇨🇦 | @Raydikalx | 1C6E94"
+      - "CA 🇨🇦 | @Raydikalx | CE130C"
+      - "CA 🇨🇦 | @Raydikalx | 1871C2"
+      - "CA 🇨🇦 | @Raydikalx | C40393"
+      - "CA 🇨🇦 | @Raydikalx | 0BDCA2"
+      - "CA 🇨🇦 | @Raydikalx | D4B915"
+      - "CA 🇨🇦 | @Raydikalx | 3D913F"
+      - "CA 🇨🇦 | @Raydikalx | 4AD635"
+      - "CA 🇨🇦 | @Raydikalx | E6D6C2"
+      - "CA 🇨🇦 | @Raydikalx | 042562"
+      - "CA 🇨🇦 | @Raydikalx | F65B9D"
+      - "CA 🇨🇦 | @Raydikalx | D3F0F3"
+      - "CA 🇨🇦 | @Raydikalx | F60DB5"
+      - "CA 🇨🇦 | @Raydikalx | F6B9F9"
+      - "CA 🇨🇦 | @Raydikalx | 2C3657"
+      - "CA 🇨🇦 | @Raydikalx | 6B24DD"
+      - "CA 🇨🇦 | @Raydikalx | 3FA4E2"
+      - "CA 🇨🇦 | @Raydikalx | 3B145D"
+      - "CA 🇨🇦 | @Raydikalx | 20FAC2"
+      - "CA 🇨🇦 | @Raydikalx | 8F7F3B"
+      - "CA 🇨🇦 | @Raydikalx | 5982F8"
+      - "CA 🇨🇦 | @Raydikalx | 82D4EF"
+      - "CA 🇨🇦 | @Raydikalx | 9051DE"
+      - "LU 🇱🇺 | @Raydikalx | B714CA"
+      - "CA 🇨🇦 | @Raydikalx | 6D09E9"
+      - "CA 🇨🇦 | @Raydikalx | 50E5DC"
+      - "CA 🇨🇦 | @Raydikalx | D39A6C"
       - "BE 🇧🇪 | @Raydikalx | 7850CA"
+      - "CA 🇨🇦 | @Raydikalx | C54722"
+      - "CA 🇨🇦 | @Raydikalx | 408106"
+      - "CA 🇨🇦 | @Raydikalx | A2407D"
+      - "CA 🇨🇦 | @Raydikalx | E79778"
+      - "CA 🇨🇦 | @Raydikalx | 05C918"
+      - "CA 🇨🇦 | @Raydikalx | 553958"
+      - "CA 🇨🇦 | @Raydikalx | E5ABBA"
+      - "CA 🇨🇦 | @Raydikalx | B0999D"
+      - "CA 🇨🇦 | @Raydikalx | EAA472"
+      - "CA 🇨🇦 | @Raydikalx | 0A1F72"
+      - "CA 🇨🇦 | @Raydikalx | 4179ED"
+      - "CA 🇨🇦 | @Raydikalx | 19FFC9"
+      - "CA 🇨🇦 | @Raydikalx | 3E40BC"
+      - "🇨🇦 Canada"
       - "CA 🇨🇦 | @Raydikalx | EC5145"
-      - "CA 🇨🇦 | @Raydikalx | D11C31"
-      - "CA 🇨🇦 | @Raydikalx | 25F5DE"
-      - "CA 🇨🇦 | @Raydikalx | DAFEE1"
+      - "CA 🇨🇦 | @Raydikalx | 651F64"
+      - "CA 🇨🇦 | @Raydikalx | 482644"
+      - "CA 🇨🇦 | @Raydikalx | 400B03"
       - "CA 🇨🇦 | @Raydikalx | 4C2057"
+      - "CA 🇨🇦 | @Raydikalx | EC8581"
+      - "CA 🇨🇦 | @Raydikalx | CEA2FA"
+      - "CA 🇨🇦 | @Raydikalx | BF5E50"
+      - "CA 🇨🇦 | @Raydikalx | 168CD7"
+      - "CA 🇨🇦 | @Raydikalx | 125076"
+      - "CA 🇨🇦 | @Raydikalx | 2DD7CE"
+      - "CA 🇨🇦 | @Raydikalx | 08C82B"
+      - "CA 🇨🇦 | @Raydikalx | 4BDD4D"
+      - "CA 🇨🇦 | @Raydikalx | BA3D8F"
+      - "CA 🇨🇦 | @Raydikalx | 4E3B1B"
+      - "CA 🇨🇦 | @Raydikalx | E24359"
+      - "CA 🇨🇦 | @Raydikalx | DDC038"
+      - "CA 🇨🇦 | @Raydikalx | C7986A"
+      - "CA 🇨🇦 | @Raydikalx | 5A4804"
+      - "CA 🇨🇦 | @Raydikalx | A9BDF3"
+      - "CA 🇨🇦 | @Raydikalx | F16FAF"
+      - "CA 🇨🇦 | @Raydikalx | 874860"
+      - "CA 🇨🇦 | @Raydikalx | 4790AB"
+      - "CA 🇨🇦 | @Raydikalx | 8DE6BE"
+      - "CA 🇨🇦 | @Raydikalx | DA05CE"
+      - "CA 🇨🇦 | @Raydikalx | 09CFBA"
+      - "CA 🇨🇦 | @Raydikalx | 6F2029"
+      - "CA 🇨🇦 | @Raydikalx | A67137"
+      - "CA 🇨🇦 | @Raydikalx | 5C4F59"
+      - "CA 🇨🇦 | @Raydikalx | B7CAE3"
+      - "CA 🇨🇦 | @Raydikalx | ADA40F"
+      - "CA 🇨🇦 | @Raydikalx | 629BDB"
       - "🇨🇦"
       - "🇨🇦"
       - "@MARAMBASHI 🇨🇦"
@@ -1398,9 +2103,8 @@ proxy-groups:
       - "🇨🇦"
       - "🇨🇦"
       - "@MARAMBASHI 🇨🇦"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
+      - "🇨🇦 🔥Join+Telegram:@Farah_VPN🟣"
+      - "🇨🇦 🔥Join+Telegram:@Farah_VPN🟣"
       - "🇨🇦 🔥Join+Telegram:@Farah_VPN🟣"
 rules:
   - "MATCH,Proxy Select"

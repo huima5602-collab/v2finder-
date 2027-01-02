@@ -3,33 +3,9 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇹🇼TW-136.176.200.9-0237"
-    type: "ss"
-    server: "136.176.200.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇹🇼TW-136.176.200.18-0198"
-    type: "ss"
-    server: "136.176.200.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "TW 🇹🇼 | @Raydikalx | 79B584"
+  - name: "🇹🇼 Join+Telegram:@Farah_VPN 🇹🇼"
     type: "vmess"
-    server: "136.176.200.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "136.176.200.6"
-  - name: "TW 🇹🇼 | @Raydikalx | 595414"
-    type: "vmess"
-    server: "136.176.200.17"
+    server: "136.176.200.8"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -37,6 +13,20 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
+  - name: "🇹🇼TW-136.176.200.9-0303"
+    type: "ss"
+    server: "136.176.200.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇹🇼TW-136.176.200.18-0341"
+    type: "ss"
+    server: "136.176.200.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "TW 🇹🇼 | @Raydikalx | 960995"
     type: "vmess"
     server: "136.176.200.6"
@@ -47,7 +37,7 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "TW 🇹🇼 | @Raydikalx | 6CC85C"
+  - name: "TW 🇹🇼 | @Raydikalx | C877CB"
     type: "vmess"
     server: "136.176.200.8"
     port: 1270
@@ -56,26 +46,48 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "🔥Join+Telegram:@Farah_VPN🟣"
-    type: "vless"
-    server: "151.242.189.2"
-    port: 8443
+    servername: "136.176.200.8"
+  - name: "TW 🇹🇼 | @Raydikalx | 060651"
+    type: "vmess"
+    server: "136.176.200.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    uuid: "e99235e6-0ee7-4594-a773-f81babf69c23"
     tls: true
-    servername: "vps.gwaa.cc"
-    network: "tcp"
+    servername: "xmfhlpy.com"
+  - name: "TW 🇹🇼 | @Raydikalx | 65A0D4"
+    type: "vmess"
+    server: "136.176.200.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "136.176.200.15"
+  - name: "TW 🇹🇼 | @Raydikalx | 79B584"
+    type: "vmess"
+    server: "136.176.200.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "136.176.200.6"
 proxy-groups:
   - name: "Proxy Select"
     type: "select"
     proxies:
-      - "🇹🇼TW-136.176.200.9-0237"
-      - "🇹🇼TW-136.176.200.18-0198"
-      - "TW 🇹🇼 | @Raydikalx | 79B584"
-      - "TW 🇹🇼 | @Raydikalx | 595414"
+      - "🇹🇼 Join+Telegram:@Farah_VPN 🇹🇼"
+      - "🇹🇼TW-136.176.200.9-0303"
+      - "🇹🇼TW-136.176.200.18-0341"
       - "TW 🇹🇼 | @Raydikalx | 960995"
-      - "TW 🇹🇼 | @Raydikalx | 6CC85C"
-      - "🔥Join+Telegram:@Farah_VPN🟣"
+      - "TW 🇹🇼 | @Raydikalx | C877CB"
+      - "TW 🇹🇼 | @Raydikalx | 060651"
+      - "TW 🇹🇼 | @Raydikalx | 65A0D4"
+      - "TW 🇹🇼 | @Raydikalx | 79B584"
 rules:
   - "MATCH,Proxy Select"
